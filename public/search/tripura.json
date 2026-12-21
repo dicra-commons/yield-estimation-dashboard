@@ -1,0 +1,3522 @@
+[
+  {
+    "id": 422704,
+    "name": "PURBA RAIMA"
+  },
+  {
+    "id": 422705,
+    "name": "PASCHIM JALEFA"
+  },
+  {
+    "id": 422706,
+    "name": "CHALITACHHARA"
+  },
+  {
+    "id": 422707,
+    "name": "PURBA JALEFA"
+  },
+  {
+    "id": 422708,
+    "name": "PURBA LUDHUA"
+  },
+  {
+    "id": 422709,
+    "name": "GOACHAND"
+  },
+  {
+    "id": 422710,
+    "name": "TUIGAMARI"
+  },
+  {
+    "id": 422711,
+    "name": "PASCHIM MUHURIPUR"
+  },
+  {
+    "id": 422712,
+    "name": "BIJOYNAGAR"
+  },
+  {
+    "id": 422713,
+    "name": "CHHATAKCHHARA"
+  },
+  {
+    "id": 422714,
+    "name": "GAURIFA"
+  },
+  {
+    "id": 422715,
+    "name": "MAGURCHHARA"
+  },
+  {
+    "id": 422716,
+    "name": "DAKSHIN BIJOYPUR"
+  },
+  {
+    "id": 422717,
+    "name": "MANIRAMPUR"
+  },
+  {
+    "id": 422718,
+    "name": "CHALITA MANUBANKUL"
+  },
+  {
+    "id": 422719,
+    "name": "TAIKUMBACHHARA"
+  },
+  {
+    "id": 422720,
+    "name": "DAKSHIN HICHHACHHARA"
+  },
+  {
+    "id": 422721,
+    "name": "KHEDARBARI"
+  },
+  {
+    "id": 422722,
+    "name": "KALAPANIA"
+  },
+  {
+    "id": 422723,
+    "name": "BARAPATHAR"
+  },
+  {
+    "id": 422724,
+    "name": "SONAMURA"
+  },
+  {
+    "id": 422725,
+    "name": "PASCHIM LUDHUA"
+  },
+  {
+    "id": 422726,
+    "name": "MANUBAZAR"
+  },
+  {
+    "id": 422727,
+    "name": "SONAICHHARI"
+  },
+  {
+    "id": 422728,
+    "name": "RUPAICHHARI"
+  },
+  {
+    "id": 422729,
+    "name": "PURBA SABRUM"
+  },
+  {
+    "id": 422730,
+    "name": "SINDUKPATHAR"
+  },
+  {
+    "id": 422731,
+    "name": "KATHALCHHARI"
+  },
+  {
+    "id": 422732,
+    "name": "DAKSHIN MANUBANKUL"
+  },
+  {
+    "id": 422733,
+    "name": "BHURATALI"
+  },
+  {
+    "id": 422734,
+    "name": "DAKSHIN KALAPANIA"
+  },
+  {
+    "id": 422735,
+    "name": "RAJDHARPUR"
+  },
+  {
+    "id": 422736,
+    "name": "UTTAR KALAPANIA"
+  },
+  {
+    "id": 422737,
+    "name": "TEKKA TULSI RESERVED FOREST"
+  },
+  {
+    "id": 422738,
+    "name": "UTTAR BIJOYPUR"
+  },
+  {
+    "id": 422739,
+    "name": "GAGANCHANDRAPARA"
+  },
+  {
+    "id": 422740,
+    "name": "UTTAR MANUBANKUL"
+  },
+  {
+    "id": 422741,
+    "name": "GARDHANE"
+  },
+  {
+    "id": 422742,
+    "name": "DAKSHIN TAICHHAMA"
+  },
+  {
+    "id": 422743,
+    "name": "SAKBARI"
+  },
+  {
+    "id": 422744,
+    "name": "DAKSHIN SONAICHHARI"
+  },
+  {
+    "id": 422745,
+    "name": "ABHANGACHHARA"
+  },
+  {
+    "id": 422746,
+    "name": "CHAMPAKNAGAR"
+  },
+  {
+    "id": 422747,
+    "name": "BAGMARA"
+  },
+  {
+    "id": 422748,
+    "name": "SIBPUR"
+  },
+  {
+    "id": 422749,
+    "name": "TEKKA RESERVED FOREST"
+  },
+  {
+    "id": 422750,
+    "name": "PASCHIM PILAK"
+  },
+  {
+    "id": 422751,
+    "name": "TEKKA  TULLSI RF"
+  },
+  {
+    "id": 422752,
+    "name": "TAIRUMACHHARA"
+  },
+  {
+    "id": 422753,
+    "name": "MADHYA PILAK"
+  },
+  {
+    "id": 422754,
+    "name": "PASCHIM MANU"
+  },
+  {
+    "id": 422755,
+    "name": "RAJAPUR"
+  },
+  {
+    "id": 422756,
+    "name": "BAGAFA"
+  },
+  {
+    "id": 422757,
+    "name": "PASCHIM KATHALIA"
+  },
+  {
+    "id": 422758,
+    "name": "DAKSHIN KARBUK"
+  },
+  {
+    "id": 422759,
+    "name": "PURBA MAGPUSKARINI"
+  },
+  {
+    "id": 422760,
+    "name": "JITENDRANAGAR"
+  },
+  {
+    "id": 422761,
+    "name": "TAIRBHUMA"
+  },
+  {
+    "id": 422762,
+    "name": "GANGACHHARA"
+  },
+  {
+    "id": 422763,
+    "name": "RANI"
+  },
+  {
+    "id": 422764,
+    "name": "JOLAIBARI"
+  },
+  {
+    "id": 422765,
+    "name": "PURBA MUHURIPUR"
+  },
+  {
+    "id": 422766,
+    "name": "UTTAR HICHHACHHARA"
+  },
+  {
+    "id": 422767,
+    "name": "PURBA PILAK"
+  },
+  {
+    "id": 422768,
+    "name": "UTTAR SONAICHHARI"
+  },
+  {
+    "id": 422769,
+    "name": "BIRENDRANAGAR"
+  },
+  {
+    "id": 422770,
+    "name": "RATANPUR"
+  },
+  {
+    "id": 422771,
+    "name": "MUHURIPUR RESERVED FOREST"
+  },
+  {
+    "id": 422772,
+    "name": "PASCHIM CHARAKBAI"
+  },
+  {
+    "id": 422773,
+    "name": "BARAMURA DEBTAMURA RESERVED FO"
+  },
+  {
+    "id": 422774,
+    "name": "PURBA CHARAKBAI"
+  },
+  {
+    "id": 422775,
+    "name": "DAKSHIN BARAPATIRAY"
+  },
+  {
+    "id": 422776,
+    "name": "KALASI"
+  },
+  {
+    "id": 422777,
+    "name": "BAIKORA"
+  },
+  {
+    "id": 422778,
+    "name": "KALABARIA"
+  },
+  {
+    "id": 422779,
+    "name": "LAUGANG"
+  },
+  {
+    "id": 422780,
+    "name": "MADHYA BHARATCHANDRANAGAR"
+  },
+  {
+    "id": 422781,
+    "name": "LAKSHMICHHARA"
+  },
+  {
+    "id": 422782,
+    "name": "RADHAKISHOREGANJ"
+  },
+  {
+    "id": 422783,
+    "name": "GARDANG"
+  },
+  {
+    "id": 422784,
+    "name": "UTTAR BHARATCHANDRANAGAR"
+  },
+  {
+    "id": 422785,
+    "name": "UTTAR BARAPATIRAY"
+  },
+  {
+    "id": 422786,
+    "name": "CHITTAMARA"
+  },
+  {
+    "id": 422787,
+    "name": "RAIBARI"
+  },
+  {
+    "id": 422788,
+    "name": "SANTIR BAZAR"
+  },
+  {
+    "id": 422789,
+    "name": "KALALAUGANG"
+  },
+  {
+    "id": 422790,
+    "name": "PAIKHOLA"
+  },
+  {
+    "id": 422791,
+    "name": "PURBA PEPORIAKHALA"
+  },
+  {
+    "id": 422792,
+    "name": "PASCHIM PEPORIAKHALA"
+  },
+  {
+    "id": 422793,
+    "name": "PURBA KATHALIA"
+  },
+  {
+    "id": 422794,
+    "name": "KASARI RESERVED FOREST"
+  },
+  {
+    "id": 422795,
+    "name": "PASCHIM KARBUK"
+  },
+  {
+    "id": 422796,
+    "name": "PURBA MANU"
+  },
+  {
+    "id": 422797,
+    "name": "BIRCHANDRANAGAR"
+  },
+  {
+    "id": 422798,
+    "name": "PASCHIM PATICHHARA"
+  },
+  {
+    "id": 422799,
+    "name": "DAKSHIN EKCHHARI"
+  },
+  {
+    "id": 422800,
+    "name": "PURBA PATICHHARA"
+  },
+  {
+    "id": 422801,
+    "name": "DHUPTALI"
+  },
+  {
+    "id": 422802,
+    "name": "PURBA MANIKYADEWAN"
+  },
+  {
+    "id": 422803,
+    "name": "SAMUKCHHARA"
+  },
+  {
+    "id": 422804,
+    "name": "PASCHIM MANIKYADEWAN"
+  },
+  {
+    "id": 422805,
+    "name": "PASCHIM EKCHHARI"
+  },
+  {
+    "id": 422806,
+    "name": "UTTAR DEBIPUR"
+  },
+  {
+    "id": 422807,
+    "name": "DAKSHIN TAKMACHHARA"
+  },
+  {
+    "id": 422808,
+    "name": "PHULCHHARI"
+  },
+  {
+    "id": 422809,
+    "name": "UTTAR TAICHHAMA"
+  },
+  {
+    "id": 422810,
+    "name": "TRISHNA RESERVED FOREST"
+  },
+  {
+    "id": 422811,
+    "name": "UTTAR TAKMACHHARA"
+  },
+  {
+    "id": 422812,
+    "name": "CHAPIAPARA"
+  },
+  {
+    "id": 422813,
+    "name": "BARAMURA DEBTAMURA RESERVED FO"
+  },
+  {
+    "id": 422814,
+    "name": "LEBACHHARA"
+  },
+  {
+    "id": 422815,
+    "name": "RAMBHADRA"
+  },
+  {
+    "id": 422816,
+    "name": "UTTAR EKCHHARI"
+  },
+  {
+    "id": 422817,
+    "name": "TUIHERCHUM"
+  },
+  {
+    "id": 422818,
+    "name": "GARJI RESERVED FOREST"
+  },
+  {
+    "id": 422819,
+    "name": "BAISABARI"
+  },
+  {
+    "id": 422820,
+    "name": "DAKSHIN CHELAGANG"
+  },
+  {
+    "id": 422821,
+    "name": "GARJICHHARA"
+  },
+  {
+    "id": 422822,
+    "name": "UTTAR CHELAGANG"
+  },
+  {
+    "id": 422823,
+    "name": "UPENDRANAGAR"
+  },
+  {
+    "id": 422824,
+    "name": "HURIJALA"
+  },
+  {
+    "id": 422825,
+    "name": "NUTAN BAZAR"
+  },
+  {
+    "id": 422826,
+    "name": "NUTAN BAZAR"
+  },
+  {
+    "id": 422827,
+    "name": "KURMACHHARA"
+  },
+  {
+    "id": 422828,
+    "name": "PASCHIM MAGPUSKARINI"
+  },
+  {
+    "id": 422829,
+    "name": "PASCHIM DALUMA"
+  },
+  {
+    "id": 422830,
+    "name": "CHANDRAPUR RESERVED FOREST"
+  },
+  {
+    "id": 422831,
+    "name": "DUDHPUSKARIM"
+  },
+  {
+    "id": 422832,
+    "name": "GANDHARI"
+  },
+  {
+    "id": 422833,
+    "name": "DAKSHIN CHANDRAPUR"
+  },
+  {
+    "id": 422834,
+    "name": "MURAPARA"
+  },
+  {
+    "id": 422835,
+    "name": "DAKSHIN MAHARANI"
+  },
+  {
+    "id": 422836,
+    "name": "RANGKANG"
+  },
+  {
+    "id": 422837,
+    "name": "PAHARPUR"
+  },
+  {
+    "id": 422838,
+    "name": "DALAK"
+  },
+  {
+    "id": 422839,
+    "name": "RAJKANG"
+  },
+  {
+    "id": 422840,
+    "name": "RAJKANG"
+  },
+  {
+    "id": 422841,
+    "name": "BADURPATHAR"
+  },
+  {
+    "id": 422842,
+    "name": "MANAIPATHAR"
+  },
+  {
+    "id": 422843,
+    "name": "HIMMATPUR"
+  },
+  {
+    "id": 422844,
+    "name": "BIRENDRANAGAR"
+  },
+  {
+    "id": 422845,
+    "name": "KANTHALIA"
+  },
+  {
+    "id": 422846,
+    "name": "JAGATRAMPUR"
+  },
+  {
+    "id": 422847,
+    "name": "DAKSHIN TAIBANDAL"
+  },
+  {
+    "id": 422848,
+    "name": "GAMAICHHARA"
+  },
+  {
+    "id": 422849,
+    "name": "URMAI"
+  },
+  {
+    "id": 422850,
+    "name": "JHARIHARIA"
+  },
+  {
+    "id": 422851,
+    "name": "TELKAJALA"
+  },
+  {
+    "id": 422852,
+    "name": "BEJIMARA"
+  },
+  {
+    "id": 422853,
+    "name": "KAMARANGATALI"
+  },
+  {
+    "id": 422854,
+    "name": "GHRANTALI"
+  },
+  {
+    "id": 422855,
+    "name": "CHANDUL"
+  },
+  {
+    "id": 422856,
+    "name": "MELAGHAR"
+  },
+  {
+    "id": 422857,
+    "name": "BOALKHALI"
+  },
+  {
+    "id": 422858,
+    "name": "KAMALESRAM"
+  },
+  {
+    "id": 422859,
+    "name": "THAKURCHHARA"
+  },
+  {
+    "id": 422860,
+    "name": "TUICHHARA"
+  },
+  {
+    "id": 422861,
+    "name": "RAMNAGAR"
+  },
+  {
+    "id": 422862,
+    "name": "RANIPUKAR"
+  },
+  {
+    "id": 422863,
+    "name": "BULONGBASA"
+  },
+  {
+    "id": 422864,
+    "name": "RATANNAGAR"
+  },
+  {
+    "id": 422865,
+    "name": "DALAJHARI"
+  },
+  {
+    "id": 422866,
+    "name": "UTTARAIPARA"
+  },
+  {
+    "id": 422867,
+    "name": "BIRCHANDRANAGAR"
+  },
+  {
+    "id": 422868,
+    "name": "SARMA"
+  },
+  {
+    "id": 422869,
+    "name": "PASCHIM KALYANSINGH"
+  },
+  {
+    "id": 422870,
+    "name": "LAKSHMIPUR"
+  },
+  {
+    "id": 422871,
+    "name": "PASCHIM GANDACHHARA"
+  },
+  {
+    "id": 422872,
+    "name": "DALUPATIPARA"
+  },
+  {
+    "id": 422873,
+    "name": "PURBA GANDACHHARA"
+  },
+  {
+    "id": 422874,
+    "name": "CHITRAJHATI"
+  },
+  {
+    "id": 422875,
+    "name": "ULTACHHARA"
+  },
+  {
+    "id": 422876,
+    "name": "MALYAN SINGH"
+  },
+  {
+    "id": 422877,
+    "name": "BARABARI"
+  },
+  {
+    "id": 422878,
+    "name": "JAGABANDHUPARA"
+  },
+  {
+    "id": 422879,
+    "name": "JINARAIPARA"
+  },
+  {
+    "id": 422880,
+    "name": "DONGOMAPARA"
+  },
+  {
+    "id": 422881,
+    "name": "SATBHAIYAPARA"
+  },
+  {
+    "id": 422882,
+    "name": "SARDINGKHAPARA"
+  },
+  {
+    "id": 422883,
+    "name": "PUSTARAIPARA"
+  },
+  {
+    "id": 422884,
+    "name": "GANGOPRASADPARA"
+  },
+  {
+    "id": 422885,
+    "name": "RADHARAMBARI"
+  },
+  {
+    "id": 422886,
+    "name": "KHAMUPARA"
+  },
+  {
+    "id": 422887,
+    "name": "KHOWAIPAR"
+  },
+  {
+    "id": 422888,
+    "name": "BATABARI"
+  },
+  {
+    "id": 422889,
+    "name": "GANGANAGAR"
+  },
+  {
+    "id": 422890,
+    "name": "LALCHHARA"
+  },
+  {
+    "id": 422891,
+    "name": "TETAIA"
+  },
+  {
+    "id": 422892,
+    "name": "DEBCHHARA"
+  },
+  {
+    "id": 422893,
+    "name": "KARMAPARA"
+  },
+  {
+    "id": 422894,
+    "name": "KARNAMUNIPARA"
+  },
+  {
+    "id": 422895,
+    "name": "ULEMCHHARA"
+  },
+  {
+    "id": 422896,
+    "name": "BALUCHHARA"
+  },
+  {
+    "id": 422897,
+    "name": "DAKSHIN LONGTARAI"
+  },
+  {
+    "id": 422898,
+    "name": "PASCHIM CHHAMANU"
+  },
+  {
+    "id": 422899,
+    "name": "PURBA CHHAMANU"
+  },
+  {
+    "id": 422900,
+    "name": "UTTAR LONGTARAI"
+  },
+  {
+    "id": 422901,
+    "name": "MAKARCHHARA"
+  },
+  {
+    "id": 422902,
+    "name": "KULAI RFSERVED FOREST EXTENSIO"
+  },
+  {
+    "id": 422903,
+    "name": "HARIMANGALPARA"
+  },
+  {
+    "id": 422904,
+    "name": "SADHUJANPARA"
+  },
+  {
+    "id": 422905,
+    "name": " "
+  },
+  {
+    "id": 422906,
+    "name": "LONGTARAI"
+  },
+  {
+    "id": 422907,
+    "name": "KALAPANI"
+  },
+  {
+    "id": 422908,
+    "name": "LAMBACHHARA"
+  },
+  {
+    "id": 422909,
+    "name": "KAKRABAN"
+  },
+  {
+    "id": 422910,
+    "name": "PALATANA"
+  },
+  {
+    "id": 422911,
+    "name": "MATARBARI"
+  },
+  {
+    "id": 422912,
+    "name": "UTTAR CHANDRAPUR"
+  },
+  {
+    "id": 422913,
+    "name": "RAJDHARNAGAR"
+  },
+  {
+    "id": 422914,
+    "name": "JAMJURI"
+  },
+  {
+    "id": 422915,
+    "name": "KHILPARA"
+  },
+  {
+    "id": 422916,
+    "name": "SILGHATI"
+  },
+  {
+    "id": 422917,
+    "name": "HIRAPUR"
+  },
+  {
+    "id": 422918,
+    "name": "UTTAR MAHARANI"
+  },
+  {
+    "id": 422919,
+    "name": "AMTALI"
+  },
+  {
+    "id": 422920,
+    "name": "HADRA"
+  },
+  {
+    "id": 422921,
+    "name": "AMARPUR"
+  },
+  {
+    "id": 422922,
+    "name": "SALGARA"
+  },
+  {
+    "id": 422923,
+    "name": "PASCHIM MALBASA"
+  },
+  {
+    "id": 422924,
+    "name": "RAJARBAG"
+  },
+  {
+    "id": 422925,
+    "name": "PURBA MALBASA"
+  },
+  {
+    "id": 422926,
+    "name": "GARJANMURA"
+  },
+  {
+    "id": 422927,
+    "name": "CHHATARIA"
+  },
+  {
+    "id": 422928,
+    "name": "RAJNAGAR"
+  },
+  {
+    "id": 422929,
+    "name": "BIRGANJ"
+  },
+  {
+    "id": 422930,
+    "name": "TEPANIA"
+  },
+  {
+    "id": 422931,
+    "name": "GAKULPUR"
+  },
+  {
+    "id": 422932,
+    "name": "PITRA"
+  },
+  {
+    "id": 422933,
+    "name": "LAKSHMIPATI"
+  },
+  {
+    "id": 422934,
+    "name": "PHOTAMATI"
+  },
+  {
+    "id": 422935,
+    "name": "DEBBARI"
+  },
+  {
+    "id": 422936,
+    "name": "DHULAJANAGAR"
+  },
+  {
+    "id": 422937,
+    "name": "RANGAMATI"
+  },
+  {
+    "id": 422938,
+    "name": "RADHAKISHORPUR RESERVED FOREST"
+  },
+  {
+    "id": 422939,
+    "name": "RAIYABARI"
+  },
+  {
+    "id": 422940,
+    "name": "BARABHAIYA"
+  },
+  {
+    "id": 422941,
+    "name": "BAMPUR"
+  },
+  {
+    "id": 422942,
+    "name": "GHUNGIA"
+  },
+  {
+    "id": 422943,
+    "name": "KAMALAIPARA"
+  },
+  {
+    "id": 422944,
+    "name": "PURBA BRAJENDRANAGAR"
+  },
+  {
+    "id": 422945,
+    "name": "KARAIYAMURA"
+  },
+  {
+    "id": 422946,
+    "name": "DAKSHIN BRAJENDRANAGAR"
+  },
+  {
+    "id": 422947,
+    "name": "PASCHIM SARBONG"
+  },
+  {
+    "id": 422948,
+    "name": "PURBA SARBONG"
+  },
+  {
+    "id": 422949,
+    "name": "SONACHHARA"
+  },
+  {
+    "id": 422950,
+    "name": "DAKSHIN CHHANGANG"
+  },
+  {
+    "id": 422951,
+    "name": "KILLA"
+  },
+  {
+    "id": 422952,
+    "name": "BAGMA"
+  },
+  {
+    "id": 422953,
+    "name": "KHUPILANG"
+  },
+  {
+    "id": 422954,
+    "name": "CHHARTHAI"
+  },
+  {
+    "id": 422955,
+    "name": "CHENCHUA"
+  },
+  {
+    "id": 422956,
+    "name": "UTTAR BRAJENDRANAGAR"
+  },
+  {
+    "id": 422957,
+    "name": "UTTAR CHHANGANG"
+  },
+  {
+    "id": 422958,
+    "name": "EKJANCHHARA"
+  },
+  {
+    "id": 422959,
+    "name": "KANCHIGANG RESERVED FOREST"
+  },
+  {
+    "id": 422960,
+    "name": "MELCHHI"
+  },
+  {
+    "id": 422961,
+    "name": "BAISYAMANIPARA"
+  },
+  {
+    "id": 422962,
+    "name": "GAMAICHHARA"
+  },
+  {
+    "id": 422963,
+    "name": "THELAKUM"
+  },
+  {
+    "id": 422964,
+    "name": "DHANLEKHA"
+  },
+  {
+    "id": 422965,
+    "name": "AMPICHHARA"
+  },
+  {
+    "id": 422966,
+    "name": "HARIPUR"
+  },
+  {
+    "id": 422967,
+    "name": "UTTAR BARAMURA DEBTAMURA R.F"
+  },
+  {
+    "id": 422968,
+    "name": "DAKSHIN TAIDU"
+  },
+  {
+    "id": 422969,
+    "name": "TAIDUDHEPA"
+  },
+  {
+    "id": 422970,
+    "name": "PURBA TAICHHLONG"
+  },
+  {
+    "id": 422971,
+    "name": "PASCHIMTAICHHLONG"
+  },
+  {
+    "id": 422972,
+    "name": "BARAMURA DEOTAMURA R.F"
+  },
+  {
+    "id": 422973,
+    "name": "PALKUCHHARA"
+  },
+  {
+    "id": 422974,
+    "name": "JAMBUKCHHARA"
+  },
+  {
+    "id": 422975,
+    "name": "UTTAR TAIDU"
+  },
+  {
+    "id": 422976,
+    "name": "PHULKUMARI"
+  },
+  {
+    "id": 422977,
+    "name": "RADHAKISHORPUR"
+  },
+  {
+    "id": 422978,
+    "name": "DAKSHIN BARAMURA DEBTAMURA R.F"
+  },
+  {
+    "id": 422979,
+    "name": "ARALIA"
+  },
+  {
+    "id": 422980,
+    "name": "CHANDIGAR"
+  },
+  {
+    "id": 422981,
+    "name": "BARDOWAL"
+  },
+  {
+    "id": 422982,
+    "name": "RUDIJALA"
+  },
+  {
+    "id": 422983,
+    "name": "MOHANBHOG"
+  },
+  {
+    "id": 422984,
+    "name": "KHEDARBARI"
+  },
+  {
+    "id": 422985,
+    "name": "DURLABH NARAYAN"
+  },
+  {
+    "id": 422986,
+    "name": "KHAS CHOUMUHANI"
+  },
+  {
+    "id": 422987,
+    "name": "PASCHIM NALCHAR"
+  },
+  {
+    "id": 422988,
+    "name": "DHANIRAMPUR"
+  },
+  {
+    "id": 422989,
+    "name": "PURBA NALCHAR"
+  },
+  {
+    "id": 422990,
+    "name": "BAGABASA"
+  },
+  {
+    "id": 422991,
+    "name": "TAKSAPARA"
+  },
+  {
+    "id": 422992,
+    "name": "PASCHIM  JUMERDHEPA"
+  },
+  {
+    "id": 422993,
+    "name": "CHOUMUHANI"
+  },
+  {
+    "id": 422994,
+    "name": "BIJOYNAGAR"
+  },
+  {
+    "id": 422995,
+    "name": "PURBA JUMERDHEPA"
+  },
+  {
+    "id": 422996,
+    "name": "JAGATRAMPUR"
+  },
+  {
+    "id": 422997,
+    "name": "RAMNAGAR"
+  },
+  {
+    "id": 422998,
+    "name": "MANIKYANAGAR"
+  },
+  {
+    "id": 422999,
+    "name": "SUTARMURA"
+  },
+  {
+    "id": 423000,
+    "name": "RANGMALA"
+  },
+  {
+    "id": 423001,
+    "name": "BANSTALI"
+  },
+  {
+    "id": 423002,
+    "name": "BANSIBARI"
+  },
+  {
+    "id": 423003,
+    "name": "DHARIATHAL"
+  },
+  {
+    "id": 423004,
+    "name": "PATHALIAGHAT"
+  },
+  {
+    "id": 423005,
+    "name": "MADHYA PATHALIA"
+  },
+  {
+    "id": 423006,
+    "name": "AMTALI"
+  },
+  {
+    "id": 423007,
+    "name": "DAKSHIN CHARILAM"
+  },
+  {
+    "id": 423008,
+    "name": "RANGAPARIA"
+  },
+  {
+    "id": 423009,
+    "name": "PROMODNAGAR"
+  },
+  {
+    "id": 423010,
+    "name": "BRAJAPUR"
+  },
+  {
+    "id": 423011,
+    "name": "AMARENDRANAGAR"
+  },
+  {
+    "id": 423012,
+    "name": "HIRAPUR"
+  },
+  {
+    "id": 423013,
+    "name": "LATIACHHARA"
+  },
+  {
+    "id": 423014,
+    "name": "KRISHNA KISHORNAGAR"
+  },
+  {
+    "id": 423015,
+    "name": "UJAN PATHALIA"
+  },
+  {
+    "id": 423016,
+    "name": "UTTAR CHARILAM"
+  },
+  {
+    "id": 423017,
+    "name": "GHANIAMURA"
+  },
+  {
+    "id": 423018,
+    "name": "GOLAGHATI"
+  },
+  {
+    "id": 423019,
+    "name": "MOHONPUR(PART)"
+  },
+  {
+    "id": 423020,
+    "name": "UJAN GHANIAMURA"
+  },
+  {
+    "id": 423021,
+    "name": "LAKSHMIBIL"
+  },
+  {
+    "id": 423022,
+    "name": "BISHALGARH"
+  },
+  {
+    "id": 423023,
+    "name": "MADHYA GHANIAMURA"
+  },
+  {
+    "id": 423024,
+    "name": "KANDRAICHHARA"
+  },
+  {
+    "id": 423025,
+    "name": "BAMNICHHARA"
+  },
+  {
+    "id": 423026,
+    "name": "GOPINAGAR"
+  },
+  {
+    "id": 423027,
+    "name": "SHYAMNAGAR"
+  },
+  {
+    "id": 423028,
+    "name": "KALLAIBARI"
+  },
+  {
+    "id": 423029,
+    "name": "GOKULNAGAR"
+  },
+  {
+    "id": 423030,
+    "name": "KUNJABAN"
+  },
+  {
+    "id": 423031,
+    "name": "MANDAINAGAR"
+  },
+  {
+    "id": 423032,
+    "name": "RADHAKISHORENAGAR"
+  },
+  {
+    "id": 423033,
+    "name": "KATHUMBARI"
+  },
+  {
+    "id": 423034,
+    "name": "MAHURCHHARA"
+  },
+  {
+    "id": 423035,
+    "name": "UTTAR PULINPUR"
+  },
+  {
+    "id": 423036,
+    "name": "JAMPAIJALA"
+  },
+  {
+    "id": 423037,
+    "name": "NEHALCHANDRANAGAR"
+  },
+  {
+    "id": 423038,
+    "name": "DAKSHIN CHAMPAMURA"
+  },
+  {
+    "id": 423039,
+    "name": "BIKRAMNAGAR"
+  },
+  {
+    "id": 423040,
+    "name": "KILLAIBARI"
+  },
+  {
+    "id": 423041,
+    "name": "PURBA TAKARJALA"
+  },
+  {
+    "id": 423042,
+    "name": "PASCHIM TAKARJALA"
+  },
+  {
+    "id": 423043,
+    "name": "PRABHAPUR"
+  },
+  {
+    "id": 423044,
+    "name": "KANCHANMALA"
+  },
+  {
+    "id": 423045,
+    "name": "SAKUMBARI"
+  },
+  {
+    "id": 423046,
+    "name": "RATANPUR"
+  },
+  {
+    "id": 423047,
+    "name": "JANMEJOYNAGAR"
+  },
+  {
+    "id": 423048,
+    "name": "MADHUPUR"
+  },
+  {
+    "id": 423049,
+    "name": "MADHUBAN"
+  },
+  {
+    "id": 423050,
+    "name": "SRINAGAR"
+  },
+  {
+    "id": 423051,
+    "name": "TULAKONA"
+  },
+  {
+    "id": 423052,
+    "name": "RADHAPUR"
+  },
+  {
+    "id": 423053,
+    "name": "BARMABARI"
+  },
+  {
+    "id": 423054,
+    "name": "BELBARI"
+  },
+  {
+    "id": 423055,
+    "name": "DUKLLI"
+  },
+  {
+    "id": 423056,
+    "name": "RADHAMOHANPUR"
+  },
+  {
+    "id": 423057,
+    "name": "PURBA NOAGAON"
+  },
+  {
+    "id": 423058,
+    "name": "JIRANIA"
+  },
+  {
+    "id": 423059,
+    "name": "PRATAPGARH"
+  },
+  {
+    "id": 423060,
+    "name": "CHAMPAKNAGAR"
+  },
+  {
+    "id": 423061,
+    "name": "ANANDANAGAR"
+  },
+  {
+    "id": 423062,
+    "name": "DAKSHIN GAKULNAGAR"
+  },
+  {
+    "id": 423063,
+    "name": "CHAMPABARI"
+  },
+  {
+    "id": 423064,
+    "name": "BADHARGHAT"
+  },
+  {
+    "id": 423065,
+    "name": "BANKIMNAGAR"
+  },
+  {
+    "id": 423066,
+    "name": "SARDUKARKARI"
+  },
+  {
+    "id": 423067,
+    "name": "MEKLIPARA"
+  },
+  {
+    "id": 423068,
+    "name": "HAWAIBARI"
+  },
+  {
+    "id": 423069,
+    "name": "JOGENDRANAGAR"
+  },
+  {
+    "id": 423070,
+    "name": "MAJLISPUR"
+  },
+  {
+    "id": 423071,
+    "name": "PODMANAGAR"
+  },
+  {
+    "id": 423072,
+    "name": "BARJALA"
+  },
+  {
+    "id": 423073,
+    "name": "PARATHAL RAJNAGAR"
+  },
+  {
+    "id": 423074,
+    "name": "UTTAR CHAMPANAGAR"
+  },
+  {
+    "id": 423075,
+    "name": "TELIAMURA RESERVED FOREST"
+  },
+  {
+    "id": 423076,
+    "name": "AMTHANGBARI"
+  },
+  {
+    "id": 423077,
+    "name": "KHEYERPUR"
+  },
+  {
+    "id": 423078,
+    "name": "JOYNAGAR"
+  },
+  {
+    "id": 423079,
+    "name": "BRIDDHANAGAR"
+  },
+  {
+    "id": 423080,
+    "name": "NUNACHHARA RESERVED FOREST"
+  },
+  {
+    "id": 423081,
+    "name": "PURBA DEBENDRANAGAR"
+  },
+  {
+    "id": 423082,
+    "name": "BRAHMACHHARA"
+  },
+  {
+    "id": 423083,
+    "name": "UTTAR GAKULNAGAR"
+  },
+  {
+    "id": 423084,
+    "name": "TUICHINDRAI"
+  },
+  {
+    "id": 423085,
+    "name": "PASCHIM BARJULAI"
+  },
+  {
+    "id": 423086,
+    "name": "PURBA BARJULAI"
+  },
+  {
+    "id": 423087,
+    "name": "INDRANAGAR"
+  },
+  {
+    "id": 423088,
+    "name": "BHRIGUDASPARA"
+  },
+  {
+    "id": 423089,
+    "name": "LAKSHMIPUR"
+  },
+  {
+    "id": 423090,
+    "name": "JAMILONGPARA"
+  },
+  {
+    "id": 423091,
+    "name": "DINABANDHUNAGAR"
+  },
+  {
+    "id": 423092,
+    "name": "DAKSHIN PULINPUR"
+  },
+  {
+    "id": 423093,
+    "name": "KRISHNAPUR"
+  },
+  {
+    "id": 423094,
+    "name": "TELIAMURA MC"
+  },
+  {
+    "id": 423095,
+    "name": "BANAIA"
+  },
+  {
+    "id": 423096,
+    "name": "LAKSHIMPUR"
+  },
+  {
+    "id": 423097,
+    "name": "BRAJENDRANAGAR"
+  },
+  {
+    "id": 423098,
+    "name": "AMLIGHAT"
+  },
+  {
+    "id": 423099,
+    "name": "SABRUM"
+  },
+  {
+    "id": 423100,
+    "name": "SRINAGAR"
+  },
+  {
+    "id": 423101,
+    "name": "DAULBARI"
+  },
+  {
+    "id": 423102,
+    "name": "KRISHNANAGAR"
+  },
+  {
+    "id": 423103,
+    "name": "PASCHIM SABRUM"
+  },
+  {
+    "id": 423104,
+    "name": "RAJNAGAR"
+  },
+  {
+    "id": 423105,
+    "name": "BASHNABPUR"
+  },
+  {
+    "id": 423106,
+    "name": "ALIAMARA"
+  },
+  {
+    "id": 423107,
+    "name": "MADHABNAGAR"
+  },
+  {
+    "id": 423108,
+    "name": "DAKSHIN SABRUM"
+  },
+  {
+    "id": 423109,
+    "name": "BARAIYA"
+  },
+  {
+    "id": 423110,
+    "name": "BETAGA RESERVED FOREST"
+  },
+  {
+    "id": 423111,
+    "name": "MAGRUM"
+  },
+  {
+    "id": 423112,
+    "name": "ABHAYNAGAR"
+  },
+  {
+    "id": 423113,
+    "name": "KRISHNANAGAR"
+  },
+  {
+    "id": 423114,
+    "name": "TEBARIA"
+  },
+  {
+    "id": 423115,
+    "name": "DAKSHIN SRIRAMPUR"
+  },
+  {
+    "id": 423116,
+    "name": "KAPTALI"
+  },
+  {
+    "id": 423117,
+    "name": "HARIPUR"
+  },
+  {
+    "id": 423118,
+    "name": "BAGACHATAL"
+  },
+  {
+    "id": 423119,
+    "name": "UTTAR SRIRAMPUR"
+  },
+  {
+    "id": 423120,
+    "name": "BHAIRABNAGAR"
+  },
+  {
+    "id": 423121,
+    "name": "HRISHYAMUKH"
+  },
+  {
+    "id": 423122,
+    "name": "DESARAMPARA"
+  },
+  {
+    "id": 423123,
+    "name": "SIDDHINAGAR"
+  },
+  {
+    "id": 423124,
+    "name": "GORAKAPA"
+  },
+  {
+    "id": 423125,
+    "name": "DEBIPUR"
+  },
+  {
+    "id": 423126,
+    "name": "KAMALPUR"
+  },
+  {
+    "id": 423127,
+    "name": "PASCHIM ANANDAPUR"
+  },
+  {
+    "id": 423128,
+    "name": "MATAI"
+  },
+  {
+    "id": 423129,
+    "name": "RADHANAGAR"
+  },
+  {
+    "id": 423130,
+    "name": "PURBA ANANDAPUR"
+  },
+  {
+    "id": 423131,
+    "name": "SUKNACHHARI"
+  },
+  {
+    "id": 423132,
+    "name": "DAKSHIN KRISHNAPUR"
+  },
+  {
+    "id": 423133,
+    "name": "BASPADUA"
+  },
+  {
+    "id": 423134,
+    "name": "BARDOS"
+  },
+  {
+    "id": 423135,
+    "name": "SILACHHARI"
+  },
+  {
+    "id": 423136,
+    "name": "UTTAR KRISHNAPUR"
+  },
+  {
+    "id": 423137,
+    "name": "PRAKASHNAGAR"
+  },
+  {
+    "id": 423138,
+    "name": "SARASIMA"
+  },
+  {
+    "id": 423139,
+    "name": "BARABIL"
+  },
+  {
+    "id": 423140,
+    "name": "RAJNAGAR"
+  },
+  {
+    "id": 423141,
+    "name": "RANGAMURA"
+  },
+  {
+    "id": 423142,
+    "name": "JAICHANDRAPUR"
+  },
+  {
+    "id": 423143,
+    "name": "BHABANIPUR"
+  },
+  {
+    "id": 423144,
+    "name": "DAKSHIN BHARATCHANDRANAGAR"
+  },
+  {
+    "id": 423145,
+    "name": "DURLABHPUR"
+  },
+  {
+    "id": 423146,
+    "name": "ISANCHANDRANAGAR"
+  },
+  {
+    "id": 423147,
+    "name": "LAKSHMIPUR"
+  },
+  {
+    "id": 423148,
+    "name": "BARAPATHARI"
+  },
+  {
+    "id": 423149,
+    "name": "ICHHACHHARI"
+  },
+  {
+    "id": 423150,
+    "name": "NIDAYA"
+  },
+  {
+    "id": 423151,
+    "name": "KALIKRISHNANAGAR"
+  },
+  {
+    "id": 423152,
+    "name": "MAHESHPUR"
+  },
+  {
+    "id": 423153,
+    "name": "PURBA KARBUK"
+  },
+  {
+    "id": 423154,
+    "name": "JATRAPUR"
+  },
+  {
+    "id": 423155,
+    "name": "DAKSHIN TAIBANDAL"
+  },
+  {
+    "id": 423156,
+    "name": "NIRBHOYPUR"
+  },
+  {
+    "id": 423157,
+    "name": "CHAKPUR"
+  },
+  {
+    "id": 423158,
+    "name": "PAHARPUR"
+  },
+  {
+    "id": 423159,
+    "name": "DHANPUR"
+  },
+  {
+    "id": 423160,
+    "name": "MUKCHHARI"
+  },
+  {
+    "id": 423161,
+    "name": "PASCHIM POTACHHARA"
+  },
+  {
+    "id": 423162,
+    "name": "PURBA POTACHHARA"
+  },
+  {
+    "id": 423163,
+    "name": "MANARCHAK"
+  },
+  {
+    "id": 423164,
+    "name": "JARIMURA"
+  },
+  {
+    "id": 423165,
+    "name": "NABADWIP CHANDRAN NAGARR"
+  },
+  {
+    "id": 423166,
+    "name": "JARULCHHARA"
+  },
+  {
+    "id": 423167,
+    "name": "PASCHIM RAIMA"
+  },
+  {
+    "id": 423168,
+    "name": "PASCHIM POTACHHARA"
+  },
+  {
+    "id": 423169,
+    "name": "KULUBARI"
+  },
+  {
+    "id": 423170,
+    "name": "KAMALAKHAL"
+  },
+  {
+    "id": 423171,
+    "name": "KHEDARKOT"
+  },
+  {
+    "id": 423172,
+    "name": "MATINAGAR"
+  },
+  {
+    "id": 423173,
+    "name": "SUKRAICHHARA"
+  },
+  {
+    "id": 423174,
+    "name": "KAMALNAGAR"
+  },
+  {
+    "id": 423175,
+    "name": "ANANDAPUR"
+  },
+  {
+    "id": 423176,
+    "name": "KOLOMCHOURA"
+  },
+  {
+    "id": 423177,
+    "name": "SARDONG"
+  },
+  {
+    "id": 423178,
+    "name": "GHILATALI"
+  },
+  {
+    "id": 423179,
+    "name": "KALSIMURA"
+  },
+  {
+    "id": 423180,
+    "name": "JOYRAMPUR"
+  },
+  {
+    "id": 423181,
+    "name": "BAKSANAGAR"
+  },
+  {
+    "id": 423182,
+    "name": "PURBA KALYANSINGH"
+  },
+  {
+    "id": 423183,
+    "name": "ASHABARI"
+  },
+  {
+    "id": 423184,
+    "name": "BHELUARCHAR"
+  },
+  {
+    "id": 423185,
+    "name": "PUTA"
+  },
+  {
+    "id": 423186,
+    "name": "KAIYADHEPA"
+  },
+  {
+    "id": 423187,
+    "name": "RAHIMPUR"
+  },
+  {
+    "id": 423188,
+    "name": "GAJARIA"
+  },
+  {
+    "id": 423189,
+    "name": "SIPASINGH"
+  },
+  {
+    "id": 423190,
+    "name": "PURBA KALAJHARI R.F"
+  },
+  {
+    "id": 423191,
+    "name": "BHAGIRATHPARA"
+  },
+  {
+    "id": 423192,
+    "name": "KAIYADHEPA"
+  },
+  {
+    "id": 423193,
+    "name": "KONABAN"
+  },
+  {
+    "id": 423194,
+    "name": "RADHANAGAR"
+  },
+  {
+    "id": 423195,
+    "name": "SIDDHAPARA"
+  },
+  {
+    "id": 423196,
+    "name": "MADHUPUR"
+  },
+  {
+    "id": 423197,
+    "name": "KAMALASAGAR"
+  },
+  {
+    "id": 423198,
+    "name": "DEBIPUR"
+  },
+  {
+    "id": 423199,
+    "name": "PANDAPUR"
+  },
+  {
+    "id": 423200,
+    "name": "PASCHIM KALAJHARI R.F"
+  },
+  {
+    "id": 423201,
+    "name": "ISANCHANDRANAGAR"
+  },
+  {
+    "id": 423202,
+    "name": "CHAKMAPARA"
+  },
+  {
+    "id": 423203,
+    "name": "CENTRAL CATCHMENT RESERVED FOR"
+  },
+  {
+    "id": 423204,
+    "name": "CHARIPARA"
+  },
+  {
+    "id": 423205,
+    "name": "AGARTALA"
+  },
+  {
+    "id": 423206,
+    "name": "AGARTALA"
+  },
+  {
+    "id": 423207,
+    "name": "LANKAMURA"
+  },
+  {
+    "id": 423208,
+    "name": "UTTAR TAIBANDAL"
+  },
+  {
+    "id": 423209,
+    "name": "SABUAL"
+  },
+  {
+    "id": 423210,
+    "name": "SUNITPUR"
+  },
+  {
+    "id": 423211,
+    "name": "RAMPRASAIPARA"
+  },
+  {
+    "id": 423212,
+    "name": "PASCHIM TLANSANGBARI"
+  },
+  {
+    "id": 423213,
+    "name": "SAILO"
+  },
+  {
+    "id": 423214,
+    "name": "GACHIRAMPARA"
+  },
+  {
+    "id": 423215,
+    "name": "BANGLABARI"
+  },
+  {
+    "id": 423216,
+    "name": "TAIONGPARA"
+  },
+  {
+    "id": 423217,
+    "name": "TUICHAMA"
+  },
+  {
+    "id": 423218,
+    "name": "DASAMANIPARA"
+  },
+  {
+    "id": 423219,
+    "name": "SIMLONG"
+  },
+  {
+    "id": 423220,
+    "name": "KAMAMPARA"
+  },
+  {
+    "id": 423221,
+    "name": "DASDA LAKMIPUR"
+  },
+  {
+    "id": 423222,
+    "name": "MANU CHNAILANTA RESERVED FORES"
+  },
+  {
+    "id": 423223,
+    "name": "BHANGMUN"
+  },
+  {
+    "id": 423224,
+    "name": "BELIAN CHIEF"
+  },
+  {
+    "id": 423225,
+    "name": "SATNALA"
+  },
+  {
+    "id": 423226,
+    "name": "CHANDIPUR"
+  },
+  {
+    "id": 423227,
+    "name": "KANCHANCHHARA"
+  },
+  {
+    "id": 423228,
+    "name": "RABIRAYPARA"
+  },
+  {
+    "id": 423229,
+    "name": "PASCHIM MANPUI"
+  },
+  {
+    "id": 423230,
+    "name": "TLACHI"
+  },
+  {
+    "id": 423231,
+    "name": "DEO RESERVE FOREST"
+  },
+  {
+    "id": 423232,
+    "name": "KALAGANG"
+  },
+  {
+    "id": 423233,
+    "name": "KANCHANPUR"
+  },
+  {
+    "id": 423234,
+    "name": "UJAN MACHHMARA R.F."
+  },
+  {
+    "id": 423235,
+    "name": "KATHALCHHARA"
+  },
+  {
+    "id": 423236,
+    "name": "MASHAULI"
+  },
+  {
+    "id": 423237,
+    "name": "DEWANBARI"
+  },
+  {
+    "id": 423238,
+    "name": "DUDHPUR"
+  },
+  {
+    "id": 423239,
+    "name": "KHEDACHHARA"
+  },
+  {
+    "id": 423240,
+    "name": "LALJURI"
+  },
+  {
+    "id": 423241,
+    "name": "SHANTIPUR"
+  },
+  {
+    "id": 423242,
+    "name": "SIBNAGAR"
+  },
+  {
+    "id": 423243,
+    "name": "BETCHARAR"
+  },
+  {
+    "id": 423244,
+    "name": "JAMARAIPARA"
+  },
+  {
+    "id": 423245,
+    "name": "PASCHIM KANCHANBARI"
+  },
+  {
+    "id": 423246,
+    "name": "PURBA KANCHANBARI"
+  },
+  {
+    "id": 423247,
+    "name": "UTTAR MACHMARA"
+  },
+  {
+    "id": 423248,
+    "name": "PASCHIM RATACHARA"
+  },
+  {
+    "id": 423249,
+    "name": "JAINTAPARA"
+  },
+  {
+    "id": 423250,
+    "name": "RAIPASA"
+  },
+  {
+    "id": 423251,
+    "name": "JOYCHANDRAPARA"
+  },
+  {
+    "id": 423252,
+    "name": "SONAPUR"
+  },
+  {
+    "id": 423253,
+    "name": "AULIRAIPARA"
+  },
+  {
+    "id": 423254,
+    "name": "JAGANNATPUR"
+  },
+  {
+    "id": 423255,
+    "name": "GURUDHANPARA"
+  },
+  {
+    "id": 423256,
+    "name": "KULAI RFSERVED FOREST"
+  },
+  {
+    "id": 423257,
+    "name": "KAMALACHHARA"
+  },
+  {
+    "id": 423258,
+    "name": "SIKARIBARI"
+  },
+  {
+    "id": 423259,
+    "name": "DURGACHHARA"
+  },
+  {
+    "id": 423260,
+    "name": "KANCHANPUR"
+  },
+  {
+    "id": 423261,
+    "name": "AMBASA"
+  },
+  {
+    "id": 423262,
+    "name": "MANU CHAILENGTA RESERVED FORES"
+  },
+  {
+    "id": 423263,
+    "name": "KULAI"
+  },
+  {
+    "id": 423264,
+    "name": "KATHALBARI"
+  },
+  {
+    "id": 423265,
+    "name": "BAGMARA"
+  },
+  {
+    "id": 423266,
+    "name": "PASCHIM NALICHHARA"
+  },
+  {
+    "id": 423267,
+    "name": "PURBA NALICHHARA"
+  },
+  {
+    "id": 423268,
+    "name": "LALCHHARI"
+  },
+  {
+    "id": 423269,
+    "name": "PURBA DALUCHHARA"
+  },
+  {
+    "id": 423270,
+    "name": "PASCHIM DALUCHHARA"
+  },
+  {
+    "id": 423271,
+    "name": "LATIACHHARA"
+  },
+  {
+    "id": 423272,
+    "name": "KACHUCHHARA"
+  },
+  {
+    "id": 423273,
+    "name": "SALEMA"
+  },
+  {
+    "id": 423274,
+    "name": "DABBARI"
+  },
+  {
+    "id": 423275,
+    "name": "MAHARANI"
+  },
+  {
+    "id": 423276,
+    "name": "SIMBHUCHAK"
+  },
+  {
+    "id": 423277,
+    "name": "MICHHURIA"
+  },
+  {
+    "id": 423278,
+    "name": "ABHANGA"
+  },
+  {
+    "id": 423279,
+    "name": "KATALUTMA"
+  },
+  {
+    "id": 423280,
+    "name": "CHONGKAP"
+  },
+  {
+    "id": 423281,
+    "name": "PANBUA"
+  },
+  {
+    "id": 423282,
+    "name": "BARALUTMA"
+  },
+  {
+    "id": 423283,
+    "name": "NAKFUL"
+  },
+  {
+    "id": 423284,
+    "name": "APARASKAR"
+  },
+  {
+    "id": 423285,
+    "name": "DEBICHHARA"
+  },
+  {
+    "id": 423286,
+    "name": "MAHABIR"
+  },
+  {
+    "id": 423287,
+    "name": "HALHALI"
+  },
+  {
+    "id": 423288,
+    "name": "LONGTARAI RESERVED FOREST"
+  },
+  {
+    "id": 423289,
+    "name": "DARAICHHARA"
+  },
+  {
+    "id": 423290,
+    "name": "BAMANCHHARA"
+  },
+  {
+    "id": 423291,
+    "name": "CHULUBARI"
+  },
+  {
+    "id": 423292,
+    "name": " "
+  },
+  {
+    "id": 423293,
+    "name": "CHANGRACHHARA"
+  },
+  {
+    "id": 423294,
+    "name": "KARAIBARI"
+  },
+  {
+    "id": 423295,
+    "name": "CHHAILENGTA"
+  },
+  {
+    "id": 423296,
+    "name": " "
+  },
+  {
+    "id": 423297,
+    "name": "LALCHHARA"
+  },
+  {
+    "id": 423298,
+    "name": "GOYNAMA"
+  },
+  {
+    "id": 423299,
+    "name": "MAYNAMA"
+  },
+  {
+    "id": 423300,
+    "name": " "
+  },
+  {
+    "id": 423301,
+    "name": "LONGTARAI"
+  },
+  {
+    "id": 423302,
+    "name": "MANU"
+  },
+  {
+    "id": 423303,
+    "name": "DAKSHIN DHUMCHHARA"
+  },
+  {
+    "id": 423304,
+    "name": "UTTAR DHUMCHHARA"
+  },
+  {
+    "id": 423305,
+    "name": "PURBA MASCHHLI"
+  },
+  {
+    "id": 423306,
+    "name": "RAMKRISHNABARI MENDI"
+  },
+  {
+    "id": 423307,
+    "name": "PURBA KARAMCHHARA"
+  },
+  {
+    "id": 423308,
+    "name": "PASCHIM MASCHHLI"
+  },
+  {
+    "id": 423309,
+    "name": "PASCHIM KARAMCHHARA"
+  },
+  {
+    "id": 423310,
+    "name": "JAMTHURIA"
+  },
+  {
+    "id": 423311,
+    "name": "DEMCHHARA"
+  },
+  {
+    "id": 423312,
+    "name": "URBAN AREA"
+  },
+  {
+    "id": 423313,
+    "name": "KANUICHHARA"
+  },
+  {
+    "id": 423314,
+    "name": "ULTACHHARA"
+  },
+  {
+    "id": 423315,
+    "name": "NALKATA"
+  },
+  {
+    "id": 423316,
+    "name": "KANCHANCHHARA"
+  },
+  {
+    "id": 423317,
+    "name": "LONGTARAI RESERVED FOREST"
+  },
+  {
+    "id": 423318,
+    "name": "M A N U  B L O C K"
+  },
+  {
+    "id": 423319,
+    "name": "CHHAIMAROA"
+  },
+  {
+    "id": 423320,
+    "name": "GANDHIGRAM"
+  },
+  {
+    "id": 423321,
+    "name": "RAMCHANDRANAGAR"
+  },
+  {
+    "id": 423322,
+    "name": "DINAKOBRAPARA"
+  },
+  {
+    "id": 423323,
+    "name": "SIBNAGAR"
+  },
+  {
+    "id": 423324,
+    "name": "HARBANG"
+  },
+  {
+    "id": 423325,
+    "name": "KAMALNAGAR"
+  },
+  {
+    "id": 423326,
+    "name": "RAMKRISHNAPUR"
+  },
+  {
+    "id": 423327,
+    "name": "DEBENDRACHANDRANAGAR"
+  },
+  {
+    "id": 423328,
+    "name": "ASIGHAR"
+  },
+  {
+    "id": 423329,
+    "name": "PATNIPARA"
+  },
+  {
+    "id": 423330,
+    "name": "DAKSHIN MAHARANI"
+  },
+  {
+    "id": 423331,
+    "name": "WAKKINAGAR"
+  },
+  {
+    "id": 423332,
+    "name": "GHILATALI"
+  },
+  {
+    "id": 423333,
+    "name": "PASCHIM KALYANPUR"
+  },
+  {
+    "id": 423334,
+    "name": "PURBA KALYANPUR"
+  },
+  {
+    "id": 423335,
+    "name": "KHENGRAI"
+  },
+  {
+    "id": 423336,
+    "name": "SRIRAMKHARA"
+  },
+  {
+    "id": 423337,
+    "name": "MADHYA KALYANPUR"
+  },
+  {
+    "id": 423338,
+    "name": "TULABAGAN(UTTAR BODHJANGNAGAR)"
+  },
+  {
+    "id": 423339,
+    "name": "THAMAKARI"
+  },
+  {
+    "id": 423340,
+    "name": "ATHARAMURA RESERVED FOREST"
+  },
+  {
+    "id": 423341,
+    "name": "FATIKCHHARA"
+  },
+  {
+    "id": 423342,
+    "name": "BODHJANGNAGAR"
+  },
+  {
+    "id": 423343,
+    "name": "DURGAPUR"
+  },
+  {
+    "id": 423344,
+    "name": "CHANDPUR"
+  },
+  {
+    "id": 423345,
+    "name": "KUNJABAN"
+  },
+  {
+    "id": 423346,
+    "name": "NOAGAON"
+  },
+  {
+    "id": 423347,
+    "name": "UTTAR GHILATALI"
+  },
+  {
+    "id": 423348,
+    "name": "TUICHHAMANKURI"
+  },
+  {
+    "id": 423349,
+    "name": "RAMDAYALBARI"
+  },
+  {
+    "id": 423350,
+    "name": "KARAIBARI"
+  },
+  {
+    "id": 423351,
+    "name": "PAGLABARI"
+  },
+  {
+    "id": 423352,
+    "name": "TUICHINGRAMBARI"
+  },
+  {
+    "id": 423353,
+    "name": "DAKSHIN PRAMODNAGAR"
+  },
+  {
+    "id": 423354,
+    "name": "DWARIKAPUR"
+  },
+  {
+    "id": 423355,
+    "name": "SURENDRANAGAR"
+  },
+  {
+    "id": 423356,
+    "name": "TUIHACHINGBARI"
+  },
+  {
+    "id": 423357,
+    "name": "AKRABARI"
+  },
+  {
+    "id": 423358,
+    "name": "JAJNAKABRABARI"
+  },
+  {
+    "id": 423359,
+    "name": "KAMUKCHHARA"
+  },
+  {
+    "id": 423360,
+    "name": "DOMRAKARIDAK"
+  },
+  {
+    "id": 423361,
+    "name": "LAKSHMINARAYANPUR"
+  },
+  {
+    "id": 423362,
+    "name": "DAKSHIN  RAMCHANDRAGHAT"
+  },
+  {
+    "id": 423363,
+    "name": "SHANTINAGAR"
+  },
+  {
+    "id": 423364,
+    "name": "KALACHHARA"
+  },
+  {
+    "id": 423365,
+    "name": "BADLABARI"
+  },
+  {
+    "id": 423366,
+    "name": "MAINAKBARI"
+  },
+  {
+    "id": 423367,
+    "name": "GAYAMANIBARI"
+  },
+  {
+    "id": 423368,
+    "name": "BAIKUNTHAPUR"
+  },
+  {
+    "id": 423369,
+    "name": "SUBALSINGH"
+  },
+  {
+    "id": 423370,
+    "name": "CHEBRI"
+  },
+  {
+    "id": 423371,
+    "name": "DAKSHIN PADMABIL"
+  },
+  {
+    "id": 423372,
+    "name": "PURBA  RAMCHANDRAGHAT"
+  },
+  {
+    "id": 423373,
+    "name": "BALUABAN"
+  },
+  {
+    "id": 423374,
+    "name": "UTTAR PADMABIL"
+  },
+  {
+    "id": 423375,
+    "name": "RAMKRISHNABARI"
+  },
+  {
+    "id": 423376,
+    "name": "UTTAR RAMCHANDRAGHAT"
+  },
+  {
+    "id": 423377,
+    "name": "PASCHIM RAJNAGAR"
+  },
+  {
+    "id": 423378,
+    "name": "PURBA RAJNAGAR"
+  },
+  {
+    "id": 423379,
+    "name": "UTTAR PADMABIL"
+  },
+  {
+    "id": 423380,
+    "name": "SONATALA"
+  },
+  {
+    "id": 423381,
+    "name": "RATANPUR"
+  },
+  {
+    "id": 423382,
+    "name": "SANKJHOLA"
+  },
+  {
+    "id": 423383,
+    "name": "DHALABIL"
+  },
+  {
+    "id": 423384,
+    "name": "UTTAR DESGHARI"
+  },
+  {
+    "id": 423385,
+    "name": "PURBA CHAMPACHHARA"
+  },
+  {
+    "id": 423386,
+    "name": "MAIDANBARI"
+  },
+  {
+    "id": 423387,
+    "name": "PASCHIM CHAMPACHHARA"
+  },
+  {
+    "id": 423388,
+    "name": "SIKARIBARI"
+  },
+  {
+    "id": 423389,
+    "name": "PURBA BACHAIBARI"
+  },
+  {
+    "id": 423390,
+    "name": "PURBA LAKSHMICHHARA"
+  },
+  {
+    "id": 423391,
+    "name": "REMACHHARA"
+  },
+  {
+    "id": 423392,
+    "name": "PURBA RATACHARA"
+  },
+  {
+    "id": 423393,
+    "name": "PABIACHARA"
+  },
+  {
+    "id": 423394,
+    "name": "GAKULNAGAR"
+  },
+  {
+    "id": 423395,
+    "name": "KARAICHHARA"
+  },
+  {
+    "id": 423396,
+    "name": "BAGAICHHARA"
+  },
+  {
+    "id": 423397,
+    "name": "NALKATA"
+  },
+  {
+    "id": 423398,
+    "name": "LALJURI"
+  },
+  {
+    "id": 423399,
+    "name": "GANGANAGAR"
+  },
+  {
+    "id": 423400,
+    "name": "KUMARGHAT"
+  },
+  {
+    "id": 423401,
+    "name": "DEO RESERVED FOREST"
+  },
+  {
+    "id": 423402,
+    "name": "RAJKANDI"
+  },
+  {
+    "id": 423403,
+    "name": "BANGSUL"
+  },
+  {
+    "id": 423404,
+    "name": "DEO RESERVED FOREST"
+  },
+  {
+    "id": 423405,
+    "name": "PECHARTHAL"
+  },
+  {
+    "id": 423406,
+    "name": "DHANCHHARI"
+  },
+  {
+    "id": 423407,
+    "name": "BIRCHANDRANAGAR"
+  },
+  {
+    "id": 423408,
+    "name": "RADHANAGAR"
+  },
+  {
+    "id": 423409,
+    "name": "KRISHNANAGAR"
+  },
+  {
+    "id": 423410,
+    "name": "SANAIMURI"
+  },
+  {
+    "id": 423411,
+    "name": "NABINCHHARA"
+  },
+  {
+    "id": 423412,
+    "name": "DAKSHIN UNAKUTI R.F."
+  },
+  {
+    "id": 423413,
+    "name": "NATINGCHHARA"
+  },
+  {
+    "id": 423414,
+    "name": "DAKHIN UNOKUTI RESERVED FOREST"
+  },
+  {
+    "id": 423415,
+    "name": "LAKSHMANCHHARA"
+  },
+  {
+    "id": 423416,
+    "name": "JAGANNATHPUR"
+  },
+  {
+    "id": 423417,
+    "name": "JURI R.F."
+  },
+  {
+    "id": 423418,
+    "name": "KACHARCHHARA"
+  },
+  {
+    "id": 423419,
+    "name": "PURBA ANDHARCHHARA"
+  },
+  {
+    "id": 423420,
+    "name": "DHANBILASH"
+  },
+  {
+    "id": 423421,
+    "name": "PIPLACHHARA"
+  },
+  {
+    "id": 423422,
+    "name": "PEKUCHHARA"
+  },
+  {
+    "id": 423423,
+    "name": "FULTALI"
+  },
+  {
+    "id": 423424,
+    "name": "NARENDRANAGAR"
+  },
+  {
+    "id": 423425,
+    "name": "JURI RESERVED FOREST"
+  },
+  {
+    "id": 423426,
+    "name": "DAMCHHARA RESERVED FOREST"
+  },
+  {
+    "id": 423427,
+    "name": "DHATUCHHARA"
+  },
+  {
+    "id": 423428,
+    "name": "JALAI"
+  },
+  {
+    "id": 423429,
+    "name": "JARULTALI"
+  },
+  {
+    "id": 423430,
+    "name": "BILASPUR"
+  },
+  {
+    "id": 423431,
+    "name": "BIRCHANDRANAGAR"
+  },
+  {
+    "id": 423432,
+    "name": "PASCHIM ANDHARCHHARA"
+  },
+  {
+    "id": 423433,
+    "name": "RAHUMCHHARA"
+  },
+  {
+    "id": 423434,
+    "name": "DARANGTILA"
+  },
+  {
+    "id": 423435,
+    "name": "MANIK BHANDER"
+  },
+  {
+    "id": 423436,
+    "name": "DAMCHHARA"
+  },
+  {
+    "id": 423437,
+    "name": "PANISAGAR"
+  },
+  {
+    "id": 423438,
+    "name": "JALABASA"
+  },
+  {
+    "id": 423439,
+    "name": "SONAMUKHI"
+  },
+  {
+    "id": 423440,
+    "name": "KAULIKURA"
+  },
+  {
+    "id": 423441,
+    "name": "KALACHHARA"
+  },
+  {
+    "id": 423442,
+    "name": "KUCHAINALA"
+  },
+  {
+    "id": 423443,
+    "name": "METHIRMIA"
+  },
+  {
+    "id": 423444,
+    "name": "PANCHASI"
+  },
+  {
+    "id": 423445,
+    "name": "BILTHAI"
+  },
+  {
+    "id": 423446,
+    "name": "RANGRUNG"
+  },
+  {
+    "id": 423447,
+    "name": "CHANTAL"
+  },
+  {
+    "id": 423448,
+    "name": "KAMRANGABARI"
+  },
+  {
+    "id": 423449,
+    "name": "ROA"
+  },
+  {
+    "id": 423450,
+    "name": "HARERKHOLA"
+  },
+  {
+    "id": 423451,
+    "name": "MAYACHHARA"
+  },
+  {
+    "id": 423452,
+    "name": "GOURNAGAR"
+  },
+  {
+    "id": 423453,
+    "name": "BHAGABANNAGAR"
+  },
+  {
+    "id": 423454,
+    "name": "DAKSHIN PADMABIL"
+  },
+  {
+    "id": 423455,
+    "name": "MANUVELLY"
+  },
+  {
+    "id": 423456,
+    "name": "RAMNAGAR"
+  },
+  {
+    "id": 423457,
+    "name": "DEOCHHARA"
+  },
+  {
+    "id": 423458,
+    "name": "GOLDHARPUR"
+  },
+  {
+    "id": 423459,
+    "name": "PURBA TILTAI"
+  },
+  {
+    "id": 423460,
+    "name": "PAKHIRBADA"
+  },
+  {
+    "id": 423461,
+    "name": "DEBASTHAL"
+  },
+  {
+    "id": 423462,
+    "name": "UTTAR PADMABIL"
+  },
+  {
+    "id": 423463,
+    "name": "INDURAL"
+  },
+  {
+    "id": 423464,
+    "name": "RAJNAGAR"
+  },
+  {
+    "id": 423465,
+    "name": "KANAKPUR"
+  },
+  {
+    "id": 423466,
+    "name": "ICHAPUR"
+  },
+  {
+    "id": 423467,
+    "name": "UPTAKHALI"
+  },
+  {
+    "id": 423468,
+    "name": "JUBARAJNAGAR"
+  },
+  {
+    "id": 423469,
+    "name": "JUBARAJNAGAR"
+  },
+  {
+    "id": 423470,
+    "name": "PURBA HALFLONG"
+  },
+  {
+    "id": 423471,
+    "name": "SRINATHPUR"
+  },
+  {
+    "id": 423472,
+    "name": "PASCHIM HALFLONG"
+  },
+  {
+    "id": 423473,
+    "name": "BAGBASA"
+  },
+  {
+    "id": 423474,
+    "name": "GANGANAGAR"
+  },
+  {
+    "id": 423475,
+    "name": "SANICHHARA"
+  },
+  {
+    "id": 423476,
+    "name": "BARUAKANDI"
+  },
+  {
+    "id": 423477,
+    "name": "DHARMANAGAR"
+  },
+  {
+    "id": 423478,
+    "name": "DHOLIARKANDI"
+  },
+  {
+    "id": 423479,
+    "name": "DHUPIRBAND"
+  },
+  {
+    "id": 423480,
+    "name": "RADHAPUR"
+  },
+  {
+    "id": 423481,
+    "name": "DEWANPASA"
+  },
+  {
+    "id": 423482,
+    "name": "CHANPUR"
+  },
+  {
+    "id": 423483,
+    "name": "HURUA"
+  },
+  {
+    "id": 423484,
+    "name": "PRATYEKRAY"
+  },
+  {
+    "id": 423485,
+    "name": "LAXMINAGAR"
+  },
+  {
+    "id": 423486,
+    "name": "LCHAILALCHARA"
+  },
+  {
+    "id": 423487,
+    "name": "NOAGAON"
+  },
+  {
+    "id": 423488,
+    "name": "CHURIBARI"
+  },
+  {
+    "id": 423489,
+    "name": "KADAMTALA"
+  },
+  {
+    "id": 423490,
+    "name": "SARASPUR"
+  },
+  {
+    "id": 423491,
+    "name": "PASCHIM TILTHAI"
+  },
+  {
+    "id": 423492,
+    "name": "FATIKRAY"
+  },
+  {
+    "id": 423493,
+    "name": "CENTRAL CATCHMENT RESERVED FOR"
+  },
+  {
+    "id": 423494,
+    "name": "SINGARBIL"
+  },
+  {
+    "id": 423495,
+    "name": "NARSINGARH"
+  },
+  {
+    "id": 423496,
+    "name": "LAXMILUNGA"
+  },
+  {
+    "id": 423497,
+    "name": "BAMULIA"
+  },
+  {
+    "id": 423498,
+    "name": "TARANAGAR"
+  },
+  {
+    "id": 423499,
+    "name": "KALKALIA"
+  },
+  {
+    "id": 423500,
+    "name": "MOHANPUR"
+  },
+  {
+    "id": 423501,
+    "name": "BIJOYNAGAR"
+  },
+  {
+    "id": 423502,
+    "name": "MANTALA"
+  },
+  {
+    "id": 423503,
+    "name": "ISANPUR"
+  },
+  {
+    "id": 423504,
+    "name": "GANKI"
+  },
+  {
+    "id": 423505,
+    "name": "PURBA  BELCHHARA"
+  },
+  {
+    "id": 423506,
+    "name": "GANGANAGAR"
+  },
+  {
+    "id": 423507,
+    "name": "PAHARMURA"
+  },
+  {
+    "id": 423508,
+    "name": "PASCHIM BELCHHARA"
+  },
+  {
+    "id": 423509,
+    "name": "MEGHLIBAND"
+  },
+  {
+    "id": 423510,
+    "name": "KHOWAI"
+  },
+  {
+    "id": 423511,
+    "name": "KHENGRABARI"
+  },
+  {
+    "id": 423512,
+    "name": "PASCHIM SINGICHHARA"
+  },
+  {
+    "id": 423513,
+    "name": "PURBA SIMNA"
+  },
+  {
+    "id": 423514,
+    "name": "PURBA  SINGICHHARA"
+  },
+  {
+    "id": 423515,
+    "name": "PASCHIM SIMNA"
+  },
+  {
+    "id": 423516,
+    "name": "PASCHIM BACHAIBARI"
+  },
+  {
+    "id": 423517,
+    "name": "SAYDACHARA"
+  },
+  {
+    "id": 423518,
+    "name": "CHHATRAI"
+  },
+  {
+    "id": 423519,
+    "name": "SUKHAIBARI"
+  },
+  {
+    "id": 423520,
+    "name": "PASCHIM LAKSHMICHHARA"
+  },
+  {
+    "id": 423521,
+    "name": "SRIRAMPUR"
+  },
+  {
+    "id": 423522,
+    "name": "PURBA KARANGICHHARA"
+  },
+  {
+    "id": 423523,
+    "name": "LAMBUCHHARA"
+  },
+  {
+    "id": 423524,
+    "name": "PASCHIM KARANGICHHARA"
+  },
+  {
+    "id": 423525,
+    "name": "DARANGTILA"
+  },
+  {
+    "id": 423526,
+    "name": "ASHRAMBARI"
+  },
+  {
+    "id": 423527,
+    "name": "MARACHHARA"
+  },
+  {
+    "id": 423528,
+    "name": "BISHNUPUR"
+  },
+  {
+    "id": 423529,
+    "name": "BARASURMA"
+  },
+  {
+    "id": 423530,
+    "name": "BANBAZAR"
+  },
+  {
+    "id": 423531,
+    "name": "HALHULI"
+  },
+  {
+    "id": 423532,
+    "name": "KAMALPUR"
+  },
+  {
+    "id": 423533,
+    "name": "SAMRUHALAI RESERVED FOREST"
+  },
+  {
+    "id": 423534,
+    "name": "DAKSHIN BILASCHHARA"
+  },
+  {
+    "id": 423535,
+    "name": "MOHANPUR"
+  },
+  {
+    "id": 423536,
+    "name": "GANGANAGAR"
+  },
+  {
+    "id": 423537,
+    "name": "CHAMUBASTI"
+  },
+  {
+    "id": 423538,
+    "name": "UTTAR BILASCHHARA"
+  },
+  {
+    "id": 423539,
+    "name": "GALAKPUR"
+  },
+  {
+    "id": 423540,
+    "name": "HALAICHARA"
+  },
+  {
+    "id": 423541,
+    "name": "SRIRAMPUR"
+  },
+  {
+    "id": 423542,
+    "name": "CHANDIPUR"
+  },
+  {
+    "id": 423543,
+    "name": "KAILASHAHAR"
+  },
+  {
+    "id": 423544,
+    "name": "MURTICHHARA"
+  },
+  {
+    "id": 423545,
+    "name": "LAKSHMIPUR"
+  },
+  {
+    "id": 423546,
+    "name": "SAMRURPA"
+  },
+  {
+    "id": 423547,
+    "name": "UTTAR UNOKUTI RESERVED FOREST"
+  },
+  {
+    "id": 423548,
+    "name": "BALIDHUM"
+  },
+  {
+    "id": 423549,
+    "name": "DOWRACHHARA"
+  },
+  {
+    "id": 423550,
+    "name": "TILAGAON"
+  },
+  {
+    "id": 423551,
+    "name": "HIRACHHARA"
+  },
+  {
+    "id": 423552,
+    "name": "IRANI"
+  },
+  {
+    "id": 423553,
+    "name": "BALIDHUM"
+  },
+  {
+    "id": 423554,
+    "name": "NAGAR PANCHYAT"
+  },
+  {
+    "id": 423555,
+    "name": "LATIAPUR"
+  },
+  {
+    "id": 423556,
+    "name": "KHOWRABIL"
+  },
+  {
+    "id": 423557,
+    "name": "RANGAUTI"
+  },
+  {
+    "id": 423558,
+    "name": "BHAGYAPUR"
+  },
+  {
+    "id": 423559,
+    "name": "R F"
+  },
+  {
+    "id": 423560,
+    "name": "RAGNA"
+  },
+  {
+    "id": 423561,
+    "name": "BISHNUPUR"
+  },
+  {
+    "id": 423562,
+    "name": "MESHPUR"
+  },
+  {
+    "id": 423563,
+    "name": "SARALA"
+  },
+  {
+    "id": 423564,
+    "name": "BRAJENDRANAGAR"
+  },
+  {
+    "id": 423565,
+    "name": "KURTI"
+  },
+  {
+    "id": 423566,
+    "name": "PEARACHARA"
+  },
+  {
+    "id": 423567,
+    "name": "RANIBARI"
+  },
+  {
+    "id": 423568,
+    "name": "SATSANGAM"
+  },
+  {
+    "id": 423569,
+    "name": "CHOYGHARIA"
+  },
+  {
+    "id": 423570,
+    "name": "PEKURJALA"
+  },
+  {
+    "id": 423571,
+    "name": "UTTAR DEBENDRACHANDRANAGAR"
+  },
+  {
+    "id": 423572,
+    "name": "MAHARANIPUR"
+  },
+  {
+    "id": 423573,
+    "name": "UTTAR PRAMODNAGAR"
+  },
+  {
+    "id": 423574,
+    "name": "DAKSHIN MACHMARA"
+  },
+  {
+    "id": 423575,
+    "name": "PURBA MANPUI"
+  },
+  {
+    "id": 423576,
+    "name": "KAMESWAR"
+  },
+  {
+    "id": 423577,
+    "name": "PATICHHARI"
+  },
+  {
+    "id": 423578,
+    "name": "BAGABASA"
+  },
+  {
+    "id": 423579,
+    "name": "UJAN MACHHMARA RF"
+  },
+  {
+    "id": 423580,
+    "name": "BISHNUPUR"
+  },
+  {
+    "id": 423581,
+    "name": "DENGDUNG"
+  },
+  {
+    "id": 423582,
+    "name": "TAIRBHUMA"
+  },
+  {
+    "id": 423583,
+    "name": "LAOGANG"
+  }
+]

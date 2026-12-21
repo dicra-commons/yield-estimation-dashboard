@@ -1,0 +1,6494 @@
+[
+  {
+    "id": 191041,
+    "name": "ERATTU"
+  },
+  {
+    "id": 191042,
+    "name": "PERINGANAD"
+  },
+  {
+    "id": 191043,
+    "name": "PALLIKKAL"
+  },
+  {
+    "id": 191044,
+    "name": "KADAMBANAD"
+  },
+  {
+    "id": 191045,
+    "name": "KODUMON"
+  },
+  {
+    "id": 191046,
+    "name": "PANTALAM TEKKEKARA"
+  },
+  {
+    "id": 191047,
+    "name": "ADUR"
+  },
+  {
+    "id": 191048,
+    "name": "ENADIMANGALAM"
+  },
+  {
+    "id": 191049,
+    "name": "EZHAMKULAM"
+  },
+  {
+    "id": 191050,
+    "name": "KURUMBALA"
+  },
+  {
+    "id": 191051,
+    "name": "PANTALAM"
+  },
+  {
+    "id": 191052,
+    "name": "ENATTU"
+  },
+  {
+    "id": 191053,
+    "name": "EZHAMKULAM"
+  },
+  {
+    "id": 191054,
+    "name": "KANGAZHA"
+  },
+  {
+    "id": 191055,
+    "name": "NEDUMKUNNAM"
+  },
+  {
+    "id": 191056,
+    "name": "KARUKACHAL"
+  },
+  {
+    "id": 191057,
+    "name": "MADAPPALLI"
+  },
+  {
+    "id": 191058,
+    "name": "KURICHI"
+  },
+  {
+    "id": 191059,
+    "name": "VAZHAPPALLI WEST"
+  },
+  {
+    "id": 191060,
+    "name": "VAZHUR"
+  },
+  {
+    "id": 191061,
+    "name": "VELLAVUR"
+  },
+  {
+    "id": 191062,
+    "name": "VAKATTANAM"
+  },
+  {
+    "id": 191063,
+    "name": "TOTTAKKADU"
+  },
+  {
+    "id": 191064,
+    "name": "CHETTIPUZHA"
+  },
+  {
+    "id": 191065,
+    "name": "CHANGANASSERI"
+  },
+  {
+    "id": 191066,
+    "name": "VAZHAPPALLI EAST"
+  },
+  {
+    "id": 191067,
+    "name": "TRIKKODITTANAM"
+  },
+  {
+    "id": 191068,
+    "name": "PAYIPPAD"
+  },
+  {
+    "id": 191069,
+    "name": "NAGARUR"
+  },
+  {
+    "id": 191070,
+    "name": "PULIMATTU"
+  },
+  {
+    "id": 191071,
+    "name": "KODUVAZHANNUR"
+  },
+  {
+    "id": 191072,
+    "name": "PAZHAYAKUNNUMEL"
+  },
+  {
+    "id": 191073,
+    "name": "KILIMANUR"
+  },
+  {
+    "id": 191074,
+    "name": "KIZHVALLAM KUNDALLUR"
+  },
+  {
+    "id": 191075,
+    "name": "CHIRAYINKIL"
+  },
+  {
+    "id": 191076,
+    "name": "KIZHATTINGAL"
+  },
+  {
+    "id": 191077,
+    "name": "VAKKAM"
+  },
+  {
+    "id": 191078,
+    "name": "KADAKKAVUR"
+  },
+  {
+    "id": 191079,
+    "name": "ILAMBA MUDAKKAL"
+  },
+  {
+    "id": 191080,
+    "name": "IDAKKOD"
+  },
+  {
+    "id": 191081,
+    "name": "ATTINGAL AVANAVANCHERI"
+  },
+  {
+    "id": 191082,
+    "name": "KARAVARAM"
+  },
+  {
+    "id": 191083,
+    "name": "ALAMKOD"
+  },
+  {
+    "id": 191084,
+    "name": "VELLALLUR"
+  },
+  {
+    "id": 191085,
+    "name": "AZHUR"
+  },
+  {
+    "id": 191086,
+    "name": "ANAVERATTI"
+  },
+  {
+    "id": 191087,
+    "name": "PALLIVASAL"
+  },
+  {
+    "id": 191088,
+    "name": "KUNJITANNI"
+  },
+  {
+    "id": 191089,
+    "name": "KANNAN DEVAN HILLS"
+  },
+  {
+    "id": 191090,
+    "name": "MARAYUR"
+  },
+  {
+    "id": 191091,
+    "name": "KIZHAMDUR"
+  },
+  {
+    "id": 191092,
+    "name": "KOTTAMBUR"
+  },
+  {
+    "id": 191093,
+    "name": "VATTAVADA"
+  },
+  {
+    "id": 191094,
+    "name": "MANNAMKANDAM"
+  },
+  {
+    "id": 191095,
+    "name": "MANKULAM"
+  },
+  {
+    "id": 191096,
+    "name": "VELLATTUVAL"
+  },
+  {
+    "id": 191097,
+    "name": "KANDALUR"
+  },
+  {
+    "id": 191098,
+    "name": "CHINNAKANAL"
+  },
+  {
+    "id": 191099,
+    "name": "MALAPPURAM"
+  },
+  {
+    "id": 191100,
+    "name": "MELMURI"
+  },
+  {
+    "id": 191101,
+    "name": "PANAKKAD"
+  },
+  {
+    "id": 191102,
+    "name": "URAKAM"
+  },
+  {
+    "id": 191103,
+    "name": "PUKKOTTUR"
+  },
+  {
+    "id": 191104,
+    "name": "MANJERI"
+  },
+  {
+    "id": 191105,
+    "name": "NARUKARA"
+  },
+  {
+    "id": 191106,
+    "name": "PAYYANAD"
+  },
+  {
+    "id": 191107,
+    "name": "ELANKUR"
+  },
+  {
+    "id": 191108,
+    "name": "VETTIKKATTIRI"
+  },
+  {
+    "id": 191109,
+    "name": "PANDIKKAD"
+  },
+  {
+    "id": 191110,
+    "name": "CHEMBRASSERI"
+  },
+  {
+    "id": 191111,
+    "name": "PARAKKA MANNA"
+  },
+  {
+    "id": 191112,
+    "name": "EDAVANNA"
+  },
+  {
+    "id": 191113,
+    "name": "KAVANUR"
+  },
+  {
+    "id": 191114,
+    "name": "KIZHUPARAMBA"
+  },
+  {
+    "id": 191115,
+    "name": "ARIKKOD"
+  },
+  {
+    "id": 191116,
+    "name": "URANGATTIRI"
+  },
+  {
+    "id": 191117,
+    "name": "PULPATTA"
+  },
+  {
+    "id": 191118,
+    "name": "VETTILAPPARA"
+  },
+  {
+    "id": 191119,
+    "name": "ANAKKAYAM"
+  },
+  {
+    "id": 191120,
+    "name": "PANDALUR"
+  },
+  {
+    "id": 191121,
+    "name": "KARAKKUNNU"
+  },
+  {
+    "id": 191122,
+    "name": "TRIKKALANGOD"
+  },
+  {
+    "id": 191123,
+    "name": "KONNATTADI"
+  },
+  {
+    "id": 191124,
+    "name": "VATTIKUDI"
+  },
+  {
+    "id": 191125,
+    "name": "UPPUTODU"
+  },
+  {
+    "id": 191126,
+    "name": "TANKAMANI"
+  },
+  {
+    "id": 191127,
+    "name": "KANJIKKUZHI"
+  },
+  {
+    "id": 191128,
+    "name": "PAINAVU"
+  },
+  {
+    "id": 191129,
+    "name": "AYYAPPANKOIL"
+  },
+  {
+    "id": 191130,
+    "name": "KATTAPPANA"
+  },
+  {
+    "id": 191131,
+    "name": "KANJIRAPALLI"
+  },
+  {
+    "id": 191132,
+    "name": "ELAMKULAM"
+  },
+  {
+    "id": 191133,
+    "name": "ERUMELI SOUTH"
+  },
+  {
+    "id": 191134,
+    "name": "CHERUVALLI"
+  },
+  {
+    "id": 191135,
+    "name": "KUVAPALLI"
+  },
+  {
+    "id": 191136,
+    "name": "MUNDAKKAYAM"
+  },
+  {
+    "id": 191137,
+    "name": "MUTTIKKAL"
+  },
+  {
+    "id": 191138,
+    "name": "EDAKUNNAM"
+  },
+  {
+    "id": 191139,
+    "name": "CHIRAKKADAVU"
+  },
+  {
+    "id": 191140,
+    "name": "MANIMALA"
+  },
+  {
+    "id": 191141,
+    "name": "ERUMELI NORTH"
+  },
+  {
+    "id": 191142,
+    "name": "ELIKULAM"
+  },
+  {
+    "id": 191143,
+    "name": "MALAYINKIZH"
+  },
+  {
+    "id": 191144,
+    "name": "VILAVURKAL"
+  },
+  {
+    "id": 191145,
+    "name": "KULATTUMMEL"
+  },
+  {
+    "id": 191146,
+    "name": "VIRANAKAVU"
+  },
+  {
+    "id": 191147,
+    "name": "KALLIKKAD"
+  },
+  {
+    "id": 191148,
+    "name": "AMBURI"
+  },
+  {
+    "id": 191149,
+    "name": "VILAPPIL"
+  },
+  {
+    "id": 191150,
+    "name": "KIZHAVUR"
+  },
+  {
+    "id": 191151,
+    "name": "OTTASEKHARAMANGALAM"
+  },
+  {
+    "id": 191152,
+    "name": "MARANALLUR"
+  },
+  {
+    "id": 191153,
+    "name": "MANNURKARA"
+  },
+  {
+    "id": 191154,
+    "name": "VAZHICHAL"
+  },
+  {
+    "id": 191155,
+    "name": "ADINADU"
+  },
+  {
+    "id": 191156,
+    "name": "KARUNAGAPALLI"
+  },
+  {
+    "id": 191157,
+    "name": "AYANAVELIKULANGARA"
+  },
+  {
+    "id": 191158,
+    "name": "KLAPPANA"
+  },
+  {
+    "id": 191159,
+    "name": "OCHIRA"
+  },
+  {
+    "id": 191160,
+    "name": "KULASEKHARAPURAM"
+  },
+  {
+    "id": 191161,
+    "name": "TAZHAVA"
+  },
+  {
+    "id": 191162,
+    "name": "PAVUMBA"
+  },
+  {
+    "id": 191163,
+    "name": "TODIYUR"
+  },
+  {
+    "id": 191164,
+    "name": "KALLERIBHAGAM"
+  },
+  {
+    "id": 191165,
+    "name": "VADAKKUMTALA"
+  },
+  {
+    "id": 191166,
+    "name": "KULASEKHARAPURAM"
+  },
+  {
+    "id": 191167,
+    "name": "CHAVARA"
+  },
+  {
+    "id": 191168,
+    "name": "TEVALAKKARA"
+  },
+  {
+    "id": 191169,
+    "name": "NINIAKARA"
+  },
+  {
+    "id": 191170,
+    "name": "KARUNAGAPALLI"
+  },
+  {
+    "id": 191171,
+    "name": "MINAD"
+  },
+  {
+    "id": 191172,
+    "name": "CHERAKARA"
+  },
+  {
+    "id": 191173,
+    "name": "PALLIMAN"
+  },
+  {
+    "id": 191174,
+    "name": "ADICHANALLUR"
+  },
+  {
+    "id": 191175,
+    "name": "NEDUMPANA"
+  },
+  {
+    "id": 191176,
+    "name": "KOTTANGARA"
+  },
+  {
+    "id": 191177,
+    "name": "ELAMBALLUR"
+  },
+  {
+    "id": 191178,
+    "name": "MANROTURUTTU"
+  },
+  {
+    "id": 191179,
+    "name": "TRIKKARUVA"
+  },
+  {
+    "id": 191180,
+    "name": "SAKTIKULANGARA"
+  },
+  {
+    "id": 191181,
+    "name": "TRIKKADAVUR"
+  },
+  {
+    "id": 191182,
+    "name": "KOLLAM"
+  },
+  {
+    "id": 191183,
+    "name": "KIZHAKKE KALLADA"
+  },
+  {
+    "id": 191184,
+    "name": "MULAVANA"
+  },
+  {
+    "id": 191185,
+    "name": "PUTAKULAM"
+  },
+  {
+    "id": 191186,
+    "name": "PARIPPALLI"
+  },
+  {
+    "id": 191187,
+    "name": "KALLUVATUKKAL"
+  },
+  {
+    "id": 191188,
+    "name": "TRIKKOVILVATTAM"
+  },
+  {
+    "id": 191189,
+    "name": "TAZHUTTALA"
+  },
+  {
+    "id": 191190,
+    "name": "KILIKKOLLUR"
+  },
+  {
+    "id": 191191,
+    "name": "PANAYAM"
+  },
+  {
+    "id": 191192,
+    "name": "PERINAD"
+  },
+  {
+    "id": 191193,
+    "name": "MANGAD"
+  },
+  {
+    "id": 191194,
+    "name": "MUNDAKKAL"
+  },
+  {
+    "id": 191195,
+    "name": "IRAVIPURAM"
+  },
+  {
+    "id": 191196,
+    "name": "VADAKKEVILA"
+  },
+  {
+    "id": 191197,
+    "name": "MAYYANAD"
+  },
+  {
+    "id": 191198,
+    "name": "PARAVUR"
+  },
+  {
+    "id": 191199,
+    "name": "KOTTAPURAM"
+  },
+  {
+    "id": 191200,
+    "name": "CHERUKAVU"
+  },
+  {
+    "id": 191201,
+    "name": "CHELAMBRA"
+  },
+  {
+    "id": 191202,
+    "name": "PULIKKAL"
+  },
+  {
+    "id": 191203,
+    "name": "KONDOTTI"
+  },
+  {
+    "id": 191204,
+    "name": "VILAYIL"
+  },
+  {
+    "id": 191205,
+    "name": "CHIKKOD"
+  },
+  {
+    "id": 191206,
+    "name": "MORAYUR"
+  },
+  {
+    "id": 191207,
+    "name": "KUZHIMANNA"
+  },
+  {
+    "id": 191208,
+    "name": "NEDIYIRUPPU"
+  },
+  {
+    "id": 191209,
+    "name": "PALLIKKAL"
+  },
+  {
+    "id": 191210,
+    "name": "VAZHAKKAD"
+  },
+  {
+    "id": 191211,
+    "name": "VAZHAYUR"
+  },
+  {
+    "id": 191212,
+    "name": "KONNI"
+  },
+  {
+    "id": 191213,
+    "name": "KUDAL"
+  },
+  {
+    "id": 191214,
+    "name": "KOTTAYAM"
+  },
+  {
+    "id": 191215,
+    "name": "PRAMATAM"
+  },
+  {
+    "id": 191216,
+    "name": "IRAMAN"
+  },
+  {
+    "id": 191217,
+    "name": "TANNITOD"
+  },
+  {
+    "id": 191218,
+    "name": "CHITTAR SITATODU"
+  },
+  {
+    "id": 191219,
+    "name": "ARUVAPALAM"
+  },
+  {
+    "id": 191220,
+    "name": "MYLAPRA"
+  },
+  {
+    "id": 191221,
+    "name": "VALLIKKOD"
+  },
+  {
+    "id": 191222,
+    "name": "KALANJUR"
+  },
+  {
+    "id": 191223,
+    "name": "MALAYALAPPUZHA"
+  },
+  {
+    "id": 191224,
+    "name": "KONNITTAZHAM"
+  },
+  {
+    "id": 191225,
+    "name": "KONNI"
+  },
+  {
+    "id": 191226,
+    "name": "KULAKKADA"
+  },
+  {
+    "id": 191227,
+    "name": "KALAYAPURAM"
+  },
+  {
+    "id": 191228,
+    "name": "MAILAM"
+  },
+  {
+    "id": 191229,
+    "name": "PUTTUR"
+  },
+  {
+    "id": 191230,
+    "name": "NEDUVATTUR"
+  },
+  {
+    "id": 191231,
+    "name": "UMMANNUR"
+  },
+  {
+    "id": 191232,
+    "name": "KOTTUKKAL"
+  },
+  {
+    "id": 191233,
+    "name": "VELINALLUR"
+  },
+  {
+    "id": 191234,
+    "name": "ELAMADU"
+  },
+  {
+    "id": 191235,
+    "name": "CHADAYAMANGALAM"
+  },
+  {
+    "id": 191236,
+    "name": "NILAMEL"
+  },
+  {
+    "id": 191237,
+    "name": "KADAKKAL"
+  },
+  {
+    "id": 191238,
+    "name": "CHITARA"
+  },
+  {
+    "id": 191239,
+    "name": "MANGOD"
+  },
+  {
+    "id": 191240,
+    "name": "KUMMIL"
+  },
+  {
+    "id": 191241,
+    "name": "ODANAVATTAM"
+  },
+  {
+    "id": 191242,
+    "name": "KARIPRA"
+  },
+  {
+    "id": 191243,
+    "name": "VELIYAM"
+  },
+  {
+    "id": 191244,
+    "name": "PUYAPPALLI"
+  },
+  {
+    "id": 191245,
+    "name": "PAVITRESWARAM"
+  },
+  {
+    "id": 191246,
+    "name": "EZHUKONE"
+  },
+  {
+    "id": 191247,
+    "name": "KOTTARAKARA"
+  },
+  {
+    "id": 191248,
+    "name": "MELILA"
+  },
+  {
+    "id": 191249,
+    "name": "VETTIKKAVALA"
+  },
+  {
+    "id": 191250,
+    "name": "CHAKKUVARAKKAL"
+  },
+  {
+    "id": 191251,
+    "name": "ITTIVA"
+  },
+  {
+    "id": 191252,
+    "name": "VALAKAM"
+  },
+  {
+    "id": 191253,
+    "name": "AGALAKUNNAM"
+  },
+  {
+    "id": 191254,
+    "name": "AYARKUNNAM"
+  },
+  {
+    "id": 191255,
+    "name": "PERUR"
+  },
+  {
+    "id": 191256,
+    "name": "ETTUMANUR"
+  },
+  {
+    "id": 191257,
+    "name": "ADIRAMPUZHA"
+  },
+  {
+    "id": 191258,
+    "name": "KAIPPUZHA"
+  },
+  {
+    "id": 191259,
+    "name": "ARPUKARA"
+  },
+  {
+    "id": 191260,
+    "name": "CHENGALAM"
+  },
+  {
+    "id": 191261,
+    "name": "KUMARAKOM"
+  },
+  {
+    "id": 191262,
+    "name": "TIRUVARPU"
+  },
+  {
+    "id": 191263,
+    "name": "VELUR"
+  },
+  {
+    "id": 191264,
+    "name": "PANACHIKAD"
+  },
+  {
+    "id": 191265,
+    "name": "NATTAGAM"
+  },
+  {
+    "id": 191266,
+    "name": "PAMBADI"
+  },
+  {
+    "id": 191267,
+    "name": "MINADAM"
+  },
+  {
+    "id": 191268,
+    "name": "KUROPPADA"
+  },
+  {
+    "id": 191269,
+    "name": "ANIKAD"
+  },
+  {
+    "id": 191270,
+    "name": "MANARKAD"
+  },
+  {
+    "id": 191271,
+    "name": "VIJAYAPURAM"
+  },
+  {
+    "id": 191272,
+    "name": "KOTTAYAM"
+  },
+  {
+    "id": 191273,
+    "name": "PUDUPALLI"
+  },
+  {
+    "id": 191274,
+    "name": "AIMANAM"
+  },
+  {
+    "id": 191275,
+    "name": "ONAMTURUTTU"
+  },
+  {
+    "id": 191276,
+    "name": "PERUMBAIKAD"
+  },
+  {
+    "id": 191277,
+    "name": "CHENGALAM EAST"
+  },
+  {
+    "id": 191278,
+    "name": "CHAKKITTAPARA"
+  },
+  {
+    "id": 191279,
+    "name": "CHANGAROTT"
+  },
+  {
+    "id": 191280,
+    "name": "PERAMBRA"
+  },
+  {
+    "id": 191281,
+    "name": "KUTTALI"
+  },
+  {
+    "id": 191282,
+    "name": "ERAVATTUR"
+  },
+  {
+    "id": 191283,
+    "name": "PALERI"
+  },
+  {
+    "id": 191284,
+    "name": "ULLIYERI"
+  },
+  {
+    "id": 191285,
+    "name": "AVIDANALLUR"
+  },
+  {
+    "id": 191286,
+    "name": "BALUSSERI"
+  },
+  {
+    "id": 191287,
+    "name": "ATTOLI"
+  },
+  {
+    "id": 191288,
+    "name": "KURACHUND"
+  },
+  {
+    "id": 191289,
+    "name": "PAYYOLI"
+  },
+  {
+    "id": 191290,
+    "name": "IRINGAL"
+  },
+  {
+    "id": 191291,
+    "name": "CHERUVANNUR"
+  },
+  {
+    "id": 191292,
+    "name": "MEPPAIUR"
+  },
+  {
+    "id": 191293,
+    "name": "KOZHUKALLUR"
+  },
+  {
+    "id": 191294,
+    "name": "TURAYUR"
+  },
+  {
+    "id": 191295,
+    "name": "KIZHARIYUR"
+  },
+  {
+    "id": 191296,
+    "name": "MUDADI"
+  },
+  {
+    "id": 191297,
+    "name": "VIYYUR"
+  },
+  {
+    "id": 191298,
+    "name": "ARIKKULAM"
+  },
+  {
+    "id": 191299,
+    "name": "NADUVANNUR"
+  },
+  {
+    "id": 191300,
+    "name": "NOCHCHAD"
+  },
+  {
+    "id": 191301,
+    "name": "KAYANNA"
+  },
+  {
+    "id": 191302,
+    "name": "CHENGOTTUKAVU"
+  },
+  {
+    "id": 191303,
+    "name": "PANTALAYINI"
+  },
+  {
+    "id": 191304,
+    "name": "TIKKODI"
+  },
+  {
+    "id": 191305,
+    "name": "CHEMANCHERI"
+  },
+  {
+    "id": 191306,
+    "name": "CHEMBANOD"
+  },
+  {
+    "id": 191307,
+    "name": "ERAVATTUR"
+  },
+  {
+    "id": 191308,
+    "name": "KOTTUR"
+  },
+  {
+    "id": 191309,
+    "name": "ILANTUR"
+  },
+  {
+    "id": 191310,
+    "name": "NARANGANAM"
+  },
+  {
+    "id": 191311,
+    "name": "KOZHANCHERI"
+  },
+  {
+    "id": 191312,
+    "name": "MALLAPPUZHASSERI"
+  },
+  {
+    "id": 191313,
+    "name": "ARANMULA"
+  },
+  {
+    "id": 191314,
+    "name": "KIDANGANNUR"
+  },
+  {
+    "id": 191315,
+    "name": "MEZHUVELI"
+  },
+  {
+    "id": 191316,
+    "name": "KULANADA"
+  },
+  {
+    "id": 191317,
+    "name": "CHENNIRKARA"
+  },
+  {
+    "id": 191318,
+    "name": "PATTANAMTITTA"
+  },
+  {
+    "id": 191319,
+    "name": "OMALLUR"
+  },
+  {
+    "id": 191320,
+    "name": "KOTTULI"
+  },
+  {
+    "id": 191321,
+    "name": "CHEVAYUR"
+  },
+  {
+    "id": 191322,
+    "name": "VALAVANAD"
+  },
+  {
+    "id": 191323,
+    "name": "PANTIRANKAVU"
+  },
+  {
+    "id": 191324,
+    "name": "KODIYATTUR"
+  },
+  {
+    "id": 191325,
+    "name": "TALAKKULATTUR"
+  },
+  {
+    "id": 191326,
+    "name": "CHELANNUR"
+  },
+  {
+    "id": 191327,
+    "name": "KAKKUR"
+  },
+  {
+    "id": 191328,
+    "name": "NANMANDA"
+  },
+  {
+    "id": 191329,
+    "name": "RAMANATTUKARA"
+  },
+  {
+    "id": 191330,
+    "name": "FEROKH"
+  },
+  {
+    "id": 191331,
+    "name": "KARUVANTURUTTI"
+  },
+  {
+    "id": 191332,
+    "name": "KADALUNDI"
+  },
+  {
+    "id": 191333,
+    "name": "BEYPORE"
+  },
+  {
+    "id": 191334,
+    "name": "CHERUVANNUR"
+  },
+  {
+    "id": 191335,
+    "name": "PANNIANKARA"
+  },
+  {
+    "id": 191336,
+    "name": "NAGARAM"
+  },
+  {
+    "id": 191337,
+    "name": "KASABA"
+  },
+  {
+    "id": 191338,
+    "name": "KACHERI"
+  },
+  {
+    "id": 191339,
+    "name": "VENGERI"
+  },
+  {
+    "id": 191340,
+    "name": "KAKKODI"
+  },
+  {
+    "id": 191341,
+    "name": "ELATTUR"
+  },
+  {
+    "id": 191342,
+    "name": "PUTIYANGADI"
+  },
+  {
+    "id": 191343,
+    "name": "NILESWARAM"
+  },
+  {
+    "id": 191344,
+    "name": "CHATAMANGALAM"
+  },
+  {
+    "id": 191345,
+    "name": "PULAKKOD"
+  },
+  {
+    "id": 191346,
+    "name": "KUTTIKKATTUR"
+  },
+  {
+    "id": 191347,
+    "name": "PERUNANNA"
+  },
+  {
+    "id": 191348,
+    "name": "NELLIKKOD"
+  },
+  {
+    "id": 191349,
+    "name": "OLAVANNA"
+  },
+  {
+    "id": 191350,
+    "name": "KAKKAD"
+  },
+  {
+    "id": 191351,
+    "name": "TAZHAKKOD"
+  },
+  {
+    "id": 191352,
+    "name": "KUMARANALLUR"
+  },
+  {
+    "id": 191353,
+    "name": "CHELAVUR"
+  },
+  {
+    "id": 191354,
+    "name": "MADAVUR"
+  },
+  {
+    "id": 191355,
+    "name": "KURUVATTUR"
+  },
+  {
+    "id": 191356,
+    "name": "KUNNAMANGALAM"
+  },
+  {
+    "id": 191357,
+    "name": "PERUVAYAL"
+  },
+  {
+    "id": 191358,
+    "name": "MAVUR"
+  },
+  {
+    "id": 191359,
+    "name": "MAINAGAPPALLI"
+  },
+  {
+    "id": 191360,
+    "name": "SASTAMKOTTA"
+  },
+  {
+    "id": 191361,
+    "name": "KUNNATTUR"
+  },
+  {
+    "id": 191362,
+    "name": "SURANADU NORTH"
+  },
+  {
+    "id": 191363,
+    "name": "PORUVAZHY"
+  },
+  {
+    "id": 191364,
+    "name": "SURANADU SOUTH"
+  },
+  {
+    "id": 191365,
+    "name": "WESTERN KALLADA"
+  },
+  {
+    "id": 191366,
+    "name": "RAMAPURAM"
+  },
+  {
+    "id": 191367,
+    "name": "KIDANGUR"
+  },
+  {
+    "id": 191368,
+    "name": "ELAKAD"
+  },
+  {
+    "id": 191369,
+    "name": "PULIVANNUR"
+  },
+  {
+    "id": 191370,
+    "name": "MINACHIL"
+  },
+  {
+    "id": 191371,
+    "name": "PUVARANI"
+  },
+  {
+    "id": 191372,
+    "name": "LALAM"
+  },
+  {
+    "id": 191373,
+    "name": "TALAPPALAM"
+  },
+  {
+    "id": 191374,
+    "name": "IRATTUPETTA"
+  },
+  {
+    "id": 191375,
+    "name": "PUNJAR NADUBHAGAM"
+  },
+  {
+    "id": 191376,
+    "name": "TIKOY"
+  },
+  {
+    "id": 191377,
+    "name": "PUNJAR VADAKKEKARA"
+  },
+  {
+    "id": 191378,
+    "name": "MUNNILAVU"
+  },
+  {
+    "id": 191379,
+    "name": "PUNJAR TEKKEKARA"
+  },
+  {
+    "id": 191380,
+    "name": "KONDUR"
+  },
+  {
+    "id": 191381,
+    "name": "MONIPPALLI"
+  },
+  {
+    "id": 191382,
+    "name": "KURICHITTANAM"
+  },
+  {
+    "id": 191383,
+    "name": "VALLICHIRA"
+  },
+  {
+    "id": 191384,
+    "name": "KADANAD"
+  },
+  {
+    "id": 191385,
+    "name": "BHARANANGANAM"
+  },
+  {
+    "id": 191386,
+    "name": "MELUKAVU"
+  },
+  {
+    "id": 191387,
+    "name": "KANAKKARI"
+  },
+  {
+    "id": 191388,
+    "name": "KURAVILANGAD"
+  },
+  {
+    "id": 191389,
+    "name": "VELLILAPALLI"
+  },
+  {
+    "id": 191390,
+    "name": "UZHAVUR"
+  },
+  {
+    "id": 191391,
+    "name": "VELIYANNUR"
+  },
+  {
+    "id": 191392,
+    "name": "PANARAM"
+  },
+  {
+    "id": 191393,
+    "name": "CHERRUKATTUR"
+  },
+  {
+    "id": 191394,
+    "name": "NALLURNAD"
+  },
+  {
+    "id": 191395,
+    "name": "PORUNNANNUR"
+  },
+  {
+    "id": 191396,
+    "name": "ANCHUKUNNU"
+  },
+  {
+    "id": 191397,
+    "name": "PERIYA"
+  },
+  {
+    "id": 191398,
+    "name": "TAVINNAL"
+  },
+  {
+    "id": 191399,
+    "name": "MANANTAVADI"
+  },
+  {
+    "id": 191400,
+    "name": "VALAT"
+  },
+  {
+    "id": 191401,
+    "name": "EDAVAKA"
+  },
+  {
+    "id": 191402,
+    "name": "VELLAMUNDA"
+  },
+  {
+    "id": 191403,
+    "name": "KANJIRANGAD"
+  },
+  {
+    "id": 191404,
+    "name": "TONDARNAD"
+  },
+  {
+    "id": 191405,
+    "name": "TIRUNELLI"
+  },
+  {
+    "id": 191406,
+    "name": "TRISSHALERI"
+  },
+  {
+    "id": 191407,
+    "name": "PAYYAMPALLI"
+  },
+  {
+    "id": 191408,
+    "name": "ANIKKAD"
+  },
+  {
+    "id": 191409,
+    "name": "MALLAPPALLI"
+  },
+  {
+    "id": 191410,
+    "name": "KUNNAMDANAM"
+  },
+  {
+    "id": 191411,
+    "name": "KALLUPARA"
+  },
+  {
+    "id": 191412,
+    "name": "PURAMATTAM"
+  },
+  {
+    "id": 191413,
+    "name": "TELLIYUR"
+  },
+  {
+    "id": 191414,
+    "name": "KOTTANGAL"
+  },
+  {
+    "id": 191415,
+    "name": "EZHUMATTUR"
+  },
+  {
+    "id": 191416,
+    "name": "PERUMBETTI"
+  },
+  {
+    "id": 191417,
+    "name": "PANGOD"
+  },
+  {
+    "id": 191418,
+    "name": "PALOD"
+  },
+  {
+    "id": 191419,
+    "name": "TENNUR"
+  },
+  {
+    "id": 191420,
+    "name": "PERINGAMALA"
+  },
+  {
+    "id": 191421,
+    "name": "ANAD"
+  },
+  {
+    "id": 191422,
+    "name": "TEKKADA"
+  },
+  {
+    "id": 191423,
+    "name": "MANIKKAL"
+  },
+  {
+    "id": 191424,
+    "name": "NELLANADU"
+  },
+  {
+    "id": 191425,
+    "name": "PULLAMPARA"
+  },
+  {
+    "id": 191426,
+    "name": "VAMANAPURAM"
+  },
+  {
+    "id": 191427,
+    "name": "KOLIYAKKODE"
+  },
+  {
+    "id": 191428,
+    "name": "VEMBAYAM"
+  },
+  {
+    "id": 191429,
+    "name": "VATTAPPARA"
+  },
+  {
+    "id": 191430,
+    "name": "KARAKULAM"
+  },
+  {
+    "id": 191431,
+    "name": "PERUMKULAM"
+  },
+  {
+    "id": 191432,
+    "name": "VELLANAD"
+  },
+  {
+    "id": 191433,
+    "name": "UZHAMALAKKAL"
+  },
+  {
+    "id": 191434,
+    "name": "ARYANAD"
+  },
+  {
+    "id": 191435,
+    "name": "ARUVIKKARA"
+  },
+  {
+    "id": 191436,
+    "name": "NEDUMANGAD"
+  },
+  {
+    "id": 191437,
+    "name": "KURUPUZHA"
+  },
+  {
+    "id": 191438,
+    "name": "PANAVUR"
+  },
+  {
+    "id": 191439,
+    "name": "VIDURA"
+  },
+  {
+    "id": 191440,
+    "name": "TOLIKKOD"
+  },
+  {
+    "id": 191441,
+    "name": "KALLARA"
+  },
+  {
+    "id": 191442,
+    "name": "KARIPPUR"
+  },
+  {
+    "id": 191443,
+    "name": "ATIYANNUR"
+  },
+  {
+    "id": 191444,
+    "name": "CHENKAL"
+  },
+  {
+    "id": 191445,
+    "name": "PALLICHAL"
+  },
+  {
+    "id": 191446,
+    "name": "VIZHINJAM"
+  },
+  {
+    "id": 191447,
+    "name": "KOTTUKAL"
+  },
+  {
+    "id": 191448,
+    "name": "KANJIRAMKULAM"
+  },
+  {
+    "id": 191449,
+    "name": "KAROD"
+  },
+  {
+    "id": 191450,
+    "name": "PARASSALA"
+  },
+  {
+    "id": 191451,
+    "name": "PARASUVAKKAL"
+  },
+  {
+    "id": 191452,
+    "name": "KOLLAYIL"
+  },
+  {
+    "id": 191453,
+    "name": "KUNNATTUKAL"
+  },
+  {
+    "id": 191454,
+    "name": "ANAVUR"
+  },
+  {
+    "id": 191455,
+    "name": "VELLARADA"
+  },
+  {
+    "id": 191456,
+    "name": "PERUMKADAVILA"
+  },
+  {
+    "id": 191457,
+    "name": "PERUMBAZHUTUR"
+  },
+  {
+    "id": 191458,
+    "name": "TIRUPURAM"
+  },
+  {
+    "id": 191459,
+    "name": "KARUMKULAM"
+  },
+  {
+    "id": 191460,
+    "name": "KURATTUR"
+  },
+  {
+    "id": 191461,
+    "name": "NEYYATTINKARA"
+  },
+  {
+    "id": 191462,
+    "name": "BALARAMAPURAM"
+  },
+  {
+    "id": 191463,
+    "name": "PORUR"
+  },
+  {
+    "id": 191464,
+    "name": "WANDUR"
+  },
+  {
+    "id": 191465,
+    "name": "MAMBAD"
+  },
+  {
+    "id": 191466,
+    "name": "TIRUVALI"
+  },
+  {
+    "id": 191467,
+    "name": "AMARAMBALAM"
+  },
+  {
+    "id": 191468,
+    "name": "CHOKKAD"
+  },
+  {
+    "id": 191469,
+    "name": "KALIKAVU"
+  },
+  {
+    "id": 191470,
+    "name": "KERALA ESTATE"
+  },
+  {
+    "id": 191471,
+    "name": "KARUVARAKUNDU"
+  },
+  {
+    "id": 191472,
+    "name": "TUVVUR"
+  },
+  {
+    "id": 191473,
+    "name": "NILAMBUR"
+  },
+  {
+    "id": 191474,
+    "name": "AKAMPADAM"
+  },
+  {
+    "id": 191475,
+    "name": "PULLIPPADAM"
+  },
+  {
+    "id": 191476,
+    "name": "KARULAYI"
+  },
+  {
+    "id": 191477,
+    "name": "EDAKKARA"
+  },
+  {
+    "id": 191478,
+    "name": "CHUNGATTARA"
+  },
+  {
+    "id": 191479,
+    "name": "KURUMBALANGODU"
+  },
+  {
+    "id": 191480,
+    "name": "VELLAYUR"
+  },
+  {
+    "id": 191481,
+    "name": "VAZHIKADAVU"
+  },
+  {
+    "id": 191482,
+    "name": "ANAVILASAM"
+  },
+  {
+    "id": 191483,
+    "name": "KUMILY"
+  },
+  {
+    "id": 191484,
+    "name": "MILAPARA"
+  },
+  {
+    "id": 191485,
+    "name": "PIRAMED"
+  },
+  {
+    "id": 191486,
+    "name": "MANJAMALA"
+  },
+  {
+    "id": 191487,
+    "name": "KOKKAYAR"
+  },
+  {
+    "id": 191488,
+    "name": "PERUVANTANAM"
+  },
+  {
+    "id": 191489,
+    "name": "VAGAMAN"
+  },
+  {
+    "id": 191490,
+    "name": "UPPUTHARA"
+  },
+  {
+    "id": 191491,
+    "name": "ELAPPARA"
+  },
+  {
+    "id": 191492,
+    "name": "PERIYAR"
+  },
+  {
+    "id": 191493,
+    "name": "PIRAVANTUR"
+  },
+  {
+    "id": 191494,
+    "name": "PUNNALA"
+  },
+  {
+    "id": 191495,
+    "name": "PATTANAPURAM"
+  },
+  {
+    "id": 191496,
+    "name": "PATTAZHI"
+  },
+  {
+    "id": 191497,
+    "name": "MALUR"
+  },
+  {
+    "id": 191498,
+    "name": "TALAVUR"
+  },
+  {
+    "id": 191499,
+    "name": "PIDAVUR"
+  },
+  {
+    "id": 191500,
+    "name": "VILAKKUDI"
+  },
+  {
+    "id": 191501,
+    "name": "KODUR"
+  },
+  {
+    "id": 191502,
+    "name": "MANKADA"
+  },
+  {
+    "id": 191503,
+    "name": "NEMMINI"
+  },
+  {
+    "id": 191504,
+    "name": "KIZHATTUR"
+  },
+  {
+    "id": 191505,
+    "name": "MURKKANADU"
+  },
+  {
+    "id": 191506,
+    "name": "KURUVAMBALAM"
+  },
+  {
+    "id": 191507,
+    "name": "PULAMANTOL"
+  },
+  {
+    "id": 191508,
+    "name": "PADAYAKKARA"
+  },
+  {
+    "id": 191509,
+    "name": "PERINTALMANNA"
+  },
+  {
+    "id": 191510,
+    "name": "ANGADIPPURAM"
+  },
+  {
+    "id": 191511,
+    "name": "TAZHEKKOD"
+  },
+  {
+    "id": 191512,
+    "name": "ALIPARAMBA"
+  },
+  {
+    "id": 191513,
+    "name": "ANAMANGAD"
+  },
+  {
+    "id": 191514,
+    "name": "KURUVA"
+  },
+  {
+    "id": 191515,
+    "name": "PUZHAKKATTIRI"
+  },
+  {
+    "id": 191516,
+    "name": "VALAMBUR"
+  },
+  {
+    "id": 191517,
+    "name": "KUTTILANGADI"
+  },
+  {
+    "id": 191518,
+    "name": "VADAKKANGARA"
+  },
+  {
+    "id": 191519,
+    "name": "ELAMKULAM"
+  },
+  {
+    "id": 191520,
+    "name": "MELATTUR"
+  },
+  {
+    "id": 191521,
+    "name": "EDAPATTA"
+  },
+  {
+    "id": 191522,
+    "name": "VETTATTUR"
+  },
+  {
+    "id": 191523,
+    "name": "KARIYAVATTAM"
+  },
+  {
+    "id": 191524,
+    "name": "ARAKKUPARAMBA"
+  },
+  {
+    "id": 191525,
+    "name": "NANNAMMUKKU"
+  },
+  {
+    "id": 191526,
+    "name": "VELIYANGOD"
+  },
+  {
+    "id": 191527,
+    "name": "MARANCHERI"
+  },
+  {
+    "id": 191528,
+    "name": "EDAPPAL"
+  },
+  {
+    "id": 191529,
+    "name": "VATTAMKULUM"
+  },
+  {
+    "id": 191530,
+    "name": "ALANKOD"
+  },
+  {
+    "id": 191531,
+    "name": "TAVANUR"
+  },
+  {
+    "id": 191532,
+    "name": "KALADI"
+  },
+  {
+    "id": 191533,
+    "name": "IZHUVATTI-RUTTI"
+  },
+  {
+    "id": 191534,
+    "name": "PONNANI"
+  },
+  {
+    "id": 191535,
+    "name": "PERUMPADAPPU"
+  },
+  {
+    "id": 191536,
+    "name": "ARAKKAL"
+  },
+  {
+    "id": 191537,
+    "name": "IDAMULAKAL"
+  },
+  {
+    "id": 191538,
+    "name": "AIRANALLUR"
+  },
+  {
+    "id": 191539,
+    "name": "PUNALUR"
+  },
+  {
+    "id": 191540,
+    "name": "MANIYAR"
+  },
+  {
+    "id": 191541,
+    "name": "VALAKKOD"
+  },
+  {
+    "id": 191542,
+    "name": "ANCHAL"
+  },
+  {
+    "id": 191543,
+    "name": "ALAYAMON"
+  },
+  {
+    "id": 191544,
+    "name": "TINKAL KARIKKAM"
+  },
+  {
+    "id": 191545,
+    "name": "EDAMAN"
+  },
+  {
+    "id": 191546,
+    "name": "ARIANKAVU"
+  },
+  {
+    "id": 191547,
+    "name": "KULATTUPUZHA"
+  },
+  {
+    "id": 191548,
+    "name": "CHENNAPETTA"
+  },
+  {
+    "id": 191549,
+    "name": "ERUR"
+  },
+  {
+    "id": 191550,
+    "name": "ANGADI"
+  },
+  {
+    "id": 191551,
+    "name": "AYIRUR"
+  },
+  {
+    "id": 191552,
+    "name": "ATTIKKAYAM"
+  },
+  {
+    "id": 191553,
+    "name": "PERUNADU"
+  },
+  {
+    "id": 191554,
+    "name": "KOLLAMULA"
+  },
+  {
+    "id": 191555,
+    "name": "CHERUKOLE"
+  },
+  {
+    "id": 191556,
+    "name": "KOLLAMULA"
+  },
+  {
+    "id": 191557,
+    "name": "CHETTAKKAL"
+  },
+  {
+    "id": 191558,
+    "name": "PAZHAVANGADI"
+  },
+  {
+    "id": 191559,
+    "name": "RANNI"
+  },
+  {
+    "id": 191560,
+    "name": "VADASSERIKARA"
+  },
+  {
+    "id": 191561,
+    "name": "NADAVAYAL"
+  },
+  {
+    "id": 191562,
+    "name": "IRULAM"
+  },
+  {
+    "id": 191563,
+    "name": "PURAKKADI"
+  },
+  {
+    "id": 191564,
+    "name": "KRISHNAGIRI"
+  },
+  {
+    "id": 191565,
+    "name": "NULPUZHA"
+  },
+  {
+    "id": 191566,
+    "name": "KUPPADI"
+  },
+  {
+    "id": 191567,
+    "name": "SULTAN'S BATTERY"
+  },
+  {
+    "id": 191568,
+    "name": "NENMENI"
+  },
+  {
+    "id": 191569,
+    "name": "CHIRAL"
+  },
+  {
+    "id": 191570,
+    "name": "TOMATTUCHAL"
+  },
+  {
+    "id": 191571,
+    "name": "PUTTADI"
+  },
+  {
+    "id": 191572,
+    "name": "PULPALLI"
+  },
+  {
+    "id": 191573,
+    "name": "PADICHIRA"
+  },
+  {
+    "id": 191574,
+    "name": "KIDANGANAD"
+  },
+  {
+    "id": 191575,
+    "name": "AMBALAVAYAL"
+  },
+  {
+    "id": 191576,
+    "name": "KODUVALLI"
+  },
+  {
+    "id": 191577,
+    "name": "VAVAD"
+  },
+  {
+    "id": 191578,
+    "name": "KIZHAKKOT"
+  },
+  {
+    "id": 191579,
+    "name": "PUTTUR"
+  },
+  {
+    "id": 191580,
+    "name": "NELLIPOIL"
+  },
+  {
+    "id": 191581,
+    "name": "KEDAVUR"
+  },
+  {
+    "id": 191582,
+    "name": "KANTILAD"
+  },
+  {
+    "id": 191583,
+    "name": "KINALUR"
+  },
+  {
+    "id": 191584,
+    "name": "PANANGAD"
+  },
+  {
+    "id": 191585,
+    "name": "SIVAPURAM"
+  },
+  {
+    "id": 191586,
+    "name": "NARIKKUNI"
+  },
+  {
+    "id": 191587,
+    "name": "KUDARANJI"
+  },
+  {
+    "id": 191588,
+    "name": "TIRUVAMBADI"
+  },
+  {
+    "id": 191589,
+    "name": "KUDATTAI"
+  },
+  {
+    "id": 191590,
+    "name": "RAROTT"
+  },
+  {
+    "id": 191591,
+    "name": "UNNIKULAM"
+  },
+  {
+    "id": 191592,
+    "name": "ENGAPUZHA"
+  },
+  {
+    "id": 191593,
+    "name": "PUDUPPADI"
+  },
+  {
+    "id": 191594,
+    "name": "PONMUNDAM"
+  },
+  {
+    "id": 191595,
+    "name": "VALAVANNUR"
+  },
+  {
+    "id": 191596,
+    "name": "KALPAKANCHERI"
+  },
+  {
+    "id": 191597,
+    "name": "KURUMBATTUR"
+  },
+  {
+    "id": 191598,
+    "name": "MARAKKARA"
+  },
+  {
+    "id": 191599,
+    "name": "MELMURI"
+  },
+  {
+    "id": 191600,
+    "name": "ATAVANAD"
+  },
+  {
+    "id": 191601,
+    "name": "KATTIPARUTTI"
+  },
+  {
+    "id": 191602,
+    "name": "KUTTIPPURAM"
+  },
+  {
+    "id": 191603,
+    "name": "NADUVATTAM"
+  },
+  {
+    "id": 191604,
+    "name": "TIRUNNAVAYA"
+  },
+  {
+    "id": 191605,
+    "name": "ANANTAVUR"
+  },
+  {
+    "id": 191606,
+    "name": "TRIPRANGOD"
+  },
+  {
+    "id": 191607,
+    "name": "MANGALAM"
+  },
+  {
+    "id": 191608,
+    "name": "VETTAM"
+  },
+  {
+    "id": 191609,
+    "name": "NIRAMARUTTUR"
+  },
+  {
+    "id": 191610,
+    "name": "TANALUR"
+  },
+  {
+    "id": 191611,
+    "name": "OZHUR"
+  },
+  {
+    "id": 191612,
+    "name": "TANUR"
+  },
+  {
+    "id": 191613,
+    "name": "PARIYAPURAM"
+  },
+  {
+    "id": 191614,
+    "name": "PONMALA"
+  },
+  {
+    "id": 191615,
+    "name": "KOTTAKKAL"
+  },
+  {
+    "id": 191616,
+    "name": "IRIMBILIAM"
+  },
+  {
+    "id": 191617,
+    "name": "EDAYUR"
+  },
+  {
+    "id": 191618,
+    "name": "PURATTUR"
+  },
+  {
+    "id": 191619,
+    "name": "TIRUR"
+  },
+  {
+    "id": 191620,
+    "name": "TRIKKANDIYUR"
+  },
+  {
+    "id": 191621,
+    "name": "CHERIYAMUNDAM"
+  },
+  {
+    "id": 191622,
+    "name": "PERUMANNA"
+  },
+  {
+    "id": 191623,
+    "name": "TALAKKAD"
+  },
+  {
+    "id": 191624,
+    "name": "VALLIKKUNNU"
+  },
+  {
+    "id": 191625,
+    "name": "NANNAMBRA"
+  },
+  {
+    "id": 191626,
+    "name": "THENNALA"
+  },
+  {
+    "id": 191627,
+    "name": "TIRURANGADI"
+  },
+  {
+    "id": 191628,
+    "name": "VENGARA"
+  },
+  {
+    "id": 191629,
+    "name": "KODUVAYUR"
+  },
+  {
+    "id": 191630,
+    "name": "PERUVALLUR"
+  },
+  {
+    "id": 191631,
+    "name": "MUNNIYUR"
+  },
+  {
+    "id": 191632,
+    "name": "ARIYALLUR"
+  },
+  {
+    "id": 191633,
+    "name": "NEDUVA"
+  },
+  {
+    "id": 191634,
+    "name": "PARAPPANANGADI"
+  },
+  {
+    "id": 191635,
+    "name": "TENHIPPALAM"
+  },
+  {
+    "id": 191636,
+    "name": "MATTATTUR"
+  },
+  {
+    "id": 191637,
+    "name": "PARAPPUR"
+  },
+  {
+    "id": 191638,
+    "name": "KANNAMANGALAM"
+  },
+  {
+    "id": 191639,
+    "name": "KOYIPURAM"
+  },
+  {
+    "id": 191640,
+    "name": "IRAVIPERUR"
+  },
+  {
+    "id": 191641,
+    "name": "KUTTAPUZHA"
+  },
+  {
+    "id": 191642,
+    "name": "TIRUVALLA"
+  },
+  {
+    "id": 191643,
+    "name": "KAVUNIBHAGAM"
+  },
+  {
+    "id": 191644,
+    "name": "PERUNGANUR"
+  },
+  {
+    "id": 191645,
+    "name": "NIRANAM"
+  },
+  {
+    "id": 191646,
+    "name": "KADAPRA"
+  },
+  {
+    "id": 191647,
+    "name": "KUTTUR"
+  },
+  {
+    "id": 191648,
+    "name": "NEDUMPURAM"
+  },
+  {
+    "id": 191649,
+    "name": "TOTTAPPUZHASSERI"
+  },
+  {
+    "id": 191650,
+    "name": "KAVIYUR"
+  },
+  {
+    "id": 191651,
+    "name": "KIZH TONNAKKAL"
+  },
+  {
+    "id": 191652,
+    "name": "MELTONNAKKAL"
+  },
+  {
+    "id": 191653,
+    "name": "VAILUR"
+  },
+  {
+    "id": 191654,
+    "name": "KADINAMKULAM"
+  },
+  {
+    "id": 191655,
+    "name": "PALLIPURAM"
+  },
+  {
+    "id": 191656,
+    "name": "ATTIPRA"
+  },
+  {
+    "id": 191657,
+    "name": "KAZHAKKUTTAM  MENAMKULAM"
+  },
+  {
+    "id": 191658,
+    "name": "PANGAPPARA"
+  },
+  {
+    "id": 191659,
+    "name": "ULIYAZHTTARA"
+  },
+  {
+    "id": 191660,
+    "name": "AYIRUPARA"
+  },
+  {
+    "id": 191661,
+    "name": "SASTAMANGALAM"
+  },
+  {
+    "id": 191662,
+    "name": "TIRUMALA"
+  },
+  {
+    "id": 191663,
+    "name": "Thiruvananthapuram (M Corp.)"
+  },
+  {
+    "id": 191664,
+    "name": "PETTA"
+  },
+  {
+    "id": 191665,
+    "name": "KADAGAMPALLI"
+  },
+  {
+    "id": 191666,
+    "name": "PATTAM"
+  },
+  {
+    "id": 191667,
+    "name": "KAVUDIYAR"
+  },
+  {
+    "id": 191668,
+    "name": "PERURKADA"
+  },
+  {
+    "id": 191669,
+    "name": "VATTIYURKAVU"
+  },
+  {
+    "id": 191670,
+    "name": "KALLIYUR"
+  },
+  {
+    "id": 191671,
+    "name": "TIRUVALLAM"
+  },
+  {
+    "id": 191672,
+    "name": "VENGANUR"
+  },
+  {
+    "id": 191673,
+    "name": "MUTTATTARA"
+  },
+  {
+    "id": 191674,
+    "name": "MANAKKAD"
+  },
+  {
+    "id": 191675,
+    "name": "TYKKAD(SASTAMANGALAM)"
+  },
+  {
+    "id": 191676,
+    "name": "ULLUR"
+  },
+  {
+    "id": 191677,
+    "name": "KUDAPPANAKKUNNU"
+  },
+  {
+    "id": 191678,
+    "name": "CHERUVIKKAL"
+  },
+  {
+    "id": 191679,
+    "name": "ANDURKONAM"
+  },
+  {
+    "id": 191680,
+    "name": "TYCAD"
+  },
+  {
+    "id": 191681,
+    "name": "ALAKKODU"
+  },
+  {
+    "id": 191682,
+    "name": "VILLIYAMATTAM"
+  },
+  {
+    "id": 191683,
+    "name": "UDUMBANNUR"
+  },
+  {
+    "id": 191684,
+    "name": "NEYYASSERI"
+  },
+  {
+    "id": 191685,
+    "name": "KODIKULAM"
+  },
+  {
+    "id": 191686,
+    "name": "KUMARAMANGALAM"
+  },
+  {
+    "id": 191687,
+    "name": "TODUPUZHA"
+  },
+  {
+    "id": 191688,
+    "name": "MUTTAM"
+  },
+  {
+    "id": 191689,
+    "name": "KUDAYATTUR"
+  },
+  {
+    "id": 191690,
+    "name": "KARIKODE"
+  },
+  {
+    "id": 191691,
+    "name": "VANNAPPURAM"
+  },
+  {
+    "id": 191692,
+    "name": "ARAKKULAM"
+  },
+  {
+    "id": 191693,
+    "name": "KARIMANNUR"
+  },
+  {
+    "id": 191694,
+    "name": "ELAPPALLI"
+  },
+  {
+    "id": 191695,
+    "name": "MANAKKAD"
+  },
+  {
+    "id": 191696,
+    "name": "PURAPPUZHA"
+  },
+  {
+    "id": 191697,
+    "name": "KARIMKUNNAM"
+  },
+  {
+    "id": 191698,
+    "name": "SANTTANPARA"
+  },
+  {
+    "id": 191699,
+    "name": "PUPPARA"
+  },
+  {
+    "id": 191700,
+    "name": "BAISON VALLEY"
+  },
+  {
+    "id": 191701,
+    "name": "RAJAKKAD"
+  },
+  {
+    "id": 191702,
+    "name": "GANDHIPARA"
+  },
+  {
+    "id": 191703,
+    "name": "RAJAKUMARI"
+  },
+  {
+    "id": 191704,
+    "name": "NEDUMKANDAM"
+  },
+  {
+    "id": 191705,
+    "name": "KALKUNTAL"
+  },
+  {
+    "id": 191706,
+    "name": "PAMPADUMPARA"
+  },
+  {
+    "id": 191707,
+    "name": "KARUNAPURAM"
+  },
+  {
+    "id": 191708,
+    "name": "ANAKKARA"
+  },
+  {
+    "id": 191709,
+    "name": "VANDANMEDU"
+  },
+  {
+    "id": 191710,
+    "name": "CHAKKUPALLAM"
+  },
+  {
+    "id": 191711,
+    "name": "UDUMBANCHOLA"
+  },
+  {
+    "id": 191712,
+    "name": "CHATURANGANPARA"
+  },
+  {
+    "id": 191713,
+    "name": "KAVILUMPARA"
+  },
+  {
+    "id": 191714,
+    "name": "KAYAKODI"
+  },
+  {
+    "id": 191715,
+    "name": "MARUDONKARA"
+  },
+  {
+    "id": 191716,
+    "name": "VELAM"
+  },
+  {
+    "id": 191717,
+    "name": "KUTTYADI"
+  },
+  {
+    "id": 191718,
+    "name": "PURAMERI"
+  },
+  {
+    "id": 191719,
+    "name": "AYANCHERI"
+  },
+  {
+    "id": 191720,
+    "name": "KOTTAPPALLI"
+  },
+  {
+    "id": 191721,
+    "name": "VILLIAPPALLI"
+  },
+  {
+    "id": 191722,
+    "name": "NADAKKUTAZHA"
+  },
+  {
+    "id": 191723,
+    "name": "VADAKARA"
+  },
+  {
+    "id": 191724,
+    "name": "CHORODE"
+  },
+  {
+    "id": 191725,
+    "name": "ERAMALA"
+  },
+  {
+    "id": 191726,
+    "name": "ONCHIYAM"
+  },
+  {
+    "id": 191727,
+    "name": "AZHIYUR"
+  },
+  {
+    "id": 191728,
+    "name": "TUNERI"
+  },
+  {
+    "id": 191729,
+    "name": "VALAYAM"
+  },
+  {
+    "id": 191730,
+    "name": "VANIMAL"
+  },
+  {
+    "id": 191731,
+    "name": "TINUR"
+  },
+  {
+    "id": 191732,
+    "name": "CHEKKYAD"
+  },
+  {
+    "id": 191733,
+    "name": "EDACHERI"
+  },
+  {
+    "id": 191734,
+    "name": "VILANGAD"
+  },
+  {
+    "id": 191735,
+    "name": "PALAYAD"
+  },
+  {
+    "id": 191736,
+    "name": "MANIYUR"
+  },
+  {
+    "id": 191737,
+    "name": "NARIPETTA"
+  },
+  {
+    "id": 191738,
+    "name": "KUNNUMMAL"
+  },
+  {
+    "id": 191739,
+    "name": "NADAPURAM"
+  },
+  {
+    "id": 191740,
+    "name": "THIRUVALLUR"
+  },
+  {
+    "id": 191741,
+    "name": "CHEMBU"
+  },
+  {
+    "id": 191742,
+    "name": "KULASEKHARAMANGALAM"
+  },
+  {
+    "id": 191743,
+    "name": "VADAKKEMURI"
+  },
+  {
+    "id": 191744,
+    "name": "NADUVILA"
+  },
+  {
+    "id": 191745,
+    "name": "KALLARA"
+  },
+  {
+    "id": 191746,
+    "name": "MUTTUCHIRA"
+  },
+  {
+    "id": 191747,
+    "name": "KADUTURUTTI"
+  },
+  {
+    "id": 191748,
+    "name": "MULAKKULAM"
+  },
+  {
+    "id": 191749,
+    "name": "VELLUR"
+  },
+  {
+    "id": 191750,
+    "name": "NIZHUR"
+  },
+  {
+    "id": 191751,
+    "name": "KOTANALLUR"
+  },
+  {
+    "id": 191752,
+    "name": "MANJUR"
+  },
+  {
+    "id": 191753,
+    "name": "VECHOOR"
+  },
+  {
+    "id": 191754,
+    "name": "TALAYAZHAM"
+  },
+  {
+    "id": 191755,
+    "name": "VADAYAR"
+  },
+  {
+    "id": 191756,
+    "name": "NADUVILA"
+  },
+  {
+    "id": 191757,
+    "name": "KUPPADITTARA"
+  },
+  {
+    "id": 191758,
+    "name": "KOTTATTARA"
+  },
+  {
+    "id": 191759,
+    "name": "VENGAPPALLI"
+  },
+  {
+    "id": 191760,
+    "name": "KAVUMMANDAM"
+  },
+  {
+    "id": 191761,
+    "name": "PADINJARATTARA"
+  },
+  {
+    "id": 191762,
+    "name": "TARIYOD"
+  },
+  {
+    "id": 191763,
+    "name": "VELLARIMALA"
+  },
+  {
+    "id": 191764,
+    "name": "KOTTAPPADI"
+  },
+  {
+    "id": 191765,
+    "name": "MUTTIL SOUTH"
+  },
+  {
+    "id": 191766,
+    "name": "TRIKKAIPPETTA"
+  },
+  {
+    "id": 191767,
+    "name": "KALPETTA"
+  },
+  {
+    "id": 191768,
+    "name": "MUTTIL NORTH"
+  },
+  {
+    "id": 191769,
+    "name": "KANIYAMBETTA"
+  },
+  {
+    "id": 191770,
+    "name": "ACHURANAM"
+  },
+  {
+    "id": 191771,
+    "name": "MUPPAINAD"
+  },
+  {
+    "id": 191772,
+    "name": "CHUNDEL"
+  },
+  {
+    "id": 191773,
+    "name": "POZHUTANA"
+  },
+  {
+    "id": 191774,
+    "name": "KUNNATTIDAVAKA"
+  },
+  {
+    "id": 191775,
+    "name": "MADAVUR"
+  },
+  {
+    "id": 191776,
+    "name": "PALLIKKAL"
+  },
+  {
+    "id": 191777,
+    "name": "NAVAIKULAM"
+  },
+  {
+    "id": 191778,
+    "name": "AYIRUR"
+  },
+  {
+    "id": 191779,
+    "name": "CHEMMARUTI"
+  },
+  {
+    "id": 191780,
+    "name": "IDAVA"
+  },
+  {
+    "id": 191781,
+    "name": "NADAYARA"
+  },
+  {
+    "id": 191782,
+    "name": "OTTUR"
+  },
+  {
+    "id": 191783,
+    "name": "VETTUR CHERUNNIYUR"
+  },
+  {
+    "id": 191784,
+    "name": "MANAMBUR"
+  },
+  {
+    "id": 191785,
+    "name": "KUDAVOR"
+  },
+  {
+    "id": 191786,
+    "name": "TARUR-II"
+  },
+  {
+    "id": 191787,
+    "name": "KUTTANUR-I"
+  },
+  {
+    "id": 191788,
+    "name": "KUTTANUR-II"
+  },
+  {
+    "id": 191789,
+    "name": "KAVASSERI-I"
+  },
+  {
+    "id": 191790,
+    "name": "ERIMAYUR-I"
+  },
+  {
+    "id": 191791,
+    "name": "PUDUKOD"
+  },
+  {
+    "id": 191792,
+    "name": "VADAKKANCHERI-I"
+  },
+  {
+    "id": 191793,
+    "name": "VADAKKANCHERI-II"
+  },
+  {
+    "id": 191794,
+    "name": "KANNAMBRA-I"
+  },
+  {
+    "id": 191795,
+    "name": "VANDAZH-II"
+  },
+  {
+    "id": 191796,
+    "name": "VANDAZH-I"
+  },
+  {
+    "id": 191797,
+    "name": "KIZHAKKANCHERI-II"
+  },
+  {
+    "id": 191798,
+    "name": "KIZHAKKANCHERI-I"
+  },
+  {
+    "id": 191799,
+    "name": "KUZHALMANNAM-II"
+  },
+  {
+    "id": 191800,
+    "name": "TENKURUSSI-II"
+  },
+  {
+    "id": 191801,
+    "name": "KOTTAYI-II"
+  },
+  {
+    "id": 191802,
+    "name": "KOTTAYI-I"
+  },
+  {
+    "id": 191803,
+    "name": "PERINGOTTUKURUSSI-I"
+  },
+  {
+    "id": 191804,
+    "name": "PERINGOTTUKURUSSI-II"
+  },
+  {
+    "id": 191805,
+    "name": "MATTUR-I"
+  },
+  {
+    "id": 191806,
+    "name": "MATTUR-II"
+  },
+  {
+    "id": 191807,
+    "name": "TARUR-I"
+  },
+  {
+    "id": 191808,
+    "name": "KAVASSERI-II"
+  },
+  {
+    "id": 191809,
+    "name": "KANNAMBRA-II"
+  },
+  {
+    "id": 191810,
+    "name": "VADAKKANCHERI-II"
+  },
+  {
+    "id": 191811,
+    "name": "ALATTUR"
+  },
+  {
+    "id": 191812,
+    "name": "MELARKODE"
+  },
+  {
+    "id": 191813,
+    "name": "ERIMAYUR-II"
+  },
+  {
+    "id": 191814,
+    "name": "TENKURUSSI-I"
+  },
+  {
+    "id": 191815,
+    "name": "KUZHALMANNAM-I"
+  },
+  {
+    "id": 191816,
+    "name": "MANGALAMDAM"
+  },
+  {
+    "id": 191817,
+    "name": "KIZHAKKANC HERI-II"
+  },
+  {
+    "id": 191818,
+    "name": "NEDUMBASSERI"
+  },
+  {
+    "id": 191819,
+    "name": "CHENGAMANAD"
+  },
+  {
+    "id": 191820,
+    "name": "CHOVVARA"
+  },
+  {
+    "id": 191821,
+    "name": "ALUVA EAST"
+  },
+  {
+    "id": 191822,
+    "name": "TURAVUR"
+  },
+  {
+    "id": 191823,
+    "name": "MUKKANNUR"
+  },
+  {
+    "id": 191824,
+    "name": "MANJAPRA"
+  },
+  {
+    "id": 191825,
+    "name": "KALADI"
+  },
+  {
+    "id": 191826,
+    "name": "MALAYATTUR"
+  },
+  {
+    "id": 191827,
+    "name": "MATTUR"
+  },
+  {
+    "id": 191828,
+    "name": "ANGAMALY"
+  },
+  {
+    "id": 191829,
+    "name": "PARAKKADAVU"
+  },
+  {
+    "id": 191830,
+    "name": "KARUKUTTI"
+  },
+  {
+    "id": 191831,
+    "name": "AYYAMPUZHA"
+  },
+  {
+    "id": 191832,
+    "name": "ALUVA WEST"
+  },
+  {
+    "id": 191833,
+    "name": "KIZHAKKUMBHAGAM"
+  },
+  {
+    "id": 191834,
+    "name": "TEKKUMBHAGAM"
+  },
+  {
+    "id": 191835,
+    "name": "VADAKKUMBHAGAM"
+  },
+  {
+    "id": 191836,
+    "name": "PUNNAPRA"
+  },
+  {
+    "id": 191837,
+    "name": "PARAVUR"
+  },
+  {
+    "id": 191838,
+    "name": "KOMALAPURAM"
+  },
+  {
+    "id": 191839,
+    "name": "KAVALUR"
+  },
+  {
+    "id": 191840,
+    "name": "PATIRAPPALLI"
+  },
+  {
+    "id": 191841,
+    "name": "TUMBOLI"
+  },
+  {
+    "id": 191842,
+    "name": "ARYAD SOUTH"
+  },
+  {
+    "id": 191843,
+    "name": "MANNANCHERI"
+  },
+  {
+    "id": 191844,
+    "name": "AMBALAPPUZHA"
+  },
+  {
+    "id": 191845,
+    "name": "KARUMADI"
+  },
+  {
+    "id": 191846,
+    "name": "PORAKKAD"
+  },
+  {
+    "id": 191847,
+    "name": "PAZHAVIDU"
+  },
+  {
+    "id": 191848,
+    "name": "ALAPPUZHA WEST"
+  },
+  {
+    "id": 191849,
+    "name": "MULLACKAL"
+  },
+  {
+    "id": 191850,
+    "name": "CHERIYANAD"
+  },
+  {
+    "id": 191851,
+    "name": "ENNAKKAD"
+  },
+  {
+    "id": 191852,
+    "name": "MANNAR"
+  },
+  {
+    "id": 191853,
+    "name": "TIRUYANVANDUR"
+  },
+  {
+    "id": 191854,
+    "name": "PANDANAD"
+  },
+  {
+    "id": 191855,
+    "name": "CHENGANNUR"
+  },
+  {
+    "id": 191856,
+    "name": "PULIYUR"
+  },
+  {
+    "id": 191857,
+    "name": "VENMANI"
+  },
+  {
+    "id": 191858,
+    "name": "ALA"
+  },
+  {
+    "id": 191859,
+    "name": "MULAKKUZHA"
+  },
+  {
+    "id": 191860,
+    "name": "KURATTISSERI"
+  },
+  {
+    "id": 191861,
+    "name": "ARUR"
+  },
+  {
+    "id": 191862,
+    "name": "ARUKUTTI"
+  },
+  {
+    "id": 191863,
+    "name": "PANAVALLI"
+  },
+  {
+    "id": 191864,
+    "name": "EZHUPUNNA"
+  },
+  {
+    "id": 191865,
+    "name": "KODAMTURUTTU"
+  },
+  {
+    "id": 191866,
+    "name": "TURAVUR SOUTH"
+  },
+  {
+    "id": 191867,
+    "name": "KUTTIYATODU"
+  },
+  {
+    "id": 191868,
+    "name": "PALLIPPURAM"
+  },
+  {
+    "id": 191869,
+    "name": "TYKKATTUSSERI"
+  },
+  {
+    "id": 191870,
+    "name": "PATTANAKKAD"
+  },
+  {
+    "id": 191871,
+    "name": "CHERTTALA NORTH"
+  },
+  {
+    "id": 191872,
+    "name": "KADAKKARAPALLI"
+  },
+  {
+    "id": 191873,
+    "name": "KANJIKKUZHI"
+  },
+  {
+    "id": 191874,
+    "name": "MARARIKULAM"
+  },
+  {
+    "id": 191875,
+    "name": "CHERTTALA SOUTH"
+  },
+  {
+    "id": 191876,
+    "name": "TANNIRMUKKAM NORTH"
+  },
+  {
+    "id": 191877,
+    "name": "TANNIRMUKKAM SOUTH"
+  },
+  {
+    "id": 191878,
+    "name": "VAYALAR EAST"
+  },
+  {
+    "id": 191879,
+    "name": "KOKKOTAMANGALAM"
+  },
+  {
+    "id": 191880,
+    "name": "PERUMBALAM"
+  },
+  {
+    "id": 191881,
+    "name": "VADAKARAPPATI"
+  },
+  {
+    "id": 191882,
+    "name": "OZHALAPATI"
+  },
+  {
+    "id": 191883,
+    "name": "ERUTTEMPATI"
+  },
+  {
+    "id": 191884,
+    "name": "NALLEPILLI"
+  },
+  {
+    "id": 191885,
+    "name": "KOZHINJAMPARA"
+  },
+  {
+    "id": 191886,
+    "name": "VALIYAVALLAMPATI"
+  },
+  {
+    "id": 191887,
+    "name": "KOZHIPATI"
+  },
+  {
+    "id": 191888,
+    "name": "TEKKEDESAM"
+  },
+  {
+    "id": 191889,
+    "name": "CHTTUR"
+  },
+  {
+    "id": 191890,
+    "name": "MULATTARA"
+  },
+  {
+    "id": 191891,
+    "name": "PERUMATTI"
+  },
+  {
+    "id": 191892,
+    "name": "PATTANCHERI"
+  },
+  {
+    "id": 191893,
+    "name": "VANDITAVALAM"
+  },
+  {
+    "id": 191894,
+    "name": "TATTAMANGALAM"
+  },
+  {
+    "id": 191895,
+    "name": "ELAVANCHERI"
+  },
+  {
+    "id": 191896,
+    "name": "VALLANGI"
+  },
+  {
+    "id": 191897,
+    "name": "NIMARA"
+  },
+  {
+    "id": 191898,
+    "name": "TIRUVAZHIYAD"
+  },
+  {
+    "id": 191899,
+    "name": "KAIRADI"
+  },
+  {
+    "id": 191900,
+    "name": "KOLLANGOD-II"
+  },
+  {
+    "id": 191901,
+    "name": "MUTALAMADA-II"
+  },
+  {
+    "id": 191902,
+    "name": "MUTALAMADA-I"
+  },
+  {
+    "id": 191903,
+    "name": "NELLIYAMPATI"
+  },
+  {
+    "id": 191904,
+    "name": "NIMARA"
+  },
+  {
+    "id": 191905,
+    "name": "KODUVAYUR-II"
+  },
+  {
+    "id": 191906,
+    "name": "PALLASSANA"
+  },
+  {
+    "id": 191907,
+    "name": "PUNDUNAGARAM"
+  },
+  {
+    "id": 191908,
+    "name": "VADAVANNUR"
+  },
+  {
+    "id": 191909,
+    "name": "KODUVAYUR-I"
+  },
+  {
+    "id": 191910,
+    "name": "KOLLANGOD-I"
+  },
+  {
+    "id": 191911,
+    "name": "BARE"
+  },
+  {
+    "id": 191912,
+    "name": "UDUMA"
+  },
+  {
+    "id": 191913,
+    "name": "PALLIKKERE-II"
+  },
+  {
+    "id": 191914,
+    "name": "PANIYAL"
+  },
+  {
+    "id": 191915,
+    "name": "PALLIKERE-I"
+  },
+  {
+    "id": 191916,
+    "name": "PUCHAKKAD"
+  },
+  {
+    "id": 191917,
+    "name": "CHITTARI"
+  },
+  {
+    "id": 191918,
+    "name": "PULLURU"
+  },
+  {
+    "id": 191919,
+    "name": "ANJANUR"
+  },
+  {
+    "id": 191920,
+    "name": "BALLA"
+  },
+  {
+    "id": 191921,
+    "name": "HOSDURG"
+  },
+  {
+    "id": 191922,
+    "name": "AMBALATTARA"
+  },
+  {
+    "id": 191923,
+    "name": "PERIYA"
+  },
+  {
+    "id": 191924,
+    "name": "KANHANGAD"
+  },
+  {
+    "id": 191925,
+    "name": "PUTUKKAI"
+  },
+  {
+    "id": 191926,
+    "name": "NILESWARAM"
+  },
+  {
+    "id": 191927,
+    "name": "PEROL"
+  },
+  {
+    "id": 191928,
+    "name": "KLAYIKODE"
+  },
+  {
+    "id": 191929,
+    "name": "CHERUVATTUR"
+  },
+  {
+    "id": 191930,
+    "name": "PILIKODU"
+  },
+  {
+    "id": 191931,
+    "name": "MANIYAT"
+  },
+  {
+    "id": 191932,
+    "name": "TRIKKARIPPUR NORTH"
+  },
+  {
+    "id": 191933,
+    "name": "UDINUR"
+  },
+  {
+    "id": 191934,
+    "name": "CHIMENI-I"
+  },
+  {
+    "id": 191935,
+    "name": "KAYYURU"
+  },
+  {
+    "id": 191936,
+    "name": "TIMIRI"
+  },
+  {
+    "id": 191937,
+    "name": "KODAKKAD"
+  },
+  {
+    "id": 191938,
+    "name": "TRIKKARIPPUR SOUTH"
+  },
+  {
+    "id": 191939,
+    "name": "PADANNA"
+  },
+  {
+    "id": 191940,
+    "name": "MADIKKAI"
+  },
+  {
+    "id": 191941,
+    "name": "KAYAM"
+  },
+  {
+    "id": 191942,
+    "name": "KRISHNAPURAM"
+  },
+  {
+    "id": 191943,
+    "name": "PUTUPPALLI"
+  },
+  {
+    "id": 191944,
+    "name": "KARUVATTA"
+  },
+  {
+    "id": 191945,
+    "name": "CHERUTANA"
+  },
+  {
+    "id": 191946,
+    "name": "VIYAPURAM"
+  },
+  {
+    "id": 191947,
+    "name": "HARIPPAD"
+  },
+  {
+    "id": 191948,
+    "name": "KUMARAPURAM"
+  },
+  {
+    "id": 191949,
+    "name": "CHINGOLI"
+  },
+  {
+    "id": 191950,
+    "name": "KARTIKAPPALLI"
+  },
+  {
+    "id": 191951,
+    "name": "CHEPPAD"
+  },
+  {
+    "id": 191952,
+    "name": "PALLIPPAD"
+  },
+  {
+    "id": 191953,
+    "name": "KANDALLUR"
+  },
+  {
+    "id": 191954,
+    "name": "MUTUKULAM"
+  },
+  {
+    "id": 191955,
+    "name": "KIRIKKAD"
+  },
+  {
+    "id": 191956,
+    "name": "PATTIYUR"
+  },
+  {
+    "id": 191957,
+    "name": "ARATTUPUZHA"
+  },
+  {
+    "id": 191958,
+    "name": "TRIKKUNNAPPUZHA"
+  },
+  {
+    "id": 191959,
+    "name": "EDAPPALLI SOUTH"
+  },
+  {
+    "id": 191960,
+    "name": "EDAPPALLI VADAKKUMBHAGAM"
+  },
+  {
+    "id": 191961,
+    "name": "TRIKKAKKARA NORTH"
+  },
+  {
+    "id": 191962,
+    "name": "KADAMAKKUDI"
+  },
+  {
+    "id": 191963,
+    "name": "NADAMEL"
+  },
+  {
+    "id": 191964,
+    "name": "PUNITTURA"
+  },
+  {
+    "id": 191965,
+    "name": "MARADU"
+  },
+  {
+    "id": 191966,
+    "name": "ELANKULAM"
+  },
+  {
+    "id": 191967,
+    "name": "KICHERI"
+  },
+  {
+    "id": 191968,
+    "name": "THEKKUMBHAGAM"
+  },
+  {
+    "id": 191969,
+    "name": "EDAKKATTUVAYAL"
+  },
+  {
+    "id": 191970,
+    "name": "MULAMTURUTTI"
+  },
+  {
+    "id": 191971,
+    "name": "KUMBALAM"
+  },
+  {
+    "id": 191972,
+    "name": "CHERANALLUR"
+  },
+  {
+    "id": 191973,
+    "name": "MULAVUKAD"
+  },
+  {
+    "id": 191974,
+    "name": "AMBALLUR"
+  },
+  {
+    "id": 191975,
+    "name": "KAIPATTUR"
+  },
+  {
+    "id": 191976,
+    "name": "TIRUVANKULAM"
+  },
+  {
+    "id": 191977,
+    "name": "KURIKAD"
+  },
+  {
+    "id": 191978,
+    "name": "VAZHAKKALA"
+  },
+  {
+    "id": 191979,
+    "name": "KAKKANAD"
+  },
+  {
+    "id": 191980,
+    "name": "CHERANALLOR"
+  },
+  {
+    "id": 191981,
+    "name": "BELA"
+  },
+  {
+    "id": 191982,
+    "name": "NIRCHAL"
+  },
+  {
+    "id": 191983,
+    "name": "BADIADKA"
+  },
+  {
+    "id": 191984,
+    "name": "KALANADU"
+  },
+  {
+    "id": 191985,
+    "name": "MUNNAD"
+  },
+  {
+    "id": 191986,
+    "name": "KUTTIKOLU"
+  },
+  {
+    "id": 191987,
+    "name": "BEDADKA"
+  },
+  {
+    "id": 191988,
+    "name": "KOCATTUR"
+  },
+  {
+    "id": 191989,
+    "name": "ADUR"
+  },
+  {
+    "id": 191990,
+    "name": "DELAMPADI"
+  },
+  {
+    "id": 191991,
+    "name": "KARIVEDAKAM"
+  },
+  {
+    "id": 191992,
+    "name": "BANDADKA"
+  },
+  {
+    "id": 191993,
+    "name": "KUDLE"
+  },
+  {
+    "id": 191994,
+    "name": "NETTANIGE"
+  },
+  {
+    "id": 191995,
+    "name": "KUMBADAJE"
+  },
+  {
+    "id": 191996,
+    "name": "ADURU"
+  },
+  {
+    "id": 191997,
+    "name": "MULIYAR"
+  },
+  {
+    "id": 191998,
+    "name": "TEKKIL"
+  },
+  {
+    "id": 191999,
+    "name": "MADHUR"
+  },
+  {
+    "id": 192000,
+    "name": "PADY"
+  },
+  {
+    "id": 192001,
+    "name": "TALANGERE"
+  },
+  {
+    "id": 192002,
+    "name": "CHANGALA"
+  },
+  {
+    "id": 192003,
+    "name": "NETTANIGE"
+  },
+  {
+    "id": 192004,
+    "name": "ADKATBAILU"
+  },
+  {
+    "id": 192005,
+    "name": "KALANADU"
+  },
+  {
+    "id": 192006,
+    "name": "UBRANGALA"
+  },
+  {
+    "id": 192007,
+    "name": "KARADKA"
+  },
+  {
+    "id": 192008,
+    "name": "CHANGALA"
+  },
+  {
+    "id": 192009,
+    "name": "PATLA"
+  },
+  {
+    "id": 192010,
+    "name": "SHIRAVAGILU"
+  },
+  {
+    "id": 192011,
+    "name": "PADI"
+  },
+  {
+    "id": 192012,
+    "name": "PERAMBEL"
+  },
+  {
+    "id": 192013,
+    "name": "KODLU"
+  },
+  {
+    "id": 192014,
+    "name": "TALANGERE"
+  },
+  {
+    "id": 192015,
+    "name": "KUZHIPILLI"
+  },
+  {
+    "id": 192016,
+    "name": "PALLIPURAM"
+  },
+  {
+    "id": 192017,
+    "name": "KUZHIPPLLI"
+  },
+  {
+    "id": 192018,
+    "name": "NAYARAMBALAM"
+  },
+  {
+    "id": 192019,
+    "name": "NJARAKKAL"
+  },
+  {
+    "id": 192020,
+    "name": "MATTANCHERI"
+  },
+  {
+    "id": 192021,
+    "name": "FORT KOCHCHI"
+  },
+  {
+    "id": 192022,
+    "name": "RAMESWARAM"
+  },
+  {
+    "id": 192023,
+    "name": "TOPPUMPADI"
+  },
+  {
+    "id": 192024,
+    "name": "EDAKOCHCHI"
+  },
+  {
+    "id": 192025,
+    "name": "KUMBALANGI"
+  },
+  {
+    "id": 192026,
+    "name": "CHELLANAM"
+  },
+  {
+    "id": 192027,
+    "name": "EDAVANAKAD"
+  },
+  {
+    "id": 192028,
+    "name": "ELAMKUNNAPUZHA"
+  },
+  {
+    "id": 192029,
+    "name": "PUTUVAIPU"
+  },
+  {
+    "id": 192030,
+    "name": "TOPPUMPADI"
+  },
+  {
+    "id": 192031,
+    "name": "POTTANIKAD"
+  },
+  {
+    "id": 192032,
+    "name": "KOTAMANGALAM"
+  },
+  {
+    "id": 192033,
+    "name": "KUTTAMANGALAM"
+  },
+  {
+    "id": 192034,
+    "name": "KIRAMPARA"
+  },
+  {
+    "id": 192035,
+    "name": "PINDIMANA"
+  },
+  {
+    "id": 192036,
+    "name": "KOTTAPADI"
+  },
+  {
+    "id": 192037,
+    "name": "TRIKKARIYUR"
+  },
+  {
+    "id": 192038,
+    "name": "IRAMALLUR"
+  },
+  {
+    "id": 192039,
+    "name": "KATTAMPUZHA"
+  },
+  {
+    "id": 192040,
+    "name": "NERIYAMANGALAM"
+  },
+  {
+    "id": 192041,
+    "name": "KADAVUR"
+  },
+  {
+    "id": 192042,
+    "name": "VARAPPATTI"
+  },
+  {
+    "id": 192043,
+    "name": "VENGUR WEST"
+  },
+  {
+    "id": 192044,
+    "name": "MAZHUVANNUR"
+  },
+  {
+    "id": 192045,
+    "name": "AYIRAPURAM"
+  },
+  {
+    "id": 192046,
+    "name": "KUNNATNAD"
+  },
+  {
+    "id": 192047,
+    "name": "KIZHAKKAMBALAM"
+  },
+  {
+    "id": 192048,
+    "name": "PATTIMATTAM"
+  },
+  {
+    "id": 192049,
+    "name": "AIKKARANAD NORTH"
+  },
+  {
+    "id": 192050,
+    "name": "AIKKARANAD SOUTH"
+  },
+  {
+    "id": 192051,
+    "name": "VADAVUKOD"
+  },
+  {
+    "id": 192052,
+    "name": "PUTTANKURISU"
+  },
+  {
+    "id": 192053,
+    "name": "KOMBANAD"
+  },
+  {
+    "id": 192054,
+    "name": "VENGUR"
+  },
+  {
+    "id": 192055,
+    "name": "RAYAMANGALAM"
+  },
+  {
+    "id": 192056,
+    "name": "PERUMBAVUR"
+  },
+  {
+    "id": 192057,
+    "name": "KUVAPPADI"
+  },
+  {
+    "id": 192058,
+    "name": "CHELAMATTAM"
+  },
+  {
+    "id": 192059,
+    "name": "MARAMPILLI"
+  },
+  {
+    "id": 192060,
+    "name": "VENGOLA"
+  },
+  {
+    "id": 192061,
+    "name": "ARAKKAPADI"
+  },
+  {
+    "id": 192062,
+    "name": "VAZHAKKULAM"
+  },
+  {
+    "id": 192063,
+    "name": "TIRUVANIYUR"
+  },
+  {
+    "id": 192064,
+    "name": "ASSAMANNUR"
+  },
+  {
+    "id": 192065,
+    "name": "KODANAD"
+  },
+  {
+    "id": 192066,
+    "name": "TALAVADI"
+  },
+  {
+    "id": 192067,
+    "name": "EDATUA"
+  },
+  {
+    "id": 192068,
+    "name": "VELINAD"
+  },
+  {
+    "id": 192069,
+    "name": "NEDUMUDI"
+  },
+  {
+    "id": 192070,
+    "name": "KAINAKARI SOUTH"
+  },
+  {
+    "id": 192071,
+    "name": "PULIMKUNNU"
+  },
+  {
+    "id": 192072,
+    "name": "KAINAKARI NORTH"
+  },
+  {
+    "id": 192073,
+    "name": "KAVALAM"
+  },
+  {
+    "id": 192074,
+    "name": "KUNNUMMA"
+  },
+  {
+    "id": 192075,
+    "name": "RAMANKARI"
+  },
+  {
+    "id": 192076,
+    "name": "CHAMBAKULAM"
+  },
+  {
+    "id": 192077,
+    "name": "NILAMPERUR"
+  },
+  {
+    "id": 192078,
+    "name": "TAKAZHI"
+  },
+  {
+    "id": 192079,
+    "name": "MUTTAR"
+  },
+  {
+    "id": 192080,
+    "name": "TAZHAKKARA"
+  },
+  {
+    "id": 192081,
+    "name": "MAVELIKKARA"
+  },
+  {
+    "id": 192082,
+    "name": "TEKKEKARA"
+  },
+  {
+    "id": 192083,
+    "name": "KATTANAM"
+  },
+  {
+    "id": 192084,
+    "name": "BHARANIKAVU"
+  },
+  {
+    "id": 192085,
+    "name": "NURANAD"
+  },
+  {
+    "id": 192086,
+    "name": "CHUNAKKARA"
+  },
+  {
+    "id": 192087,
+    "name": "TAMARAKULAM"
+  },
+  {
+    "id": 192088,
+    "name": "PALAMEL"
+  },
+  {
+    "id": 192089,
+    "name": "TRIPPERUNTUR"
+  },
+  {
+    "id": 192090,
+    "name": "CHENNITTALA"
+  },
+  {
+    "id": 192091,
+    "name": "KANNAMANGALAM"
+  },
+  {
+    "id": 192092,
+    "name": "PERUNGALA"
+  },
+  {
+    "id": 192093,
+    "name": "VALLIKUNNAM"
+  },
+  {
+    "id": 192094,
+    "name": "VETTIYUR"
+  },
+  {
+    "id": 192095,
+    "name": "BAYAR"
+  },
+  {
+    "id": 192096,
+    "name": "MAIRE"
+  },
+  {
+    "id": 192097,
+    "name": "ENMAKAJE"
+  },
+  {
+    "id": 192098,
+    "name": "KUNJATTURU"
+  },
+  {
+    "id": 192099,
+    "name": "VORKADI KASBA"
+  },
+  {
+    "id": 192100,
+    "name": "KODLAMOGAR"
+  },
+  {
+    "id": 192101,
+    "name": "MINJA"
+  },
+  {
+    "id": 192102,
+    "name": "KADAMBAILY"
+  },
+  {
+    "id": 192103,
+    "name": "HOSABETTU"
+  },
+  {
+    "id": 192104,
+    "name": "UPPALA"
+  },
+  {
+    "id": 192105,
+    "name": "ICHLANGOD"
+  },
+  {
+    "id": 192106,
+    "name": "KAIYARU"
+  },
+  {
+    "id": 192107,
+    "name": "BOMBRANA"
+  },
+  {
+    "id": 192108,
+    "name": "PADRE"
+  },
+  {
+    "id": 192109,
+    "name": "EDNAD"
+  },
+  {
+    "id": 192110,
+    "name": "PAIVALIKE"
+  },
+  {
+    "id": 192111,
+    "name": "KOIPADI"
+  },
+  {
+    "id": 192112,
+    "name": "BADUR"
+  },
+  {
+    "id": 192113,
+    "name": "HOSABETTU"
+  },
+  {
+    "id": 192114,
+    "name": "PAIVALIKE"
+  },
+  {
+    "id": 192115,
+    "name": "UDIYAVARA"
+  },
+  {
+    "id": 192116,
+    "name": "VORKADI"
+  },
+  {
+    "id": 192117,
+    "name": "PADORU"
+  },
+  {
+    "id": 192118,
+    "name": "KOLIYORU"
+  },
+  {
+    "id": 192119,
+    "name": "KALIYORU"
+  },
+  {
+    "id": 192120,
+    "name": "KOLORU"
+  },
+  {
+    "id": 192121,
+    "name": "BEKORU"
+  },
+  {
+    "id": 192122,
+    "name": "KADAMBARU"
+  },
+  {
+    "id": 192123,
+    "name": "HOSABETTU (CT)"
+  },
+  {
+    "id": 192124,
+    "name": "MANJESHVAR"
+  },
+  {
+    "id": 192125,
+    "name": "KODIBAIL"
+  },
+  {
+    "id": 192126,
+    "name": "MANGALAPADI"
+  },
+  {
+    "id": 192127,
+    "name": "KUBANORU"
+  },
+  {
+    "id": 192128,
+    "name": "KAIYARU"
+  },
+  {
+    "id": 192129,
+    "name": "BADOR"
+  },
+  {
+    "id": 192130,
+    "name": "ANGADIMOGAR"
+  },
+  {
+    "id": 192131,
+    "name": "PUTTIGE"
+  },
+  {
+    "id": 192132,
+    "name": "MOGRAL"
+  },
+  {
+    "id": 192133,
+    "name": "UJARULWAR"
+  },
+  {
+    "id": 192134,
+    "name": "KIDORU"
+  },
+  {
+    "id": 192135,
+    "name": "ARIKADI"
+  },
+  {
+    "id": 192136,
+    "name": "KATTUKUKKE"
+  },
+  {
+    "id": 192137,
+    "name": "KANNORU"
+  },
+  {
+    "id": 192138,
+    "name": "ICHLAMPADI"
+  },
+  {
+    "id": 192139,
+    "name": "HERORU"
+  },
+  {
+    "id": 192140,
+    "name": "SHIRIYA"
+  },
+  {
+    "id": 192141,
+    "name": "MAJIBAILU"
+  },
+  {
+    "id": 192142,
+    "name": "MEENJA"
+  },
+  {
+    "id": 192143,
+    "name": "ANANELLUR III"
+  },
+  {
+    "id": 192144,
+    "name": "KOTTOPPADAM-I"
+  },
+  {
+    "id": 192145,
+    "name": "KOTTOPPADAM-III"
+  },
+  {
+    "id": 192146,
+    "name": "PAYYANADAM"
+  },
+  {
+    "id": 192147,
+    "name": "MANNARKAD-I"
+  },
+  {
+    "id": 192148,
+    "name": "SHOLAYUR"
+  },
+  {
+    "id": 192149,
+    "name": "SHOLAYUR"
+  },
+  {
+    "id": 192150,
+    "name": "KOTTATTARA"
+  },
+  {
+    "id": 192151,
+    "name": "AGALI"
+  },
+  {
+    "id": 192152,
+    "name": "KALLAMALA"
+  },
+  {
+    "id": 192153,
+    "name": "POTTASSERI-I"
+  },
+  {
+    "id": 192154,
+    "name": "MANNARKAD-II"
+  },
+  {
+    "id": 192155,
+    "name": "POTTASSERI-II"
+  },
+  {
+    "id": 192156,
+    "name": "KARAKKURUSSI"
+  },
+  {
+    "id": 192157,
+    "name": "PALAKKAYAM"
+  },
+  {
+    "id": 192158,
+    "name": "TACHCHANATTUKARA-I"
+  },
+  {
+    "id": 192159,
+    "name": "TACHCHANATTUKARA-II"
+  },
+  {
+    "id": 192160,
+    "name": "KUMARAMBATTUR"
+  },
+  {
+    "id": 192161,
+    "name": "KOTTOPPADAM-II"
+  },
+  {
+    "id": 192162,
+    "name": "ANANELLUR II"
+  },
+  {
+    "id": 192163,
+    "name": "ANANELLUR I"
+  },
+  {
+    "id": 192164,
+    "name": "PADAVAYAL"
+  },
+  {
+    "id": 192165,
+    "name": "PUDUR"
+  },
+  {
+    "id": 192166,
+    "name": "TACHCHAMPARA-II"
+  },
+  {
+    "id": 192167,
+    "name": "KARIMBA-I"
+  },
+  {
+    "id": 192168,
+    "name": "KARIMBA-II"
+  },
+  {
+    "id": 192169,
+    "name": "PALAKKUZHA"
+  },
+  {
+    "id": 192170,
+    "name": "KUTTATTUKULAM"
+  },
+  {
+    "id": 192171,
+    "name": "TIRUMARADY"
+  },
+  {
+    "id": 192172,
+    "name": "ARAKKUZHA"
+  },
+  {
+    "id": 192173,
+    "name": "MUVATTUPUZHA"
+  },
+  {
+    "id": 192174,
+    "name": "ENANALLUR"
+  },
+  {
+    "id": 192175,
+    "name": "VALAKOM"
+  },
+  {
+    "id": 192176,
+    "name": "VELLURKUNNAM"
+  },
+  {
+    "id": 192177,
+    "name": "MULAVUR"
+  },
+  {
+    "id": 192178,
+    "name": "MANID"
+  },
+  {
+    "id": 192179,
+    "name": "PIRAVAM"
+  },
+  {
+    "id": 192180,
+    "name": "ONAKKUR"
+  },
+  {
+    "id": 192181,
+    "name": "KALLURKAD"
+  },
+  {
+    "id": 192182,
+    "name": "MANJALLUR"
+  },
+  {
+    "id": 192183,
+    "name": "RAMAMANGALAM"
+  },
+  {
+    "id": 192184,
+    "name": "MEMURI"
+  },
+  {
+    "id": 192185,
+    "name": "MARADI"
+  },
+  {
+    "id": 192186,
+    "name": "ILANJI"
+  },
+  {
+    "id": 192187,
+    "name": "SRIKRISHNAPURAM-II"
+  },
+  {
+    "id": 192188,
+    "name": "SRIKRISHNAPURAM-I"
+  },
+  {
+    "id": 192189,
+    "name": "KARIMBUZHA-I"
+  },
+  {
+    "id": 192190,
+    "name": "VELLINEZHI"
+  },
+  {
+    "id": 192191,
+    "name": "TRIKKADIRI-II"
+  },
+  {
+    "id": 192192,
+    "name": "CHERUPPULASSERI"
+  },
+  {
+    "id": 192193,
+    "name": "NELLAYA"
+  },
+  {
+    "id": 192194,
+    "name": "CHALAVARA"
+  },
+  {
+    "id": 192195,
+    "name": "VANIY"
+  },
+  {
+    "id": 192196,
+    "name": "VANIYAMKULAM-II"
+  },
+  {
+    "id": 192197,
+    "name": "OTTAPPALAM-I"
+  },
+  {
+    "id": 192198,
+    "name": "AMBALAPPARA-II"
+  },
+  {
+    "id": 192199,
+    "name": "LAKKIDIPERUR-I"
+  },
+  {
+    "id": 192200,
+    "name": "AMBALAPPARA-I"
+  },
+  {
+    "id": 192201,
+    "name": "KADAMBAZHIPURAM-I"
+  },
+  {
+    "id": 192202,
+    "name": "LAKKIDIPERUR-II"
+  },
+  {
+    "id": 192203,
+    "name": "OTTAPPALAM-II"
+  },
+  {
+    "id": 192204,
+    "name": "SHORNUR-I"
+  },
+  {
+    "id": 192205,
+    "name": "SHORNUR-II"
+  },
+  {
+    "id": 192206,
+    "name": "ANANGANADI"
+  },
+  {
+    "id": 192207,
+    "name": "KARIMBUZHA-II"
+  },
+  {
+    "id": 192208,
+    "name": "KADAMBAZHIPURAM-II"
+  },
+  {
+    "id": 192209,
+    "name": "KONGAD-I"
+  },
+  {
+    "id": 192210,
+    "name": "MUNDUR-I"
+  },
+  {
+    "id": 192211,
+    "name": "PUDUPPARIYARAM-I"
+  },
+  {
+    "id": 192212,
+    "name": "AKATTETTARA"
+  },
+  {
+    "id": 192213,
+    "name": "MALAMPUZHA-I"
+  },
+  {
+    "id": 192214,
+    "name": "PUDUSSERI EAST"
+  },
+  {
+    "id": 192215,
+    "name": "PUDUSSERI WEST"
+  },
+  {
+    "id": 192216,
+    "name": "ELAPPULLI -II"
+  },
+  {
+    "id": 192217,
+    "name": "ELAPPULLI -I"
+  },
+  {
+    "id": 192218,
+    "name": "POLPULLI"
+  },
+  {
+    "id": 192219,
+    "name": "KODUMBA"
+  },
+  {
+    "id": 192220,
+    "name": "KANNADI-II"
+  },
+  {
+    "id": 192221,
+    "name": "PUDUSSERI CENTRAL"
+  },
+  {
+    "id": 192222,
+    "name": "PALAKKAD MUNICIPALITY"
+  },
+  {
+    "id": 192223,
+    "name": "PUDUPPARIYARAM-I"
+  },
+  {
+    "id": 192224,
+    "name": "PARALI-II"
+  },
+  {
+    "id": 192225,
+    "name": "KONGAD-II"
+  },
+  {
+    "id": 192226,
+    "name": "KERALASSERI"
+  },
+  {
+    "id": 192227,
+    "name": "MANNUR"
+  },
+  {
+    "id": 192228,
+    "name": "MANKARA"
+  },
+  {
+    "id": 192229,
+    "name": "PARALI-I"
+  },
+  {
+    "id": 192230,
+    "name": "PERUVEMBA"
+  },
+  {
+    "id": 192231,
+    "name": "KANNADI-I"
+  },
+  {
+    "id": 192232,
+    "name": "NOCHIPPULLI"
+  },
+  {
+    "id": 192233,
+    "name": "PUDUSSERI-I"
+  },
+  {
+    "id": 192234,
+    "name": "MALAMPUZHA-II"
+  },
+  {
+    "id": 192235,
+    "name": "MARUTAROD"
+  },
+  {
+    "id": 192236,
+    "name": "ELAPPULLI -II"
+  },
+  {
+    "id": 192237,
+    "name": "PIRAYIRI"
+  },
+  {
+    "id": 192238,
+    "name": "PUDUPPARIYARAM-II"
+  },
+  {
+    "id": 192239,
+    "name": "CHENNAMANGALAM"
+  },
+  {
+    "id": 192240,
+    "name": "MUTAKUNNAM"
+  },
+  {
+    "id": 192241,
+    "name": "VADAKKEKKARA"
+  },
+  {
+    "id": 192242,
+    "name": "PARAVUR"
+  },
+  {
+    "id": 192243,
+    "name": "KOTTUVALLI"
+  },
+  {
+    "id": 192244,
+    "name": "ALANGAD"
+  },
+  {
+    "id": 192245,
+    "name": "ELUR"
+  },
+  {
+    "id": 192246,
+    "name": "KODUNGALLUR"
+  },
+  {
+    "id": 192247,
+    "name": "VARAPPUZHA"
+  },
+  {
+    "id": 192248,
+    "name": "EZHIKKARA"
+  },
+  {
+    "id": 192249,
+    "name": "KARUMALLUR"
+  },
+  {
+    "id": 192250,
+    "name": "KUNNUKARA"
+  },
+  {
+    "id": 192251,
+    "name": "PUTTANVELIKKARA"
+  },
+  {
+    "id": 192252,
+    "name": "ONGALLUR-I"
+  },
+  {
+    "id": 192253,
+    "name": "VALLAPPUZHA"
+  },
+  {
+    "id": 192254,
+    "name": "KULUKKALLUR"
+  },
+  {
+    "id": 192255,
+    "name": "PARUTUR"
+  },
+  {
+    "id": 192256,
+    "name": "MUTUTALA"
+  },
+  {
+    "id": 192257,
+    "name": "KOPPAM"
+  },
+  {
+    "id": 192258,
+    "name": "TIRUVENGAPURA"
+  },
+  {
+    "id": 192259,
+    "name": "VILAYAR"
+  },
+  {
+    "id": 192260,
+    "name": "KAPPUR"
+  },
+  {
+    "id": 192261,
+    "name": "PATTITTARA"
+  },
+  {
+    "id": 192262,
+    "name": "CHALISSERI"
+  },
+  {
+    "id": 192263,
+    "name": "NAGALASSERI"
+  },
+  {
+    "id": 192264,
+    "name": "TRITTALA"
+  },
+  {
+    "id": 192265,
+    "name": "TIRUMITTAKOD-I"
+  },
+  {
+    "id": 192266,
+    "name": "PATTAMBI"
+  },
+  {
+    "id": 192267,
+    "name": "ONGALLUR-II"
+  },
+  {
+    "id": 192268,
+    "name": "TIRUMITTAKOD-II"
+  },
+  {
+    "id": 192269,
+    "name": "ANAKKARA"
+  },
+  {
+    "id": 192270,
+    "name": "TAYANUR"
+  },
+  {
+    "id": 192271,
+    "name": "BELLURU"
+  },
+  {
+    "id": 192272,
+    "name": "KODOT"
+  },
+  {
+    "id": 192273,
+    "name": "PANATADI"
+  },
+  {
+    "id": 192274,
+    "name": "KALLAR"
+  },
+  {
+    "id": 192275,
+    "name": "MALOTH"
+  },
+  {
+    "id": 192276,
+    "name": "BALAL"
+  },
+  {
+    "id": 192277,
+    "name": "CHIMENI-II"
+  },
+  {
+    "id": 192278,
+    "name": "BIMANADI"
+  },
+  {
+    "id": 192279,
+    "name": "CHITTARIKKAL"
+  },
+  {
+    "id": 192280,
+    "name": "PALAVAYAL"
+  },
+  {
+    "id": 192281,
+    "name": "KINANUR"
+  },
+  {
+    "id": 192282,
+    "name": "PARAPPA"
+  },
+  {
+    "id": 192283,
+    "name": "ELERI WEST"
+  },
+  {
+    "id": 192284,
+    "name": "KARINTALAM"
+  },
+  {
+    "id": 192285,
+    "name": "ARALAM"
+  },
+  {
+    "id": 192286,
+    "name": "AYYANKUNNU"
+  },
+  {
+    "id": 192287,
+    "name": "VILAMANA"
+  },
+  {
+    "id": 192288,
+    "name": "VATATTUR"
+  },
+  {
+    "id": 192289,
+    "name": "NUCHIYAD"
+  },
+  {
+    "id": 192290,
+    "name": "KALLIYAD"
+  },
+  {
+    "id": 192291,
+    "name": "PADIYUR"
+  },
+  {
+    "id": 192292,
+    "name": "CHAVASSERI"
+  },
+  {
+    "id": 192293,
+    "name": "EDAKKANAM"
+  },
+  {
+    "id": 192294,
+    "name": "KIZHUR"
+  },
+  {
+    "id": 192295,
+    "name": "KOLARI"
+  },
+  {
+    "id": 192296,
+    "name": "VELLARVALLI"
+  },
+  {
+    "id": 192297,
+    "name": "MANATTANA"
+  },
+  {
+    "id": 192298,
+    "name": "KANICHAR"
+  },
+  {
+    "id": 192299,
+    "name": "TILLANGERI"
+  },
+  {
+    "id": 192300,
+    "name": "PAZHASSI"
+  },
+  {
+    "id": 192301,
+    "name": "MUZHAKKUNNU"
+  },
+  {
+    "id": 192302,
+    "name": "KELAKAM"
+  },
+  {
+    "id": 192303,
+    "name": "KOTTYUR"
+  },
+  {
+    "id": 192304,
+    "name": "PAYAM"
+  },
+  {
+    "id": 192305,
+    "name": "MAKRERI"
+  },
+  {
+    "id": 192306,
+    "name": "IRIVERI"
+  },
+  {
+    "id": 192307,
+    "name": "ANCHARKKANDI"
+  },
+  {
+    "id": 192308,
+    "name": "MAVILAYI"
+  },
+  {
+    "id": 192309,
+    "name": "KADAMBUR"
+  },
+  {
+    "id": 192310,
+    "name": "CHEMBILOD"
+  },
+  {
+    "id": 192311,
+    "name": "EDAKKAD"
+  },
+  {
+    "id": 192312,
+    "name": "MUNDERI"
+  },
+  {
+    "id": 192313,
+    "name": "KANHIROD"
+  },
+  {
+    "id": 192314,
+    "name": "CHELORA"
+  },
+  {
+    "id": 192315,
+    "name": "ELAYAVUR"
+  },
+  {
+    "id": 192316,
+    "name": "VALIYANNUR"
+  },
+  {
+    "id": 192317,
+    "name": "PUZHATHI"
+  },
+  {
+    "id": 192318,
+    "name": "KANNADIPARMBA"
+  },
+  {
+    "id": 192319,
+    "name": "NARATT"
+  },
+  {
+    "id": 192320,
+    "name": "PAPPINISSERI"
+  },
+  {
+    "id": 192321,
+    "name": "KALYASSERI"
+  },
+  {
+    "id": 192322,
+    "name": "AZHIKKOD NORTH"
+  },
+  {
+    "id": 192323,
+    "name": "AZHIKKOD SOUTH"
+  },
+  {
+    "id": 192324,
+    "name": "VALAPATTANAM"
+  },
+  {
+    "id": 192325,
+    "name": "PALLIKUNNU"
+  },
+  {
+    "id": 192326,
+    "name": "KANNUR II"
+  },
+  {
+    "id": 192327,
+    "name": "KANNUR I"
+  },
+  {
+    "id": 192328,
+    "name": "KANNAPURAM"
+  },
+  {
+    "id": 192329,
+    "name": "CHERUKUNNU"
+  },
+  {
+    "id": 192330,
+    "name": "MATTUL"
+  },
+  {
+    "id": 192331,
+    "name": "CHIRAKKAL"
+  },
+  {
+    "id": 192332,
+    "name": "MUZHAPPILANGAD"
+  },
+  {
+    "id": 192333,
+    "name": "ALUR"
+  },
+  {
+    "id": 192334,
+    "name": "KANIPAYYUR"
+  },
+  {
+    "id": 192335,
+    "name": "KANDANISSERI"
+  },
+  {
+    "id": 192336,
+    "name": "CHEMMANTATTA"
+  },
+  {
+    "id": 192337,
+    "name": "CHOVVANNUR"
+  },
+  {
+    "id": 192338,
+    "name": "AKATIYUR"
+  },
+  {
+    "id": 192339,
+    "name": "MANGAD"
+  },
+  {
+    "id": 192340,
+    "name": "ANJUR"
+  },
+  {
+    "id": 192341,
+    "name": "ARTAT"
+  },
+  {
+    "id": 192342,
+    "name": "KATTAKAMPALA"
+  },
+  {
+    "id": 192343,
+    "name": "PAZHANJI"
+  },
+  {
+    "id": 192344,
+    "name": "KATAVALLUR"
+  },
+  {
+    "id": 192345,
+    "name": "KARIKKAD"
+  },
+  {
+    "id": 192346,
+    "name": "PERUMPILAVU"
+  },
+  {
+    "id": 192347,
+    "name": "CHIRAMANANGAD"
+  },
+  {
+    "id": 192348,
+    "name": "VELLARAKKAD"
+  },
+  {
+    "id": 192349,
+    "name": "KADUNGOD"
+  },
+  {
+    "id": 192350,
+    "name": "KARIYANNUR"
+  },
+  {
+    "id": 192351,
+    "name": "TAYYUR"
+  },
+  {
+    "id": 192352,
+    "name": "VELUR"
+  },
+  {
+    "id": 192353,
+    "name": "VELLATTANJUR"
+  },
+  {
+    "id": 192354,
+    "name": "CHIRANELLUR"
+  },
+  {
+    "id": 192355,
+    "name": "ERANELLUR"
+  },
+  {
+    "id": 192356,
+    "name": "CHUNDAL"
+  },
+  {
+    "id": 192357,
+    "name": "KUNNAMKULAM"
+  },
+  {
+    "id": 192358,
+    "name": "PORKKULAM"
+  },
+  {
+    "id": 192359,
+    "name": "KIRALUR"
+  },
+  {
+    "id": 192360,
+    "name": "EYYAL"
+  },
+  {
+    "id": 192361,
+    "name": "NELLUVAYI"
+  },
+  {
+    "id": 192362,
+    "name": "NENMANIKKARA"
+  },
+  {
+    "id": 192363,
+    "name": "AMBALLUR"
+  },
+  {
+    "id": 192364,
+    "name": "KALLUR"
+  },
+  {
+    "id": 192365,
+    "name": "TRIKKUR"
+  },
+  {
+    "id": 192366,
+    "name": "IRINJALAKUDA"
+  },
+  {
+    "id": 192367,
+    "name": "KARALAM"
+  },
+  {
+    "id": 192368,
+    "name": "MANAVALASSERI"
+  },
+  {
+    "id": 192369,
+    "name": "KATTUR"
+  },
+  {
+    "id": 192370,
+    "name": "EDATTURUTTI"
+  },
+  {
+    "id": 192371,
+    "name": "KAIPAMANGALAM"
+  },
+  {
+    "id": 192372,
+    "name": "EDATTIRINJI"
+  },
+  {
+    "id": 192373,
+    "name": "PADIYUR"
+  },
+  {
+    "id": 192374,
+    "name": "PUMANGALAM"
+  },
+  {
+    "id": 192375,
+    "name": "VELLUKARA"
+  },
+  {
+    "id": 192376,
+    "name": "KADUPPISSERI"
+  },
+  {
+    "id": 192377,
+    "name": "MURIYAD"
+  },
+  {
+    "id": 192378,
+    "name": "PARAPPUKKARA"
+  },
+  {
+    "id": 192379,
+    "name": "CHENGALLUR"
+  },
+  {
+    "id": 192380,
+    "name": "MATAYKONAM"
+  },
+  {
+    "id": 192381,
+    "name": "ANANDAPURAM"
+  },
+  {
+    "id": 192382,
+    "name": "PORATTISSERI"
+  },
+  {
+    "id": 192383,
+    "name": "TOTTIPAL"
+  },
+  {
+    "id": 192384,
+    "name": "POYYA"
+  },
+  {
+    "id": 192385,
+    "name": "MADATTUMPADI"
+  },
+  {
+    "id": 192386,
+    "name": "PERINJANAM"
+  },
+  {
+    "id": 192387,
+    "name": "PAPPINIVATTAM"
+  },
+  {
+    "id": 192388,
+    "name": "KULIMUTTAM"
+  },
+  {
+    "id": 192389,
+    "name": "PANANGAD"
+  },
+  {
+    "id": 192390,
+    "name": "PADINJARE VEMBALLUR"
+  },
+  {
+    "id": 192391,
+    "name": "ALA"
+  },
+  {
+    "id": 192392,
+    "name": "LOKAMALLI SWARAM"
+  },
+  {
+    "id": 192393,
+    "name": "ERIYAD"
+  },
+  {
+    "id": 192394,
+    "name": "AZHIKOD"
+  },
+  {
+    "id": 192395,
+    "name": "METTALA"
+  },
+  {
+    "id": 192396,
+    "name": "VALLIVATTAM"
+  },
+  {
+    "id": 192397,
+    "name": "TEKKUMKARA"
+  },
+  {
+    "id": 192398,
+    "name": "PUTTANCHIRA"
+  },
+  {
+    "id": 192399,
+    "name": "KARUMATRA"
+  },
+  {
+    "id": 192400,
+    "name": "KOTTANALLUR"
+  },
+  {
+    "id": 192401,
+    "name": "VADAKKUMKARA"
+  },
+  {
+    "id": 192402,
+    "name": "PULLUR"
+  },
+  {
+    "id": 192403,
+    "name": "NELLAVI"
+  },
+  {
+    "id": 192404,
+    "name": "EDAVILANGU"
+  },
+  {
+    "id": 192405,
+    "name": "PULLUT"
+  },
+  {
+    "id": 192406,
+    "name": "TORAVU"
+  },
+  {
+    "id": 192407,
+    "name": "CHANDRAPPINNI"
+  },
+  {
+    "id": 192408,
+    "name": "KARUVELLUR"
+  },
+  {
+    "id": 192409,
+    "name": "PERALAM"
+  },
+  {
+    "id": 192410,
+    "name": "PERINTATTA"
+  },
+  {
+    "id": 192411,
+    "name": "ALAPPADAMBA"
+  },
+  {
+    "id": 192412,
+    "name": "PERINGOM"
+  },
+  {
+    "id": 192413,
+    "name": "VELLORA"
+  },
+  {
+    "id": 192414,
+    "name": "TIRUMENI"
+  },
+  {
+    "id": 192415,
+    "name": "PULINGOM"
+  },
+  {
+    "id": 192416,
+    "name": "VAYAKKARA"
+  },
+  {
+    "id": 192417,
+    "name": "MADAYI"
+  },
+  {
+    "id": 192418,
+    "name": "CHERUTAZHAM"
+  },
+  {
+    "id": 192419,
+    "name": "KADANNAPALLI"
+  },
+  {
+    "id": 192420,
+    "name": "KUNHIMANGALAM"
+  },
+  {
+    "id": 192421,
+    "name": "RAMANTALI"
+  },
+  {
+    "id": 192422,
+    "name": "PAYYANNUR"
+  },
+  {
+    "id": 192423,
+    "name": "KOROM"
+  },
+  {
+    "id": 192424,
+    "name": "KANKOL"
+  },
+  {
+    "id": 192425,
+    "name": "VELLUR"
+  },
+  {
+    "id": 192426,
+    "name": "ERAMAM"
+  },
+  {
+    "id": 192427,
+    "name": "PANAPPUZHA"
+  },
+  {
+    "id": 192428,
+    "name": "EZHOM"
+  },
+  {
+    "id": 192429,
+    "name": "KUTTUR"
+  },
+  {
+    "id": 192430,
+    "name": "PALUR"
+  },
+  {
+    "id": 192431,
+    "name": "DESAMANGALAM"
+  },
+  {
+    "id": 192432,
+    "name": "TALASSERI"
+  },
+  {
+    "id": 192433,
+    "name": "ARANGOTTUKARA"
+  },
+  {
+    "id": 192434,
+    "name": "PILAKKAD"
+  },
+  {
+    "id": 192435,
+    "name": "TICHCHUR"
+  },
+  {
+    "id": 192436,
+    "name": "MULLURKKARA"
+  },
+  {
+    "id": 192437,
+    "name": "KANJIRAKOD"
+  },
+  {
+    "id": 192438,
+    "name": "CHITTANDA"
+  },
+  {
+    "id": 192439,
+    "name": "KOTTAPPURAM"
+  },
+  {
+    "id": 192440,
+    "name": "KILLIMANGALAM"
+  },
+  {
+    "id": 192441,
+    "name": "PANJAL"
+  },
+  {
+    "id": 192442,
+    "name": "ATTUR"
+  },
+  {
+    "id": 192443,
+    "name": "PULAKOD"
+  },
+  {
+    "id": 192444,
+    "name": "CHELAKKOD"
+  },
+  {
+    "id": 192445,
+    "name": "KONDAZHI"
+  },
+  {
+    "id": 192446,
+    "name": "ELANAD"
+  },
+  {
+    "id": 192447,
+    "name": "VENNUR"
+  },
+  {
+    "id": 192448,
+    "name": "PAZHAYANNUR"
+  },
+  {
+    "id": 192449,
+    "name": "CHELAKKARA"
+  },
+  {
+    "id": 192450,
+    "name": "KURUMALA"
+  },
+  {
+    "id": 192451,
+    "name": "PANGARAPILLI"
+  },
+  {
+    "id": 192452,
+    "name": "TONNURKARA"
+  },
+  {
+    "id": 192453,
+    "name": "MUNDATTIKOD"
+  },
+  {
+    "id": 192454,
+    "name": "PUTURUTTI"
+  },
+  {
+    "id": 192455,
+    "name": "PARILIKKAD"
+  },
+  {
+    "id": 192456,
+    "name": "PERINGANDUR"
+  },
+  {
+    "id": 192457,
+    "name": "MINALUR"
+  },
+  {
+    "id": 192458,
+    "name": "VADAKKANCHERI"
+  },
+  {
+    "id": 192459,
+    "name": "KARUMATTARA"
+  },
+  {
+    "id": 192460,
+    "name": "ENGAKAD"
+  },
+  {
+    "id": 192461,
+    "name": "TIRUVILWAMALA"
+  },
+  {
+    "id": 192462,
+    "name": "KANIYARKOD"
+  },
+  {
+    "id": 192463,
+    "name": "PAMPADI"
+  },
+  {
+    "id": 192464,
+    "name": "VADAKETARA"
+  },
+  {
+    "id": 192465,
+    "name": "VENGANELLUR"
+  },
+  {
+    "id": 192466,
+    "name": "MAYANUR"
+  },
+  {
+    "id": 192467,
+    "name": "PAINKULAM"
+  },
+  {
+    "id": 192468,
+    "name": "CHERUTURUTTI"
+  },
+  {
+    "id": 192469,
+    "name": "NEDUMPURA"
+  },
+  {
+    "id": 192470,
+    "name": "VARAUR"
+  },
+  {
+    "id": 192471,
+    "name": "VIRUPAKKA"
+  },
+  {
+    "id": 192472,
+    "name": "MANALITTARA"
+  },
+  {
+    "id": 192473,
+    "name": "TEKKUMKARA"
+  },
+  {
+    "id": 192474,
+    "name": "KUMARANELLUR"
+  },
+  {
+    "id": 192475,
+    "name": "KUDALI"
+  },
+  {
+    "id": 192476,
+    "name": "TOLAMBRA"
+  },
+  {
+    "id": 192477,
+    "name": "VELLARVALLI"
+  },
+  {
+    "id": 192478,
+    "name": "TRIPRANGOTTUR"
+  },
+  {
+    "id": 192479,
+    "name": "KOLAVALLUR"
+  },
+  {
+    "id": 192480,
+    "name": "PUTTUR"
+  },
+  {
+    "id": 192481,
+    "name": "PANUR"
+  },
+  {
+    "id": 192482,
+    "name": "PATTANUR"
+  },
+  {
+    "id": 192483,
+    "name": "ERUVATTI"
+  },
+  {
+    "id": 192484,
+    "name": "PINARAYI"
+  },
+  {
+    "id": 192485,
+    "name": "DHARMADAM"
+  },
+  {
+    "id": 192486,
+    "name": "PATIRIYAD"
+  },
+  {
+    "id": 192487,
+    "name": "KANNAVAM"
+  },
+  {
+    "id": 192488,
+    "name": "ERANHOLI"
+  },
+  {
+    "id": 192489,
+    "name": "KODIYERI"
+  },
+  {
+    "id": 192490,
+    "name": "KADIRUR"
+  },
+  {
+    "id": 192491,
+    "name": "CHOCKLI"
+  },
+  {
+    "id": 192492,
+    "name": "PERINGATTUR"
+  },
+  {
+    "id": 192493,
+    "name": "MANANDERI"
+  },
+  {
+    "id": 192494,
+    "name": "PATTIYAM"
+  },
+  {
+    "id": 192495,
+    "name": "KOTTAYAM"
+  },
+  {
+    "id": 192496,
+    "name": "KUTTUPARAMBA"
+  },
+  {
+    "id": 192497,
+    "name": "MANGATTIDAM"
+  },
+  {
+    "id": 192498,
+    "name": "SIVAPURAM"
+  },
+  {
+    "id": 192499,
+    "name": "KANDANKUNNU"
+  },
+  {
+    "id": 192500,
+    "name": "KIZHALLUR"
+  },
+  {
+    "id": 192501,
+    "name": "PADUVILAYI"
+  },
+  {
+    "id": 192502,
+    "name": "VEKKALAM"
+  },
+  {
+    "id": 192503,
+    "name": "KOLAYAD"
+  },
+  {
+    "id": 192504,
+    "name": "CHERUVANCHERI"
+  },
+  {
+    "id": 192505,
+    "name": "ALAKKOD"
+  },
+  {
+    "id": 192506,
+    "name": "CHUZHALI"
+  },
+  {
+    "id": 192507,
+    "name": "NIDIYANGA"
+  },
+  {
+    "id": 192508,
+    "name": "SRIKANDAPURAM"
+  },
+  {
+    "id": 192509,
+    "name": "MALAPPATTAM"
+  },
+  {
+    "id": 192510,
+    "name": "MANIYUR"
+  },
+  {
+    "id": 192511,
+    "name": "IRIKKUR"
+  },
+  {
+    "id": 192512,
+    "name": "KUTTIYERI"
+  },
+  {
+    "id": 192513,
+    "name": "PARIYARAM"
+  },
+  {
+    "id": 192514,
+    "name": "NADUVIL"
+  },
+  {
+    "id": 192515,
+    "name": "VELLAD"
+  },
+  {
+    "id": 192516,
+    "name": "TALIPPARAMBA"
+  },
+  {
+    "id": 192517,
+    "name": "PATTUVAM"
+  },
+  {
+    "id": 192518,
+    "name": "MORAZHA"
+  },
+  {
+    "id": 192519,
+    "name": "KURUMATTUR"
+  },
+  {
+    "id": 192520,
+    "name": "ANDUR"
+  },
+  {
+    "id": 192521,
+    "name": "KAYARALAM"
+  },
+  {
+    "id": 192522,
+    "name": "CHENGALAYI"
+  },
+  {
+    "id": 192523,
+    "name": "MAYYIL"
+  },
+  {
+    "id": 192524,
+    "name": "KUTTYATTUR"
+  },
+  {
+    "id": 192525,
+    "name": "KOLACHERI"
+  },
+  {
+    "id": 192526,
+    "name": "CHELERI"
+  },
+  {
+    "id": 192527,
+    "name": "KUVERI"
+  },
+  {
+    "id": 192528,
+    "name": "TIMIRI"
+  },
+  {
+    "id": 192529,
+    "name": "ERUVASSHI"
+  },
+  {
+    "id": 192530,
+    "name": "PAYYAVUR"
+  },
+  {
+    "id": 192531,
+    "name": "KOVERI"
+  },
+  {
+    "id": 192532,
+    "name": "KILLANNUR"
+  },
+  {
+    "id": 192533,
+    "name": "KUTTUR"
+  },
+  {
+    "id": 192534,
+    "name": "VIYYUR"
+  },
+  {
+    "id": 192535,
+    "name": "KOLAZHI"
+  },
+  {
+    "id": 192536,
+    "name": "KURUCHIKKARA"
+  },
+  {
+    "id": 192537,
+    "name": "VILVATTAM"
+  },
+  {
+    "id": 192538,
+    "name": "MADAKATTARA"
+  },
+  {
+    "id": 192539,
+    "name": "OLLUKKARA"
+  },
+  {
+    "id": 192540,
+    "name": "KOZHUKKULLI"
+  },
+  {
+    "id": 192541,
+    "name": "KAINUR"
+  },
+  {
+    "id": 192542,
+    "name": "MULAYAM"
+  },
+  {
+    "id": 192543,
+    "name": "PANAMCHERI"
+  },
+  {
+    "id": 192544,
+    "name": "PICHI"
+  },
+  {
+    "id": 192545,
+    "name": "ARATTUPUZHA"
+  },
+  {
+    "id": 192546,
+    "name": "VALLACHIRA"
+  },
+  {
+    "id": 192547,
+    "name": "MARATTAKKARA"
+  },
+  {
+    "id": 192548,
+    "name": "PUTTUR"
+  },
+  {
+    "id": 192549,
+    "name": "PALISSHERI"
+  },
+  {
+    "id": 192550,
+    "name": "PARALAM"
+  },
+  {
+    "id": 192551,
+    "name": "CHERPU"
+  },
+  {
+    "id": 192552,
+    "name": "KODANNUR"
+  },
+  {
+    "id": 192553,
+    "name": "KANIMANGALAM"
+  },
+  {
+    "id": 192554,
+    "name": "KURUKKANCHERI"
+  },
+  {
+    "id": 192555,
+    "name": "ARANATTUKARA"
+  },
+  {
+    "id": 192556,
+    "name": "PARAKAD"
+  },
+  {
+    "id": 192557,
+    "name": "ADATTU"
+  },
+  {
+    "id": 192558,
+    "name": "PURANATTUKARA"
+  },
+  {
+    "id": 192559,
+    "name": "PUZHAKKAL"
+  },
+  {
+    "id": 192560,
+    "name": "CHITTILAPILLI"
+  },
+  {
+    "id": 192561,
+    "name": "TOLUR"
+  },
+  {
+    "id": 192562,
+    "name": "EDAKALATTUR"
+  },
+  {
+    "id": 192563,
+    "name": "VADAKKUMMURI"
+  },
+  {
+    "id": 192564,
+    "name": "PADIYAM"
+  },
+  {
+    "id": 192565,
+    "name": "ANTIKAD"
+  },
+  {
+    "id": 192566,
+    "name": "CHAZHUR"
+  },
+  {
+    "id": 192567,
+    "name": "KURUMPILAVU"
+  },
+  {
+    "id": 192568,
+    "name": "ALAPPAD"
+  },
+  {
+    "id": 192569,
+    "name": "PULLU"
+  },
+  {
+    "id": 192570,
+    "name": "MANAKODI"
+  },
+  {
+    "id": 192571,
+    "name": "VELUTTUR"
+  },
+  {
+    "id": 192572,
+    "name": "ERAVA"
+  },
+  {
+    "id": 192573,
+    "name": "MANALUR"
+  },
+  {
+    "id": 192574,
+    "name": "KARAMUKKU"
+  },
+  {
+    "id": 192575,
+    "name": "ANJUR"
+  },
+  {
+    "id": 192576,
+    "name": "PERAMANGALAM"
+  },
+  {
+    "id": 192577,
+    "name": "AVANUR"
+  },
+  {
+    "id": 192578,
+    "name": "VELAPPAYA"
+  },
+  {
+    "id": 192579,
+    "name": "CHEMBUKAVU"
+  },
+  {
+    "id": 192580,
+    "name": "PUNKUNNAM"
+  },
+  {
+    "id": 192581,
+    "name": "TRISSUR"
+  },
+  {
+    "id": 192582,
+    "name": "PERINGAVU"
+  },
+  {
+    "id": 192583,
+    "name": "NADATTARA"
+  },
+  {
+    "id": 192584,
+    "name": "KAIPARAMBA"
+  },
+  {
+    "id": 192585,
+    "name": "POTTOR"
+  },
+  {
+    "id": 192586,
+    "name": "CHALAKKAL"
+  },
+  {
+    "id": 192587,
+    "name": "PULLAZHI"
+  },
+  {
+    "id": 192588,
+    "name": "NETTISSERI"
+  },
+  {
+    "id": 192589,
+    "name": "VELLANIKARA"
+  },
+  {
+    "id": 192590,
+    "name": "OLLUR"
+  },
+  {
+    "id": 192591,
+    "name": "TANGALUR"
+  },
+  {
+    "id": 192592,
+    "name": "PALLIPURAM"
+  },
+  {
+    "id": 192593,
+    "name": "VENGINISSHERI"
+  },
+  {
+    "id": 192594,
+    "name": "AVANISSHERI"
+  },
+  {
+    "id": 192595,
+    "name": "EDAKUNNI"
+  },
+  {
+    "id": 192596,
+    "name": "CHIYARAM"
+  },
+  {
+    "id": 192597,
+    "name": "KIZHAKKEMURI"
+  },
+  {
+    "id": 192598,
+    "name": "TANIYAM"
+  },
+  {
+    "id": 192599,
+    "name": "KIZHUPILLIKKARA"
+  },
+  {
+    "id": 192600,
+    "name": "INCHAMUDI"
+  },
+  {
+    "id": 192601,
+    "name": "URAKAM"
+  },
+  {
+    "id": 192602,
+    "name": "CHEVUR"
+  },
+  {
+    "id": 192603,
+    "name": "MANNAMANGALAM"
+  },
+  {
+    "id": 192604,
+    "name": "ALUR"
+  },
+  {
+    "id": 192605,
+    "name": "PERAMBRA"
+  },
+  {
+    "id": 192606,
+    "name": "POTTA"
+  },
+  {
+    "id": 192607,
+    "name": "KIZHAKKECHALAKKUDI"
+  },
+  {
+    "id": 192608,
+    "name": "ELINJIPRA"
+  },
+  {
+    "id": 192609,
+    "name": "PARIYARAM"
+  },
+  {
+    "id": 192610,
+    "name": "KUTTICHIRA"
+  },
+  {
+    "id": 192611,
+    "name": "VELLIKULANGRA"
+  },
+  {
+    "id": 192612,
+    "name": "KODASSERRI"
+  },
+  {
+    "id": 192613,
+    "name": "MATTATTUR"
+  },
+  {
+    "id": 192614,
+    "name": "VARANDARAPPILLI"
+  },
+  {
+    "id": 192615,
+    "name": "NANDIPULAM"
+  },
+  {
+    "id": 192616,
+    "name": "MUPPILIYAM"
+  },
+  {
+    "id": 192617,
+    "name": "MURINGUR TEKKUMURI"
+  },
+  {
+    "id": 192618,
+    "name": "KALLUR VADAKKUMURI"
+  },
+  {
+    "id": 192619,
+    "name": "ANNALUR"
+  },
+  {
+    "id": 192620,
+    "name": "VADAKKUMBHAGAM"
+  },
+  {
+    "id": 192621,
+    "name": "VADAMA"
+  },
+  {
+    "id": 192622,
+    "name": "KIZHAKKUMURI"
+  },
+  {
+    "id": 192623,
+    "name": "KALLUR TEKKUMURI"
+  },
+  {
+    "id": 192624,
+    "name": "ALATTUR"
+  },
+  {
+    "id": 192625,
+    "name": "KURUVILASSERI"
+  },
+  {
+    "id": 192626,
+    "name": "KAKKULISSERI"
+  },
+  {
+    "id": 192627,
+    "name": "TAZHEKKADU"
+  },
+  {
+    "id": 192628,
+    "name": "KALLETTUMKARA"
+  },
+  {
+    "id": 192629,
+    "name": "KODAKARA"
+  },
+  {
+    "id": 192630,
+    "name": "MELUR"
+  },
+  {
+    "id": 192631,
+    "name": "TIRUMUKKULAM"
+  },
+  {
+    "id": 192632,
+    "name": "PADINJARE CHALAKKUDI"
+  },
+  {
+    "id": 192633,
+    "name": "MURINGUR VADAKKUMURI"
+  },
+  {
+    "id": 192634,
+    "name": "IRINGAPPURAM"
+  },
+  {
+    "id": 192635,
+    "name": "PUKKOD"
+  },
+  {
+    "id": 192636,
+    "name": "VAYILATTUR"
+  },
+  {
+    "id": 192637,
+    "name": "VADAKKEKAD"
+  },
+  {
+    "id": 192638,
+    "name": "PUNNAYURKULAM"
+  },
+  {
+    "id": 192639,
+    "name": "NATTIKA"
+  },
+  {
+    "id": 192640,
+    "name": "VADANAPPALLI"
+  },
+  {
+    "id": 192641,
+    "name": "ENGANDIYUR"
+  },
+  {
+    "id": 192642,
+    "name": "PERAGAM"
+  },
+  {
+    "id": 192643,
+    "name": "EDAKKAZHIYUR"
+  },
+  {
+    "id": 192644,
+    "name": "MANATTALA"
+  },
+  {
+    "id": 192645,
+    "name": "GURUVAYUR"
+  },
+  {
+    "id": 192646,
+    "name": "CHAVAKKAD"
+  },
+  {
+    "id": 192647,
+    "name": "PAVARATTI"
+  },
+  {
+    "id": 192648,
+    "name": "BRAHMAKULAM"
+  },
+  {
+    "id": 192649,
+    "name": "ELAVALLI"
+  },
+  {
+    "id": 192650,
+    "name": "VENKIDANGA"
+  },
+  {
+    "id": 192651,
+    "name": "MULLASSHERI"
+  },
+  {
+    "id": 192652,
+    "name": "VANMENAD"
+  },
+  {
+    "id": 192653,
+    "name": "ORUMANAYUR"
+  },
+  {
+    "id": 192654,
+    "name": "KADIKAD"
+  },
+  {
+    "id": 192655,
+    "name": "PUNNAYUR"
+  },
+  {
+    "id": 192656,
+    "name": "KUNDAZHIYUR"
+  },
+  {
+    "id": 192657,
+    "name": "ANNAKARA"
+  },
+  {
+    "id": 192658,
+    "name": "TALIKKULAM"
+  },
+  {
+    "id": 192659,
+    "name": "TAYIKKAD"
+  },
+  {
+    "id": 192660,
+    "name": "IRIMBRANALLUR"
+  },
+  {
+    "id": 192661,
+    "name": "VALAPPAD"
+  },
+  {
+    "id": 584535,
+    "name": "PANNAYANNUR"
+  },
+  {
+    "id": 584536,
+    "name": "PANNAYANNUR"
+  }
+]

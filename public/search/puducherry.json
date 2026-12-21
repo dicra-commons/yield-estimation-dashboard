@@ -1,0 +1,522 @@
+[
+  {
+    "id": 340846,
+    "name": "KADUVANuR"
+  },
+  {
+    "id": 340847,
+    "name": "KARKALAMPAKKAM"
+  },
+  {
+    "id": 340848,
+    "name": "KORKADU"
+  },
+  {
+    "id": 340849,
+    "name": "EMBALAM"
+  },
+  {
+    "id": 340850,
+    "name": "KIRUMAMPAKKAM"
+  },
+  {
+    "id": 340851,
+    "name": "PILLAIYAR KUPPAM"
+  },
+  {
+    "id": 340852,
+    "name": "MANAPATTU"
+  },
+  {
+    "id": 340853,
+    "name": "UTCHIMEDU"
+  },
+  {
+    "id": 340854,
+    "name": "PARIKKALPATTU"
+  },
+  {
+    "id": 340855,
+    "name": "BAHUR"
+  },
+  {
+    "id": 340856,
+    "name": "IRULANSANTHI"
+  },
+  {
+    "id": 340857,
+    "name": "KURUVINATHAM"
+  },
+  {
+    "id": 340858,
+    "name": "SELIAMEDU"
+  },
+  {
+    "id": 340859,
+    "name": "ARANGANUR"
+  },
+  {
+    "id": 340860,
+    "name": "KARAIYAMBUTHuR"
+  },
+  {
+    "id": 340861,
+    "name": "PANAYADIKUPPAM"
+  },
+  {
+    "id": 340862,
+    "name": "PANDASOZHANUR"
+  },
+  {
+    "id": 340863,
+    "name": "NETTAPPAKKAM"
+  },
+  {
+    "id": 340864,
+    "name": "MADUKKARAI"
+  },
+  {
+    "id": 340865,
+    "name": "KARIYAMANICKAM"
+  },
+  {
+    "id": 340866,
+    "name": "ERIPAKKAM"
+  },
+  {
+    "id": 340867,
+    "name": "MANAMEDU"
+  },
+  {
+    "id": 340868,
+    "name": "PILLAICHAVADY"
+  },
+  {
+    "id": 340869,
+    "name": "KALAPET"
+  },
+  {
+    "id": 340870,
+    "name": "THATTANCHAVADY"
+  },
+  {
+    "id": 340871,
+    "name": "REDDIARPALAYAM"
+  },
+  {
+    "id": 340872,
+    "name": "SARAM"
+  },
+  {
+    "id": 340873,
+    "name": "OZHUKARAI"
+  },
+  {
+    "id": 340874,
+    "name": "ALANKUPPAM"
+  },
+  {
+    "id": 340875,
+    "name": "PUDUPALAYAM"
+  },
+  {
+    "id": 340876,
+    "name": "OLANDAI"
+  },
+  {
+    "id": 340877,
+    "name": "THENGATHITTU"
+  },
+  {
+    "id": 340878,
+    "name": "MARUNGAPAKKAM"
+  },
+  {
+    "id": 340879,
+    "name": "KOMPAKKAM(KOMMAPAKKAM)"
+  },
+  {
+    "id": 340880,
+    "name": "ARIANKUPPAM"
+  },
+  {
+    "id": 340881,
+    "name": "PURNANKUPPAM"
+  },
+  {
+    "id": 340882,
+    "name": "ABISHEKAPAKKAM"
+  },
+  {
+    "id": 340883,
+    "name": "THAVALAKUPPAM"
+  },
+  {
+    "id": 340884,
+    "name": "MANAVELI"
+  },
+  {
+    "id": 340885,
+    "name": "THIMMANAIKKANPALAIYAM"
+  },
+  {
+    "id": 340886,
+    "name": "MANAVELI"
+  },
+  {
+    "id": 340887,
+    "name": "KUNICHAMPET"
+  },
+  {
+    "id": 340888,
+    "name": "MANALIPET"
+  },
+  {
+    "id": 340889,
+    "name": "CHETTYPET"
+  },
+  {
+    "id": 340890,
+    "name": "MANNADIPET"
+  },
+  {
+    "id": 340891,
+    "name": "VADHANUR"
+  },
+  {
+    "id": 340892,
+    "name": "SANYASIKUPPAM"
+  },
+  {
+    "id": 340893,
+    "name": "KALITH|RTHALKUPPAM"
+  },
+  {
+    "id": 340894,
+    "name": "MADAGADIPET"
+  },
+  {
+    "id": 340895,
+    "name": "THIRUBUVANAI"
+  },
+  {
+    "id": 340896,
+    "name": "THIRUVANDAR KOIL"
+  },
+  {
+    "id": 340897,
+    "name": "VAMBUPET"
+  },
+  {
+    "id": 340898,
+    "name": "SORAPET"
+  },
+  {
+    "id": 340899,
+    "name": "KODATHUR"
+  },
+  {
+    "id": 340900,
+    "name": "SUTHUKENY"
+  },
+  {
+    "id": 340901,
+    "name": "PUDUKUPPAM"
+  },
+  {
+    "id": 340902,
+    "name": "KATTERY"
+  },
+  {
+    "id": 340903,
+    "name": "KUPPAM"
+  },
+  {
+    "id": 340904,
+    "name": "THETHAMPAKKAM"
+  },
+  {
+    "id": 340905,
+    "name": "KURUMBAPET"
+  },
+  {
+    "id": 340906,
+    "name": "VILLIANUR"
+  },
+  {
+    "id": 340907,
+    "name": "ODIAMPET"
+  },
+  {
+    "id": 340908,
+    "name": "URUVAIYAR"
+  },
+  {
+    "id": 340909,
+    "name": "PERUNGALuR"
+  },
+  {
+    "id": 340910,
+    "name": "KIZHUR"
+  },
+  {
+    "id": 340911,
+    "name": "ARIYUR"
+  },
+  {
+    "id": 340912,
+    "name": "OLAIVAIKAL"
+  },
+  {
+    "id": 340913,
+    "name": "GOODAPAKKAM"
+  },
+  {
+    "id": 340914,
+    "name": "THONDAMANATHAM"
+  },
+  {
+    "id": 340915,
+    "name": "RAMANATHAPURAM"
+  },
+  {
+    "id": 340916,
+    "name": "SELLIPET"
+  },
+  {
+    "id": 340917,
+    "name": "PILLAYARKUPPAM"
+  },
+  {
+    "id": 340918,
+    "name": "THIRUKANCHI"
+  },
+  {
+    "id": 340919,
+    "name": "SEDARAPET"
+  },
+  {
+    "id": 340920,
+    "name": "KARASUR"
+  },
+  {
+    "id": 340921,
+    "name": "OUSUDU"
+  },
+  {
+    "id": 340922,
+    "name": "THIRUKANCHI"
+  },
+  {
+    "id": 340923,
+    "name": "MANGALAM"
+  },
+  {
+    "id": 340924,
+    "name": "KIZHASATHAMANGALAM"
+  },
+  {
+    "id": 340925,
+    "name": "MANAKUPPAM"
+  },
+  {
+    "id": 340926,
+    "name": "MANAVELI"
+  },
+  {
+    "id": 340927,
+    "name": "PONDICHERRY(PUDUCHCHERI)"
+  },
+  {
+    "id": 340928,
+    "name": "KARUVADIKUPPAM"
+  },
+  {
+    "id": 340929,
+    "name": "NALLAVADU"
+  },
+  {
+    "id": 340930,
+    "name": "THUTHIPET"
+  },
+  {
+    "id": 340931,
+    "name": "YANAM"
+  },
+  {
+    "id": 340932,
+    "name": "MAHE"
+  },
+  {
+    "id": 340933,
+    "name": "MAHE"
+  },
+  {
+    "id": 340934,
+    "name": "K|LMANAI"
+  },
+  {
+    "id": 340935,
+    "name": "NERAVY"
+  },
+  {
+    "id": 340936,
+    "name": "ODUTHURAI"
+  },
+  {
+    "id": 340937,
+    "name": "KEEZHAIYUR NORTH(PATTANACHERI)"
+  },
+  {
+    "id": 340938,
+    "name": "THIRUMALARAYAN PATTINAM"
+  },
+  {
+    "id": 340939,
+    "name": "KIZHAVELY"
+  },
+  {
+    "id": 340940,
+    "name": "AKKARAVATTAM"
+  },
+  {
+    "id": 340941,
+    "name": "DHARMAPURAM"
+  },
+  {
+    "id": 340942,
+    "name": "KOVILPATHU"
+  },
+  {
+    "id": 340943,
+    "name": "KEEZHAIYUR SOUTH(KEEZHZIY|R)"
+  },
+  {
+    "id": 340944,
+    "name": "POLAGAM"
+  },
+  {
+    "id": 340945,
+    "name": "KARAIKAL"
+  },
+  {
+    "id": 340946,
+    "name": "K|LAKASAKUDY"
+  },
+  {
+    "id": 340947,
+    "name": "THALATHERU"
+  },
+  {
+    "id": 340948,
+    "name": "KOTTUCHERY"
+  },
+  {
+    "id": 340949,
+    "name": "VARICHIKUDY SOUTH"
+  },
+  {
+    "id": 340950,
+    "name": "THIRUVETTAKUDY"
+  },
+  {
+    "id": 340951,
+    "name": "PUVAM"
+  },
+  {
+    "id": 340952,
+    "name": "VARICHIKUDY NORTH"
+  },
+  {
+    "id": 340953,
+    "name": "VANJIYUR"
+  },
+  {
+    "id": 340954,
+    "name": "THIRUMALARAYAN PATTINAM"
+  },
+  {
+    "id": 340955,
+    "name": "KURUMBAGARAM"
+  },
+  {
+    "id": 340956,
+    "name": "PONBETHY"
+  },
+  {
+    "id": 340957,
+    "name": "NEDUNGADU"
+  },
+  {
+    "id": 340958,
+    "name": "AMBAGARATHUR"
+  },
+  {
+    "id": 340959,
+    "name": "NALLALANDUR"
+  },
+  {
+    "id": 340960,
+    "name": "DEVMAPURAM"
+  },
+  {
+    "id": 340961,
+    "name": "SUBBARAYAPURAM"
+  },
+  {
+    "id": 340962,
+    "name": "MELAKASAKUDY"
+  },
+  {
+    "id": 340963,
+    "name": "SORAKUDY"
+  },
+  {
+    "id": 340964,
+    "name": "PUTHAKUDY"
+  },
+  {
+    "id": 340965,
+    "name": "SELLUR"
+  },
+  {
+    "id": 340966,
+    "name": "THENNANKUDY(MuPPATTANKUDI)"
+  },
+  {
+    "id": 340967,
+    "name": "SETHUR"
+  },
+  {
+    "id": 340968,
+    "name": "TIRUNALLAR"
+  },
+  {
+    "id": 340969,
+    "name": "PETTAI(ATTOPPADUGAI)"
+  },
+  {
+    "id": 340970,
+    "name": "TAKKALUR"
+  },
+  {
+    "id": 340971,
+    "name": "VILIDIYUR"
+  },
+  {
+    "id": 340972,
+    "name": "SETHUR"
+  },
+  {
+    "id": 340973,
+    "name": "SETHUR"
+  },
+  {
+    "id": 340974,
+    "name": "AMBAGARATHUR"
+  },
+  {
+    "id": 340975,
+    "name": "AMBAGARATHUR"
+  }
+]

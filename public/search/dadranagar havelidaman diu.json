@@ -1,0 +1,362 @@
+[
+  {
+    "id": 583670,
+    "name": "KHERPA"
+  },
+  {
+    "id": 583671,
+    "name": "DOLARA"
+  },
+  {
+    "id": 583672,
+    "name": "SINDAVNI"
+  },
+  {
+    "id": 583673,
+    "name": "PARJAI"
+  },
+  {
+    "id": 583674,
+    "name": "TALAVLI"
+  },
+  {
+    "id": 583675,
+    "name": "KHERDI"
+  },
+  {
+    "id": 583676,
+    "name": "BERPA"
+  },
+  {
+    "id": 583677,
+    "name": "RUDANA"
+  },
+  {
+    "id": 583678,
+    "name": "MANDAVANI"
+  },
+  {
+    "id": 583679,
+    "name": "CHNSDA"
+  },
+  {
+    "id": 583680,
+    "name": "KARACHGAM"
+  },
+  {
+    "id": 583681,
+    "name": "BENSDHA"
+  },
+  {
+    "id": 583682,
+    "name": "CHAWDA"
+  },
+  {
+    "id": 583683,
+    "name": "KALA"
+  },
+  {
+    "id": 583684,
+    "name": "VANSDA"
+  },
+  {
+    "id": 583685,
+    "name": "BINDRABIN"
+  },
+  {
+    "id": 583686,
+    "name": "VELUGAM"
+  },
+  {
+    "id": 583687,
+    "name": "AMBOLI"
+  },
+  {
+    "id": 583688,
+    "name": "KHERARBARI"
+  },
+  {
+    "id": 583689,
+    "name": "KHANVEL"
+  },
+  {
+    "id": 583690,
+    "name": "SHELTI"
+  },
+  {
+    "id": 583691,
+    "name": "KHUNTLI"
+  },
+  {
+    "id": 583692,
+    "name": "KARCHOND"
+  },
+  {
+    "id": 583693,
+    "name": "VAGHCHAUDA"
+  },
+  {
+    "id": 583694,
+    "name": "TINODA"
+  },
+  {
+    "id": 583695,
+    "name": "MEDHA"
+  },
+  {
+    "id": 583696,
+    "name": "UMBARVARNI"
+  },
+  {
+    "id": 583697,
+    "name": "KOTHAR"
+  },
+  {
+    "id": 583698,
+    "name": "GHORBARI"
+  },
+  {
+    "id": 583699,
+    "name": "APTI"
+  },
+  {
+    "id": 583700,
+    "name": "SURANGI"
+  },
+  {
+    "id": 583701,
+    "name": "AMBABARI"
+  },
+  {
+    "id": 583702,
+    "name": "KHADOLI"
+  },
+  {
+    "id": 583703,
+    "name": "BLDARI"
+  },
+  {
+    "id": 583704,
+    "name": "CHIKHLI"
+  },
+  {
+    "id": 583705,
+    "name": "GUNSA"
+  },
+  {
+    "id": 583706,
+    "name": "DUDHNI"
+  },
+  {
+    "id": 583707,
+    "name": "PATI"
+  },
+  {
+    "id": 583708,
+    "name": "DAPADA"
+  },
+  {
+    "id": 583709,
+    "name": "JAMALPADA"
+  },
+  {
+    "id": 583710,
+    "name": "KAUNCHA"
+  },
+  {
+    "id": 583711,
+    "name": "CHINCHPADA"
+  },
+  {
+    "id": 583712,
+    "name": "VASONA"
+  },
+  {
+    "id": 583713,
+    "name": "KARAD"
+  },
+  {
+    "id": 583714,
+    "name": "LOHARI"
+  },
+  {
+    "id": 583715,
+    "name": "KUNDACHA"
+  },
+  {
+    "id": 583716,
+    "name": "RAKHOLI"
+  },
+  {
+    "id": 583717,
+    "name": "SAILI"
+  },
+  {
+    "id": 583718,
+    "name": "UMBARKUI"
+  },
+  {
+    "id": 583719,
+    "name": "MASAT"
+  },
+  {
+    "id": 583720,
+    "name": "KANADI"
+  },
+  {
+    "id": 583721,
+    "name": "KHARADPADA"
+  },
+  {
+    "id": 583722,
+    "name": "ATHAL"
+  },
+  {
+    "id": 583723,
+    "name": "NAROLI"
+  },
+  {
+    "id": 583724,
+    "name": "AMLI"
+  },
+  {
+    "id": 583725,
+    "name": "DHAPSA"
+  },
+  {
+    "id": 583726,
+    "name": "TIGHRA"
+  },
+  {
+    "id": 583727,
+    "name": "DEMNI"
+  },
+  {
+    "id": 583728,
+    "name": "DADRA"
+  },
+  {
+    "id": 583729,
+    "name": "SILVASSA"
+  },
+  {
+    "id": 583730,
+    "name": "ZARI"
+  },
+  {
+    "id": 583731,
+    "name": "THANA PARDI"
+  },
+  {
+    "id": 583732,
+    "name": "DEVA PARDI"
+  },
+  {
+    "id": 583733,
+    "name": "NAILA PARDI"
+  },
+  {
+    "id": 583734,
+    "name": "PANARI"
+  },
+  {
+    "id": 583735,
+    "name": "BHAMTI"
+  },
+  {
+    "id": 583736,
+    "name": "BHATHAIYA"
+  },
+  {
+    "id": 583737,
+    "name": "JAMPORE"
+  },
+  {
+    "id": 583738,
+    "name": "DHOLAR"
+  },
+  {
+    "id": 583739,
+    "name": "DAMANWADA"
+  },
+  {
+    "id": 583740,
+    "name": "KACHGAM"
+  },
+  {
+    "id": 583741,
+    "name": "AMBAWADI"
+  },
+  {
+    "id": 583742,
+    "name": "RINGANWADA"
+  },
+  {
+    "id": 583743,
+    "name": "VARKUND"
+  },
+  {
+    "id": 583744,
+    "name": "MOTI DAMAN"
+  },
+  {
+    "id": 583745,
+    "name": "DABHEL"
+  },
+  {
+    "id": 583746,
+    "name": "KHARWADI"
+  },
+  {
+    "id": 583747,
+    "name": "KATHRA"
+  },
+  {
+    "id": 583748,
+    "name": "KATHRA"
+  },
+  {
+    "id": 583749,
+    "name": "DUNETHA"
+  },
+  {
+    "id": 583750,
+    "name": "MARWAD"
+  },
+  {
+    "id": 583751,
+    "name": "MOTI VANKAL"
+  },
+  {
+    "id": 583752,
+    "name": "BHIMPORE"
+  },
+  {
+    "id": 583753,
+    "name": "DEVKA"
+  },
+  {
+    "id": 583754,
+    "name": "KADAIYA"
+  },
+  {
+    "id": 583755,
+    "name": "BRANCAWARA"
+  },
+  {
+    "id": 583756,
+    "name": "DIU"
+  },
+  {
+    "id": 583757,
+    "name": "BUCHURWADA"
+  },
+  {
+    "id": 583758,
+    "name": " "
+  },
+  {
+    "id": 583759,
+    "name": " "
+  }
+]
