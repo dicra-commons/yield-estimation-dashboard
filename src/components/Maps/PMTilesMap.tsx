@@ -706,12 +706,15 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
       };
     }, [activeBasemap, pmtilesUrl, yieldField, dynamicStops, colorStops, selectedUid]);
 
+    const isMobile = typeof window !== "undefined" && window.innerWidth < 768;
+
     return (
       <div className="w-full h-full min-h-[400px] relative [&_.maplibregl-ctrl-bottom-right]:bottom-4 md:[&_.maplibregl-ctrl-bottom-right]:bottom-0">
         <Map
           mapLib={maplibregl}
           ref={mapRef as any}
           minZoom={4}
+          maxZoom={isMobile ? 12 : undefined}
           maxBounds={INDIA_MAX_BOUNDS}
           onLoad={(e: { target: MapLibreMap }) => {
             setMapReady(true);
