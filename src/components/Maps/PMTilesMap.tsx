@@ -785,7 +785,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
           href="https://docs.google.com/forms/d/1UDcwEoslRA3NkTDyGzV1QKtUglV9wQndXqCUAmBeef0/viewform?edit_requested=true&pli=1"
           target="_blank"
           rel="noopener noreferrer"
-          className="absolute right-3 bottom-2 md:fixed md:right-5 text-xs md:bottom-6 z-30 text-muted-foreground/80 hover:text-[#C47B55] underline underline-offset-2 transition-colors bg-background/60 backdrop-blur-[2px] px-1.5 py-0.5 rounded select-none cursor-pointer"
+          className="absolute right-3 bottom-0 md:fixed md:right-5 text-xs md:bottom-6 z-30 text-muted-foreground/80 hover:text-[#C47B55] underline underline-offset-2 transition-colors bg-background/60 backdrop-blur-[2px] px-1.5 py-0.5 rounded select-none cursor-pointer"
         >
           Report Issue
         </a>
