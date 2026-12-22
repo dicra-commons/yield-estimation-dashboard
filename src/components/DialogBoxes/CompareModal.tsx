@@ -247,11 +247,11 @@ export const CompareModal: React.FC<CompareModalProps> = () => {
   };
 
   return (
-    <div className="flex-1 flex flex-col min-h-[70vh]">
+    <div className="flex-1 flex flex-col min-h-0 md:min-h-[70vh]">
       {/* Body */}
-      <div className="flex-1 flex overflow-hidden min-h-0">
+      <div className="flex-1 flex flex-col md:flex-row overflow-y-auto md:overflow-hidden min-h-0">
         {/* Sidebar Filters */}
-        <div className="w-80 border-r border-gray-100 dark:border-border bg-gray-50/50 dark:bg-sidebar/50 p-6 overflow-y-auto space-y-5">
+        <div className="w-full md:w-80 border-b md:border-b-0 md:border-r border-gray-100 dark:border-border bg-gray-50/50 dark:bg-sidebar/50 p-4 md:p-6 md:overflow-y-auto space-y-4 md:space-y-5 shrink-0">
           <div>
             <label className="text-sm font-semibold text-gray-700 dark:text-gray-200 mb-1.5 block">
               Select Boundary
@@ -339,7 +339,7 @@ export const CompareModal: React.FC<CompareModalProps> = () => {
               <SelectTrigger className="w-full bg-white dark:bg-card text-md" aria-label={`Select ${compareLevel === "district" ? "District" : "Village"}`}>
                 <SelectValue placeholder={`Select ${compareLevel === "district" ? "District" : "Village"}`} />
               </SelectTrigger>
-              <SelectContent className="p-0 w-[300px] z-[9999] bg-white dark:bg-popover" position="popper" sideOffset={5}>
+              <SelectContent className="p-0 w-[var(--radix-select-trigger-width)] md:w-[300px] z-[9999] bg-white dark:bg-popover" position="popper" sideOffset={5}>
                 <div className="p-2 border-b dark:border-border bg-white dark:bg-popover sticky top-0 z-10">
                   <input
                     type="text"
@@ -393,22 +393,22 @@ export const CompareModal: React.FC<CompareModalProps> = () => {
           <Button
             onClick={handleAddCompare}
             disabled={!compareBoundary || compareLoading}
-            className="w-full bg-[#C47B55] hc:bg-[#AB613B] hover:bg-[#F2E4D9] hover:text-black transition duration-200 mt-6 text-white text-md cursor-pointer disabled:opacity-50 font-medium"
+            className="w-full bg-[#C47B55] hc:bg-[#AB613B] hover:bg-[#F2E4D9] hover:text-black transition duration-200 mt-2 md:mt-6 text-white text-md cursor-pointer disabled:opacity-50 font-medium"
           >
             Add to Comparison
           </Button>
         </div>
 
         {/* Table Area */}
-        <div className="flex-1 p-6 flex flex-col min-w-0">
-          <div className="flex items-center justify-between mb-4">
+        <div className="flex-1 p-4 md:p-6 flex flex-col min-w-0">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-0 mb-4">
             <span className="text-sm font-medium text-gray-500 dark:text-muted-foreground">
               {compareList.length} boundar{compareList.length === 1 ? "y" : "ies"} selected for comparison
             </span>
             {compareList.length > 0 && (
               <Button
                 onClick={handleExportCompareExcel}
-                className="bg-white dark:bg-card hover:bg-gray-50 dark:hover:bg-accent text-gray-700 dark:text-foreground border border-gray-200 dark:border-border text-sm flex items-center gap-2 cursor-pointer shadow-sm hover:text-black dark:hover:text-white font-medium"
+                className="w-full sm:w-auto bg-white dark:bg-card hover:bg-gray-50 dark:hover:bg-accent text-gray-700 dark:text-foreground border border-gray-200 dark:border-border text-xs sm:text-sm flex items-center justify-center gap-2 cursor-pointer shadow-sm hover:text-black dark:hover:text-white font-medium"
               >
                 Export Comparison (Excel{compareExportSize ? `, ${formatFileSize(compareExportSize)}` : ""})
               </Button>
@@ -417,81 +417,155 @@ export const CompareModal: React.FC<CompareModalProps> = () => {
 
           <div className="flex-1 border border-gray-200 dark:border-border rounded-lg overflow-hidden flex flex-col bg-white dark:bg-card">
             {compareList.length === 0 ? (
-              <div className="flex-1 flex flex-col items-center justify-center p-10 text-center">
+              <div className="flex-1 flex flex-col items-center justify-center p-6 md:p-10 text-center">
                 <div className="w-16 h-16 rounded-full bg-gray-50 dark:bg-muted flex items-center justify-center mb-4 text-[#C47B55]/70 border border-gray-100 dark:border-border font-bold text-xl">
                   VS
                 </div>
                 <h3 className="text-lg font-semibold text-gray-800 dark:text-foreground">No Village or District Selected</h3>
                 <p className="text-sm text-gray-500 dark:text-muted-foreground max-w-sm mt-1">
-                  Choose a state, crop, season, and selection boundary from the left filter panel, and click "Add to Comparison".
+                  Choose a state, crop, season, and selection boundary from the <span className="md:hidden">filter panel above</span><span className="hidden md:inline">left filter panel</span>, and click "Add to Comparison".
                 </p>
               </div>
             ) : (
-              <div className="flex-1 overflow-auto">
-                <table className="w-full text-left border-collapse">
-                  <thead>
-                    <tr className="bg-gray-50 dark:bg-muted border-b border-gray-200 dark:border-border text-xs font-semibold text-gray-600 dark:text-muted-foreground uppercase tracking-wider sticky top-0 z-10">
-                      <th className="px-4 py-3 min-w-[150px]">Village (IU) / District name</th>
-                      <th className="px-4 py-3">Boundary</th>
-                      <th className="px-4 py-3">State</th>
-                      <th className="px-4 py-3">Crop</th>
-                      <th className="px-4 py-3">Area (ha)</th>
-                      <th className="px-4 py-3">Season</th>
-                      <th className="px-4 py-3 text-right">2020</th>
-                      <th className="px-4 py-3 text-right">2021</th>
-                      <th className="px-4 py-3 text-right">2022</th>
-                      <th className="px-4 py-3 text-right">2023</th>
-                      <th className="px-4 py-3 text-right">2024</th>
-                      <th className="px-4 py-3 text-right">2025</th>
-                      <th className="px-4 py-3 text-center">Actions</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-gray-100 dark:divide-border text-sm text-gray-700 dark:text-foreground">
-                    {compareList.map((item) => {
-                      const unit = "ton/ha";
-                      return (
-                        <tr key={item.id} className="hover:bg-gray-50/50 dark:hover:bg-accent/50 transition">
-                          <td className="px-4 py-3.5 font-medium text-gray-900 dark:text-foreground">{item.name}</td>
-                          <td className="px-4 py-3.5">
-                            {item.level === "district" ? "District" : "Village"}
-                          </td>
-                          <td className="px-4 py-3.5">{item.state}</td>
-                          <td className="px-4 py-3.5">{item.crop}</td>
-                          <td className="px-4 py-3.5">{item.area !== "NA" ? Number(item.area).toFixed(2) : "NA"}</td>
-                          <td className="px-4 py-3.5">{item.season.split(" ")[0]}</td>
-                          <td className="px-4 py-3.5 text-right font-mono text-xs">
-                            {item.yield_2020 !== "NA" ? `${Number(item.yield_2020).toFixed(5)} ${unit}` : "NA"}
-                          </td>
-                          <td className="px-4 py-3.5 text-right font-mono text-xs">
-                            {item.yield_2021 !== "NA" ? `${Number(item.yield_2021).toFixed(5)} ${unit}` : "NA"}
-                          </td>
-                          <td className="px-4 py-3.5 text-right font-mono text-xs">
-                            {item.yield_2022 !== "NA" ? `${Number(item.yield_2022).toFixed(5)} ${unit}` : "NA"}
-                          </td>
-                          <td className="px-4 py-3.5 text-right font-mono text-xs">
-                            {item.yield_2023 !== "NA" ? `${Number(item.yield_2023).toFixed(5)} ${unit}` : "NA"}
-                          </td>
-                          <td className="px-4 py-3.5 text-right font-mono text-xs">
-                            {item.yield_2024 !== "NA" ? `${Number(item.yield_2024).toFixed(5)} ${unit}` : "NA"}
-                          </td>
-                          <td className="px-4 py-3.5 text-right font-mono text-xs">
-                            {item.yield_2025 !== "NA" ? `${Number(item.yield_2025).toFixed(5)} ${unit}` : "NA"}
-                          </td>
-                          <td className="px-4 py-3.5 text-center">
-                            <button
-                              onClick={() => handleRemoveCompare(item.id)}
-                              className="text-red-500 hover:text-red-700 dark:hover:text-red-400 p-1 rounded hover:bg-red-50 dark:hover:bg-red-950/40 transition cursor-pointer"
-                              title="Remove from comparison"
-                            >
-                              <X size={16} />
-                            </button>
-                          </td>
-                        </tr>
-                      );
-                    })}
-                  </tbody>
-                </table>
-              </div>
+              <>
+                {/* Mobile Card View */}
+                <div className="md:hidden divide-y divide-gray-200 dark:divide-border">
+                  {compareList.map((item) => {
+                    const unit = "ton/ha";
+                    const years = ["2020", "2021", "2022", "2023", "2024", "2025"];
+                    return (
+                      <div key={item.id} className="p-4 space-y-3">
+                        <div className="flex items-start justify-between gap-2">
+                          <div className="min-w-0">
+                            <h4 className="font-semibold text-gray-900 dark:text-foreground text-sm break-words">
+                              {item.name}
+                            </h4>
+                            <span className="inline-block mt-1 px-2 py-0.5 text-xs font-medium rounded-full bg-[#C47B55]/10 text-[#C47B55]">
+                              {item.level === "district" ? "District" : "Village"}
+                            </span>
+                          </div>
+                          <button
+                            onClick={() => handleRemoveCompare(item.id)}
+                            className="text-red-500 hover:text-red-700 dark:hover:text-red-400 p-1.5 rounded hover:bg-red-50 dark:hover:bg-red-950/40 transition cursor-pointer shrink-0"
+                            title="Remove from comparison"
+                            aria-label={`Remove ${item.name} from comparison`}
+                          >
+                            <X size={16} />
+                          </button>
+                        </div>
+
+                        <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-xs text-gray-600 dark:text-muted-foreground">
+                          <div>
+                            <span className="block text-[11px] uppercase tracking-wider text-gray-400 dark:text-muted-foreground/70">State</span>
+                            <span className="font-medium text-gray-800 dark:text-foreground">{item.state}</span>
+                          </div>
+                          <div>
+                            <span className="block text-[11px] uppercase tracking-wider text-gray-400 dark:text-muted-foreground/70">Crop</span>
+                            <span className="font-medium text-gray-800 dark:text-foreground">{item.crop}</span>
+                          </div>
+                          <div>
+                            <span className="block text-[11px] uppercase tracking-wider text-gray-400 dark:text-muted-foreground/70">Season</span>
+                            <span className="font-medium text-gray-800 dark:text-foreground">{item.season.split(" ")[0]}</span>
+                          </div>
+                          <div>
+                            <span className="block text-[11px] uppercase tracking-wider text-gray-400 dark:text-muted-foreground/70">Area (ha)</span>
+                            <span className="font-medium text-gray-800 dark:text-foreground">{item.area !== "NA" ? Number(item.area).toFixed(2) : "NA"}</span>
+                          </div>
+                        </div>
+
+                        <div className="border-t border-gray-100 dark:border-border pt-2.5">
+                          <span className="block text-[11px] font-semibold uppercase tracking-wider text-gray-400 dark:text-muted-foreground/70 mb-2">
+                            Yield ({unit})
+                          </span>
+                          <div className="grid grid-cols-2 gap-2">
+                            {years.map((y) => {
+                              const val = item[`yield_${y}`];
+                              return (
+                                <div
+                                  key={y}
+                                  className="flex items-center justify-between bg-gray-50 dark:bg-muted/60 rounded px-2.5 py-1.5 text-xs"
+                                >
+                                  <span className="font-medium text-gray-500 dark:text-muted-foreground">{y}</span>
+                                  <span className="font-mono text-gray-900 dark:text-foreground">
+                                    {val !== "NA" ? Number(val).toFixed(5) : "NA"}
+                                  </span>
+                                </div>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+
+                {/* Desktop Table View */}
+                <div className="hidden md:block flex-1 overflow-auto">
+                  <table className="w-full text-left border-collapse">
+                    <thead>
+                      <tr className="bg-gray-50 dark:bg-muted border-b border-gray-200 dark:border-border text-xs font-semibold text-gray-600 dark:text-muted-foreground uppercase tracking-wider sticky top-0 z-10">
+                        <th className="px-4 py-3 min-w-[150px]">Village (IU) / District name</th>
+                        <th className="px-4 py-3">Boundary</th>
+                        <th className="px-4 py-3">State</th>
+                        <th className="px-4 py-3">Crop</th>
+                        <th className="px-4 py-3">Area (ha)</th>
+                        <th className="px-4 py-3">Season</th>
+                        <th className="px-4 py-3 text-right">2020</th>
+                        <th className="px-4 py-3 text-right">2021</th>
+                        <th className="px-4 py-3 text-right">2022</th>
+                        <th className="px-4 py-3 text-right">2023</th>
+                        <th className="px-4 py-3 text-right">2024</th>
+                        <th className="px-4 py-3 text-right">2025</th>
+                        <th className="px-4 py-3 text-center">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 dark:divide-border text-sm text-gray-700 dark:text-foreground">
+                      {compareList.map((item) => {
+                        const unit = "ton/ha";
+                        return (
+                          <tr key={item.id} className="hover:bg-gray-50/50 dark:hover:bg-accent/50 transition">
+                            <td className="px-4 py-3.5 font-medium text-gray-900 dark:text-foreground">{item.name}</td>
+                            <td className="px-4 py-3.5">
+                              {item.level === "district" ? "District" : "Village"}
+                            </td>
+                            <td className="px-4 py-3.5">{item.state}</td>
+                            <td className="px-4 py-3.5">{item.crop}</td>
+                            <td className="px-4 py-3.5">{item.area !== "NA" ? Number(item.area).toFixed(2) : "NA"}</td>
+                            <td className="px-4 py-3.5">{item.season.split(" ")[0]}</td>
+                            <td className="px-4 py-3.5 text-right font-mono text-xs">
+                              {item.yield_2020 !== "NA" ? `${Number(item.yield_2020).toFixed(5)} ${unit}` : "NA"}
+                            </td>
+                            <td className="px-4 py-3.5 text-right font-mono text-xs">
+                              {item.yield_2021 !== "NA" ? `${Number(item.yield_2021).toFixed(5)} ${unit}` : "NA"}
+                            </td>
+                            <td className="px-4 py-3.5 text-right font-mono text-xs">
+                              {item.yield_2022 !== "NA" ? `${Number(item.yield_2022).toFixed(5)} ${unit}` : "NA"}
+                            </td>
+                            <td className="px-4 py-3.5 text-right font-mono text-xs">
+                              {item.yield_2023 !== "NA" ? `${Number(item.yield_2023).toFixed(5)} ${unit}` : "NA"}
+                            </td>
+                            <td className="px-4 py-3.5 text-right font-mono text-xs">
+                              {item.yield_2024 !== "NA" ? `${Number(item.yield_2024).toFixed(5)} ${unit}` : "NA"}
+                            </td>
+                            <td className="px-4 py-3.5 text-right font-mono text-xs">
+                              {item.yield_2025 !== "NA" ? `${Number(item.yield_2025).toFixed(5)} ${unit}` : "NA"}
+                            </td>
+                            <td className="px-4 py-3.5 text-center">
+                              <button
+                                onClick={() => handleRemoveCompare(item.id)}
+                                className="text-red-500 hover:text-red-700 dark:hover:text-red-400 p-1 rounded hover:bg-red-50 dark:hover:bg-red-950/40 transition cursor-pointer"
+                                title="Remove from comparison"
+                              >
+                                <X size={16} />
+                              </button>
+                            </td>
+                          </tr>
+                        );
+                      })}
+                    </tbody>
+                  </table>
+                </div>
+              </>
             )}
           </div>
         </div>
