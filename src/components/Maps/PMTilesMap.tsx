@@ -163,17 +163,25 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
       }
     }, [pmtilesUrl]);
 
+    const getFitBoundsPadding = () => {
+      if (typeof window !== "undefined" && window.innerWidth < 768) {
+        return { top: 64, bottom: 96, left: 20, right: 20 };
+      }
+      return 100;
+    };
+
     // Auto-fit bounds for specific states
     useEffect(() => {
       if (!mapReady || !mapRef.current) return;
       const map = mapRef.current;
+      const padding = getFitBoundsPadding();
       if (pmtilesUrl.includes("_tl") || pmtilesUrl.includes("tl_")) {
         map.fitBounds(
           [
             [77.189941, 15.81692],
             [81.373901, 19.947503],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_mh") || pmtilesUrl.includes("mh_")) {
         map.fitBounds(
@@ -181,7 +189,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [72.509766, 15.538376],
             [81.437988, 22.016588],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_gj") || pmtilesUrl.includes("gj_")) {
         map.fitBounds(
@@ -189,7 +197,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [68.195801, 20.420235],
             [74.765624, 24.979366],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_up") || pmtilesUrl.includes("up_")) {
         map.fitBounds(
@@ -197,7 +205,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [77.05, 23.86],
             [84.65, 31.47],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_wb") || pmtilesUrl.includes("wb_")) {
         map.fitBounds(
@@ -205,7 +213,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [85.8, 21.5],
             [89.9, 27.2],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_pj") || pmtilesUrl.includes("pj_")) {
         map.fitBounds(
@@ -213,7 +221,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [73.8, 29.5],
             [76.9, 32.5],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_ch") || pmtilesUrl.includes("ch_")) {
         map.fitBounds(
@@ -221,7 +229,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [80.2, 17.7],
             [84.4, 24.1],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_od") || pmtilesUrl.includes("od_")) {
         map.fitBounds(
@@ -229,7 +237,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [81.4, 17.5],
             [87.5, 22.5],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_bh") || pmtilesUrl.includes("bh_")) {
         map.fitBounds(
@@ -237,7 +245,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [83.3, 24.3],
             [88.3, 27.5],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_ap") || pmtilesUrl.includes("ap_")) {
         map.fitBounds(
@@ -245,7 +253,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [76.7, 12.6],
             [84.7, 19.1],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_mp") || pmtilesUrl.includes("mp_")) {
         map.fitBounds(
@@ -253,7 +261,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [74.0, 21.1],
             [82.8, 26.9],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_tn") || pmtilesUrl.includes("tn_")) {
         map.fitBounds(
@@ -261,7 +269,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [76.2, 8.0],
             [80.3, 13.6],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_rj") || pmtilesUrl.includes("rj_")) {
         map.fitBounds(
@@ -269,7 +277,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [69.5, 23.0],
             [78.3, 30.2],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_hr") || pmtilesUrl.includes("hr_")) {
         map.fitBounds(
@@ -277,7 +285,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [74.4, 27.6],
             [77.6, 30.9],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_as") || pmtilesUrl.includes("as_")) {
         map.fitBounds(
@@ -285,7 +293,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [89.7, 24.1],
             [96.1, 28.3],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_ka") || pmtilesUrl.includes("ka_") || pmtilesUrl.includes("_kr") || pmtilesUrl.includes("kr_")) {
         map.fitBounds(
@@ -293,7 +301,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [74.0, 11.5],
             [78.6, 18.5],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       }
     }, [pmtilesUrl, mapReady]);
@@ -480,13 +488,14 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
         }
       }, 100);
 
+      const padding = getFitBoundsPadding();
       if (pmtilesUrl.includes("_tl") || pmtilesUrl.includes("tl_")) {
         map.fitBounds(
           [
             [77.189941, 15.81692],
             [81.373901, 19.947503],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_mh") || pmtilesUrl.includes("mh_")) {
         map.fitBounds(
@@ -494,7 +503,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [72.509766, 15.538376],
             [81.437988, 22.016588],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_gj") || pmtilesUrl.includes("gj_")) {
         map.fitBounds(
@@ -502,7 +511,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [68.195801, 20.420235],
             [74.765624, 24.979366],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_up") || pmtilesUrl.includes("up_")) {
         map.fitBounds(
@@ -510,7 +519,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [77.05, 23.86],
             [84.65, 31.47],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_wb") || pmtilesUrl.includes("wb_")) {
         map.fitBounds(
@@ -518,7 +527,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [85.8, 21.5],
             [89.9, 27.2],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_pj") || pmtilesUrl.includes("pj_")) {
         map.fitBounds(
@@ -526,7 +535,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [73.8, 29.5],
             [76.9, 32.5],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_ch") || pmtilesUrl.includes("ch_")) {
         map.fitBounds(
@@ -534,7 +543,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [80.2, 17.7],
             [84.4, 24.1],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_od") || pmtilesUrl.includes("od_")) {
         map.fitBounds(
@@ -542,7 +551,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [81.4, 17.5],
             [87.5, 22.5],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_bh") || pmtilesUrl.includes("bh_")) {
         map.fitBounds(
@@ -550,7 +559,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [83.3, 24.3],
             [88.3, 27.5],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_ap") || pmtilesUrl.includes("ap_")) {
         map.fitBounds(
@@ -558,7 +567,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [76.7, 12.6],
             [84.7, 19.1],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_mp") || pmtilesUrl.includes("mp_")) {
         map.fitBounds(
@@ -566,7 +575,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [74.0, 21.1],
             [82.8, 26.9],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_tn") || pmtilesUrl.includes("tn_")) {
         map.fitBounds(
@@ -574,7 +583,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [76.2, 8.0],
             [80.3, 13.6],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_rj") || pmtilesUrl.includes("rj_")) {
         map.fitBounds(
@@ -582,7 +591,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [69.5, 23.0],
             [78.3, 30.2],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_hr") || pmtilesUrl.includes("hr_")) {
         map.fitBounds(
@@ -590,7 +599,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [74.4, 27.6],
             [77.6, 30.9],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_as") || pmtilesUrl.includes("as_")) {
         map.fitBounds(
@@ -598,7 +607,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [89.7, 24.1],
             [96.1, 28.3],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else if (pmtilesUrl.includes("_ka") || pmtilesUrl.includes("ka_") || pmtilesUrl.includes("_kr") || pmtilesUrl.includes("kr_")) {
         map.fitBounds(
@@ -606,7 +615,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             [74.0, 11.5],
             [78.6, 18.5],
           ],
-          { padding: 100, duration: 1000 }
+          { padding, duration: 1000 }
         );
       } else {
         map.flyTo({ center: [75.7139, 18.7515], zoom: 6, duration: 1000 });
@@ -698,7 +707,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
     }, [activeBasemap, pmtilesUrl, yieldField, dynamicStops, colorStops, selectedUid]);
 
     return (
-      <div className="w-full h-full min-h-[400px] relative">
+      <div className="w-full h-full min-h-[400px] relative [&_.maplibregl-ctrl-bottom-right]:bottom-4 md:[&_.maplibregl-ctrl-bottom-right]:bottom-0">
         <Map
           mapLib={maplibregl}
           ref={mapRef as any}
@@ -708,6 +717,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
             setMapReady(true);
             const map = e.target;
             map.setMaxBounds(INDIA_MAX_BOUNDS);
+            map.resize();
 
             map.on("mouseenter", "polygon-fill", () => {
               map.getCanvas().style.cursor = "pointer";
@@ -767,7 +777,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
         {/* Reset View Button */}
         <button
           onClick={resetView}
-          className="absolute z-20 right-3 sm:right-6 bottom-[120px] md:bottom-[127px] bg-white p-0.5 text-sm rounded-sm shadow-2xl flex items-center justify-center hover:bg-gray-100 cursor-pointer border-gray-200 dark:border-white border-2 w-[30px] h-[30px]"
+          className="absolute z-20 right-3 sm:right-6 bottom-[128px] md:bottom-[127px] bg-white p-0.5 text-sm rounded-sm shadow-2xl flex items-center justify-center hover:bg-gray-100 cursor-pointer border-gray-200 dark:border-white border-2 w-[30px] h-[30px]"
         >
           <img src={home} className="w-6" alt="Reset view" />
         </button>
@@ -775,7 +785,7 @@ const PMTilesMap = forwardRef<{ resetView: () => void }, PMTilesMapProps>(
           href="https://docs.google.com/forms/d/1UDcwEoslRA3NkTDyGzV1QKtUglV9wQndXqCUAmBeef0/viewform?edit_requested=true&pli=1"
           target="_blank"
           rel="noopener noreferrer"
-          className="fixed right-5 text-xs bottom-2 md:bottom-6 z-30 text-muted-foreground/80 hover:text-[#C47B55] underline underline-offset-2 transition-colors bg-background/60 backdrop-blur-[2px] px-1.5 py-0.5 rounded select-none cursor-pointer"
+          className="absolute right-3 bottom-2 md:fixed md:right-5 text-xs md:bottom-6 z-30 text-muted-foreground/80 hover:text-[#C47B55] underline underline-offset-2 transition-colors bg-background/60 backdrop-blur-[2px] px-1.5 py-0.5 rounded select-none cursor-pointer"
         >
           Report Issue
         </a>

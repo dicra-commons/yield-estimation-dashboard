@@ -318,7 +318,7 @@ const Home: React.FC = () => {
   );
 
   return (
-    <div className="relative w-full h-auto mt-[60px] md:mt-[100px] overflow-hidden no-scrollbar px-2 sm:px-4 pb-4">
+    <div className="relative w-full h-auto mt-[60px] md:mt-[100px] overflow-hidden no-scrollbar px-2 sm:px-4 pb-2 md:pb-4">
       {/* Desktop view */}
       <div className="hidden md:block relative w-full h-[calc(100vh-120px)] mt-[0px]">
         {/* Map */}
@@ -430,7 +430,7 @@ const Home: React.FC = () => {
       {/* Mobile view */}
       <div className="block md:hidden relative w-full flex flex-col">
         {/* Mobile Map Container */}
-        <div className="relative w-full mt-3 h-[calc(100vh-80px)] min-h-[400px] overflow-hidden rounded-xl border shadow-sm">
+        <div className="relative w-full mt-2 h-[calc(100dvh-80px)] min-h-[400px] overflow-hidden rounded-xl border shadow-sm">
           <PMTilesMap
             ref={mobileMapRef}
             key={pmtilesUrl + "-mobile"}

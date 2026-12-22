@@ -17,6 +17,8 @@ interface HeaderProps {
 
 const Header: React.FC<HeaderProps> = ({ onInfoClick }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileCompareOpen, setMobileCompareOpen] = useState(false);
+  const [mobileMethodologyOpen, setMobileMethodologyOpen] = useState(false);
   const [a11yOpen, setA11yOpen] = useState(false);
   const { theme, toggleTheme } = useTheme();
 
@@ -165,20 +167,26 @@ const Header: React.FC<HeaderProps> = ({ onInfoClick }) => {
             <X size={28} />
           </button>
 
-          <div onClick={() => setMobileOpen(false)}>
-            <NavDialog
-              triggerLabel="Compare"
-              title="Compare Yield Estimations"
-              content={<CompareModal />}
-            />
-          </div>
-          <div onClick={() => setMobileOpen(false)}>
-            <NavDialog
-              triggerLabel="Methodology"
-              title="Methodology"
-              content={<Methodology />}
-            />
-          </div>
+          <button
+            type="button"
+            onClick={() => {
+              setMobileOpen(false);
+              setMobileCompareOpen(true);
+            }}
+            className="text-gray-700 dark:text-gray-200 hover:text-[#C47B55] cursor-pointer transition-colors"
+          >
+            Compare
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setMobileOpen(false);
+              setMobileMethodologyOpen(true);
+            }}
+            className="text-gray-700 dark:text-gray-200 hover:text-[#C47B55] cursor-pointer transition-colors"
+          >
+            Methodology
+          </button>
           <a
             href={`${import.meta.env.VITE_REACT_DOCS_URL || 'https://docs.dicra.org'}/docs/core-themes/overview/#yield-estimation`}
             target="_blank"
@@ -190,6 +198,22 @@ const Header: React.FC<HeaderProps> = ({ onInfoClick }) => {
           </a>
         </div>
       )}
+      <NavDialog
+        open={mobileCompareOpen}
+        onOpenChange={setMobileCompareOpen}
+        showTrigger={false}
+        triggerLabel="Compare"
+        title="Compare Yield Estimations"
+        content={<CompareModal />}
+      />
+      <NavDialog
+        open={mobileMethodologyOpen}
+        onOpenChange={setMobileMethodologyOpen}
+        showTrigger={false}
+        triggerLabel="Methodology"
+        title="Methodology"
+        content={<Methodology />}
+      />
       <AccessibilityMenu open={a11yOpen} onClose={() => setA11yOpen(false)} />
     </header>
   );
